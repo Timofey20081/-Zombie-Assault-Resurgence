@@ -21,14 +21,16 @@ import sys, os, json, runpy
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 
-FD = "/home/claude/work/tex/fonts"
-GF = "/home/claude/work/fonts/gf/ofl"
+WORK = os.environ.get("ZA_WORK") or os.path.abspath("work")  # env ZA_WORK, иначе ./work
+FD = f"{WORK}/tex/fonts"
+GF = f"{WORK}/fonts/gf/ofl"
 FONTS = {
     "oswald": (f"{FD}/Oswald[wght].ttf", 700),
     "oswald5": (f"{FD}/Oswald[wght].ttf", 500),
     "russo": (f"{FD}/RussoOne-Regular.ttf", None),
     "stencil": (f"{FD}/BlackOpsOne-Regular.ttf", None),
     "rubik": (f"{FD}/RubikMonoOne-Regular.ttf", None),
+    "wetpaint": (f"{FD}/RubikWetPaint.ttf", None),
     "jura": (f"{FD}/Jura[wght].ttf", 700),
     "tektur": (None, 700),
     "saira": (None, 700),

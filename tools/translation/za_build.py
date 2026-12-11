@@ -2,10 +2,10 @@
 
 usage: python3 za_build.py check | build OUT.xml
 """
-import glob, html, json, re, sys
+import glob, html, json, os, re, sys
 from collections import Counter
 
-W = "/home/claude/work"
+W = os.environ.get("ZA_WORK") or os.path.abspath("work")  # рабочая папка: env ZA_WORK, иначе ./work
 EN_XML = f"{W}/extract/English.txt"
 rows = json.load(open(f"{W}/tr/en_all.json"))
 en = {r["id"]: r["en"] for r in rows}

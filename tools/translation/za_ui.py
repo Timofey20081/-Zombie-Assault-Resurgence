@@ -1,10 +1,10 @@
 """UI-only variants: menus, gear, settings, objectives in Russian; story, dialogue, lore and tutorials in English."""
-import sys, json, re, UnityPy
+import sys, os, json, re, UnityPy
 sys.argv = [sys.argv[0]]
-sys.path.insert(0, "/home/claude/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import za_variants as V
 B = V.B
-W = "/home/claude/work"
+W = os.environ.get("ZA_WORK") or os.path.abspath("work")  # рабочая папка: env ZA_WORK, иначе ./work
 rows = json.load(open(f"{W}/tr/en_all.json"))
 def story(sec):
     return ("/Dialogue" in sec or sec.startswith("Language/Tutorial") or "/Lore" in sec or "ProfilePrompt" in sec
@@ -23,6 +23,6 @@ for base, name in (("author_ru", "ui_ru"), ("author_en", "ui_en")):
                 t = o.read_typetree()
                 if t["m_Name"].lower() == lang: t["m_Script"] = text; o.save_typetree(t); break
         else: raise SystemExit("no " + lang)
-        import os; os.makedirs(f"{W}/out/v4/{name}/{lang}", exist_ok=True)
+        os.makedirs(f"{W}/out/v4/{name}/{lang}", exist_ok=True)
         open(f"{W}/out/v4/{name}/{lang}/localization_assets_all_fc03e8144bbdc66b764b78538acd9411.bundle", "wb").write(env.file.save(packer="lz4"))
     print(name, "entries", len(d), "replaced", n)
