@@ -1,0 +1,155 @@
+HealingTetherExtendedReleaseTitle	Пролонгированное действие
+HealingTetherExtendedReleaseDesc	Периодическое лечение на 20% сильнее
+ChemicalAdaptionSynthesizedViolenceTitle	Синтетическая ярость
+ChemicalAdaptionCausticBurnTitle	Едкий ожог
+ChemicalAdaptionCausticBurnDesc	Шанс 25% вызвать кровотечение: 3 секунды физического урона, всего 25% от урона пули
+ChemicalAdaptionChaosTheoryDesc	Химическая адаптация распространяется и на оружие союзников в радиусе 4 м, но действует на них лишь на 25%
+ChemicalAdaptionVitalityHypothesisTitle	Гипотеза жизни
+ChemicalAdaptionVitalityHypothesisDesc	При активации способности расходится целебная волна — лечение получает каждый союзник в радиусе 4
+ChemicalAdaptionVigorousOutbreakTitle	Бурная вспышка
+ChemicalAdaptionVigorousOutbreakDesc	Убитые враги оставляют облачко радиусом 1,5 м на 1 с. Все, кто в него попал, становятся уязвимыми
+BioStimProlongedEffectTitle	Долгоиграющий эффект
+BioStimProlongedEffectDesc	Действует на 6 секунд дольше
+BioStimCognitiveRecalibrationTitle	Разгон мозга
+BioStimCognitiveRecalibrationDesc	Под биостимулятором перезарядка активных способностей сокращается на тот же процент, что и прибавка к урону и защите, а бег ускоряется на тот же процент, что и урон
+BioStimScienceLessonTitle	Урок биологии
+BioStimScienceLessonDesc	Биостимулятор действует и на союзников в радиусе 4 м в момент применения, но лишь на 25% силы
+BioStimSustainedPotencyTitle	Двойная доза
+BioStimSustainedPotencyDesc	Усиление вдвое сильнее, но перезарядка в 1,5 раза дольше
+BioStimSharedApplicationsTitle	Поделись с другом
+BioStimSharedApplicationsDesc	Биостимулятор можно колоть и другим. Нажмите — уколоть себя, удерживайте — прицелиться в союзника.
+CoatedBulletsTitle	Пули с начинкой
+CoatedBulletsDesc	Каждые несколько выстрелов делают врага уязвимым.
+EnchancedReviveTitle	Второй шанс
+EnhancedReviveDesc	Шанс 10/15/20% не потратить воскрешение.
+ImprovedFormulasTitle	Улучшенная формула
+ImprovedFormulasDesc	Любое ваше лечение становится сильнее.
+MaimingCritTitle	Калечащий крит
+MaimingCritDesc	Криты на 2 сек замедляют врага
+ProtectiveMedsTitle	Защитная микстура
+ProtectiveMedsDesc	Лечение заодно повышает защиту от энергетического, термического, коррозийного и криогенного урона.
+SelfCareTitle	Не забудь себя
+SelfCareDesc	Леча союзников, вы понемногу лечитесь и сами.
+TriageTitle	Сортировка раненых
+TriageDesc	Круги воскрешения шире (у нескольких медиков эффект складывается). Внутри круга вы наносите больше урона — и бонус держится ещё немного после того, как вы подняли товарища.
+AgainsttheVoidTitle	Наперекор Пустоте
+AgainsttheVoidDesc	Получив лечение от медика, персонаж на 5 секунд становится устойчивее к физическому урону и урону Пустоты.
+CriticalHealsTitle	Критическое исцеление
+CriticalHealsDesc	С шансом 20% любое ваше лечение срабатывает сильнее.
+DefibTitle	Разряд!
+DefibDesc	Поднимая другого наёмника, вы можете вернуть его в строй мгновенно. А любое начатое вами воскрешение (в том числе своё) может оглушить врагов в радиусе круга.
+LifeSaverTitle	Спасатель
+LifeSaverDesc	Вылечив наёмника, у которого оставалось 10% здоровья или меньше, вы сбрасываете все перезарядки, перезаряжаете оружие и 10 сек наносите на 10% больше урона.
+PublicHealthcareTitle	Бесплатная медицина
+PublicHealthcareDesc	Каждый наёмник в радиусе 5 м от вылеченного тоже немного подлечивается.
+RemoteProtectionTitle	Защита на расстоянии
+RemoteProtectionDesc	Ваши турели создают ауру, которая делится с наёмниками поблизости частью вашего сопротивления.
+SkilledPreparationTitle	Полевая медицина
+SkilledPreparationDesc	Из убитых врагов иногда выпадает мини-аптечка (лечит 5% здоровья)
+AcclimatizationTitle	Привычка
+AcclimatizationDesc	Годы работы с опасной химией закалили вас: вы лучше переносите термический, коррозийный и криогенный урон.
+AttentiveImmobilityTitle	Замри!
+AttentiveImmobilityDesc	Получив удар, вы можете оглушить обидчика.
+ConfusionTitle	Замешательство
+ConfusionDesc	Шанс сбить врагов с толку.
+QuickenedReactionTitle	Ускоренная реакция
+QuickenedReactionDesc	Длительный стихийный урон тикает быстрее — и успевает нанести больше за то же время.
+SpikedMedsTitle	Допинг
+SpikedMedsDesc	Вылеченные наёмники 10 сек быстрее стреляют и перезаряжаются.
+UnstableChemistryTitle	Неустойчивая химия
+UnstableChemistryDesc	Когда заканчивается стихийный урон от вашего оружия, цель взрывается в радиусе 1,5 м и заражает всех врагов рядом.
+VentingGasesTitle	Выхлоп
+VentingGasesDesc	Перезаряжая стихийное оружие, вы можете оставить облачко газа той же стихии на 3 сек. Чем пустее был сброшенный магазин, тем выше шанс.
+passive_fast_movement_title	Лёгкий на ногу
+passive_fast_movement_desc	Вы бегаете быстрее.
+passive_fast_movement_max_rank_desc	Если бежать не стреляя, через 1 сек вы разгоняетесь ещё на 25%
+passive_powerful_build_title	Богатырское сложение
+passive_powerful_build_desc	Вы сильнее.
+passive_powerful_build_max_rank_desc	+1 турель и +1 граната
+passive_fast_reload_desc	Перезарядка быстрее.
+passive_critical_shot_title	Меткий глаз
+passive_critical_shot_desc	Повышает шанс крита для любого оружия.
+passive_hardy_title	Двужильный
+passive_hardy_desc	Больше здоровья.
+passive_hardy_max_rank_desc	Вы получаете щит в 20% вашего здоровья. В течение миссии он не восстанавливается.
+passive_resistance_title	Закалка
+passive_resistance_desc	Повышает сопротивление всем типам урона.
+passive_fitness_title	Хорошая форма
+passive_fitness_desc	Здоровье постепенно восстанавливается.
+passive_fitness_max_rank_desc	Когда здоровье впервые за миссию падает до нуля, вы не падаете, а восстанавливаете 20% здоровья
+passive_payday_title	Зарплата
+passive_payday_desc	Враги чаще оставляют добычу.
+passive_payday_max_rank_desc	Из зомби начинают выпадать сплав и детали производителей, а награды в кредах растут на 10%
+passive_battle_ready_title	Всегда наготове
+passive_battle_ready_desc	Способности перезаряжаются быстрее
+passive_battle_ready_max_rank_desc	Каждое убийство сокращает перезарядку всех способностей на 0,05 секунды
+TeamPlayerActivity_ExploringMercHq	Гуляет по «Эгиде»
+TeamPlayerActivity_WaitingToReadyUp	Ждёт отряд
+TeamPlayerActivity_PlayingMission	На миссии
+TeamPlayerActivity_PlayingMissionWithLevelId	Играет: {0}
+TeamPlayerActivity_InEndGame	Подводит итоги
+TeamPlayerActivity_PlayingOperation	На операции
+MissionsStory_Desc	Узнайте, откуда взялась зомби-зараза.
+MissionsOperation_Desc	Вступайте в бой с полчищами зомби — он не утихает ни на день.
+FillSquad	Добрать отряд
+MissionsStory_Locked	Миссия откроется после прохождения предыдущей, когда игроки достигнут {0}-го уровня репутации
+CharacterName_CaptainSamson	Капитан Самсон
+BountyHeader	Заказы
+Bounty_Empty_Desc	Загляните к терминалу заказов и возьмите новый
+Bounty_EmptySlot_Desc	Выберите заказ из списка доступных
+Bounty_PlaceholderDesc	ЗАГЛУШКА: Это проверка системы экстренного оповещения. Сохраняйте спокойствие и не покидайте помещений.
+Bounty_ST_Provider_Sanitation	Санитарная служба
+Bounty_ST_Eradicate_Title	Тотальная зачистка
+Bounty_ST_Eradicate_Desc	Зомби расползлись по всем уголкам галактики. Валите всё, что шевелится.
+Bounty_ST_Takedown	Охота на крупную дичь
+Bounty_ST_Takedown_Regurgitator_Desc	ТРЕВОГА: Изрыгатели крушат наши десантные корабли. Уничтожать без колебаний.
+Bounty_ST_Takedown_Shredder_Desc	ТРЕВОГА: Кромсатели выкосили несколько взводов охраны. Запрашиваем подкрепление.
+Bounty_ST_Takedown_Bulwark_Desc	ТРЕВОГА: Бастионы раскатали в блин уже не одну патрульную машину! Мы не успеваем закупать новые! Уничтожайте каждого встречного Бастиона.
+Bounty_ST_Takedown_Whiplash_Desc	ТРЕВОГА: По всему сектору гаснет свет. Склизких Хлыстов тянет к генераторам, как мух на мёд, — остановите их!
+Bounty_ST_Takedown_Reanimator_Desc	ТРЕВОГА: Реаниматоры — как головы гидры: убьёшь одного, а на его месте трое! Помогите покончить с ними раз и навсегда!
+Bounty_ST_Takedown_Necrosis_Desc	ЗАГЛУШКА: ТРЕВОГА: Понятия не имею, что это, но звучит весело!
+Bounty_ST_Operative_Desc	Работы непочатый край. Вперёд, и за дело.
+Bounty_ST_Operative_Easy	Тише едешь — дальше будешь
+Bounty_ST_Operative_Easy_Desc	Свежая статистика по нашей обороне — сплошной удар по боевому духу. Беритесь за простые задания и закрывайте их успешно — надо подтянуть цифры!
+Bounty_ST_Operative_Medium	Золотая середина
+Bounty_ST_Operative_Medium_Desc	Все хватаются то за лёгкие, то за тяжёлые операции, а середина пустует. Нужны добровольцы, готовые бить врага на операциях средней сложности!
+Bounty_ST_Operative_Hard	Всё на кон
+Bounty_ST_Operative_Hard_Desc	Мы теснём врага, но этого мало. Пора показать этой нечисти, что мы не склоним головы, — вперёд, и выложитесь без остатка!
+Bounty_ST_Operative_Tough	Кишка не тонка?
+Bounty_ST_Operative_Tough_Desc	Вызываем только самых отчаянных! Впереди операции тяжелее всего, что вы видели. И да, поддержки на месте не будет — вы сами по себе. 
+Bounty_ST_Liberator_MiningFacility	Горнодобывающему комплексу нужна помощь. Он должен работать во что бы то ни стало — иначе встанут линии снабжения!
+Bounty_ST_Liberator_AbandonedColony	Колония, может, и брошена, но через неё по-прежнему идут главные транспортные пути. Отдать её зомби мы не можем. Район должен остаться за нами!
+Bounty_ST_Liberator_Icefield	Станцию «Имир» все обходят десятой дорогой — видно, холод и ветра не располагают. А ведь это главный узел связи всей системы. Летите туда и отстойте её!
+Bounty_ST_Liberator_Geode	Учёным, изучавшим кристаллы на Дженнаро, пришлось уносить ноги. Проредите нечисть, чтобы мы могли вернуть их обратно!
+Bounty_ST_Liberator_Terra	Странная энергия и атмосфера площадки терраформирования — просто рай для разведения огромных орд. Ударим по ним здесь — и, может, наконец переломим ход войны!
+Bounty_ST_Liberator_Void	Мы хотим продолжить изучение Забытого аванпоста на M29-376. Но отправлять учёных в кишащий зомби район — безумие. Держите его чистым.
+Bounty_ST_Mode_Eradication	Стереть в порошок
+Bounty_ST_Mode_Eradication_Desc	ПРИОРИТЕТ: Поголовье зомби в секторе нужно срочно сократить. Любыми средствами!
+Bounty_ST_Mode_EradicationTimed	Проредить поголовье
+Bounty_ST_Mode_EradicationTimed_Desc	Несколько районов захлёстывают одна орда за другой. Но надежду терять нельзя! Пусть всех не перебить — отбросить их мы обязаны!
+Bounty_ST_Mode_Uplink	Утечка данных
+Bounty_ST_Mode_Uplink_Desc	Стоит запустить передатчики, как на них набрасываются враги. Мы теряем ценнейшие разведданные — передатчики нужно починить, а данные спасти!
+Bounty_ST_Mode_Drone	Дрон, на выход!
+Bounty_ST_Mode_Drone_Desc	Аномалии, вспыхивающие где попало, могут рассказать, откуда взялась эта напасть. Нам нужны данные. Отправляйтесь и просканируйте их дронами.
+Bounty_ST_Mode_Pods	Яичница
+Bounty_ST_Mode_Pods_Desc	С боссами и так никто не хочет связываться, а те, что вылупляются из гигантских коконов, ещё злее. Коконы нужно уничтожить — и чем быстрее, тем лучше!
+Bounty_ST_Mode_CacheRecovery	Ничего не потерять
+Bounty_ST_Mode_CacheRecovery_Desc	Ценные грузы пропадают в пути. Нужно как можно больше наёмников, чтобы вернуть всё до последнего ящика!
+Bounty_ST_Mode_Breach	Прорва
+Bounty_ST_Mode_Breach_Desc	Зомби лезут из прорывов быстрее, чем мы их латаем. Всем наёмникам — удвоить усилия! Мы нарастили выпуск энергоблоков, чтобы вы не сидели без дела!
+Bounty_ST_Mode_Rescue_Desc	Отовсюду поступают сигналы о раненых наёмниках, застрявших в поле. Спасательные маяки загораются по всей системе — не сосчитать! Следите за тревогами и доставляйте бедолаг на «Эгиду» живыми.
+Bounty_ST_CollectCaches	Бюро находок
+Bounty_ST_CollectCaches_Desc	Важные документы USI по ошибке упаковали и отправили неведомо куда. Их нужно вернуть — тащите все посылки, какие найдёте!
+Bounty_ST_PowerUnits	Подзарядись
+Bounty_ST_PowerUnits_Desc	Энергоблоки отлично закрывают прорывы. Но медики переживают, не вредны ли они для людей. Докажите, что это паникёрство, — постойте рядом подольше!
+Bounty_ST_RepairUplink	Золотые руки
+Bounty_ST_RepairUplink_Desc	Бухгалтерия подсчитала, что мы сэкономим кучу кредов, если полевые агенты будут чинить технику прямо на задании. Ищем добровольцев, чтобы проверить эту гениальную идею!
+Bounty_ST_DroneExtract	Вооружён и очень опасен
+Bounty_ST_DroneExtract_Desc	Завод дронов выпустил партию с фатальной ошибкой в прошивке. Есть крошечный шанс, что дрон внезапно самоуничтожится. Повода для паники нет, но, пожалуйста, возвращайте все дроны на «Эгиду» — им нужно обновление.
+Bounty_ST_DestroyPods	Чистильщики
+Bounty_ST_DestroyPods_Desc	Корпорация послеоперационной дезактивации опять грозит забастовкой! На этот раз — из-за «верной гибели при уборке мест уничтожения зомби-коконов». А всё потому, что гнёзда, мол, бывают «не до конца уничтожены». Наёмники, будьте добры, добивайте их перед эвакуацией!
+Bounty_ST_RescueMerc	Укол бодрости
+Bounty_ST_RescueMerc_Desc	Несколько спасательных операций сорвались: наёмники так увлекались пальбой, что забывали про раненого. Будьте добры, вколите бедняге стимулятор и доставьте его на «Эгиду»!
+Bounty_ST_Story_Asteroid	Камень преткновения
+Bounty_ST_Story_Asteroid_Desc	Вся эта чертовщина началась с астероида, рухнувшего на Трусган! Нужно провести исследования и выяснить, откуда он взялся. Обезопасьте район, чтобы туда могли вернуться учёные.
+Bounty_ST_Story_ReturnToRegen	Проект «Регенерация»

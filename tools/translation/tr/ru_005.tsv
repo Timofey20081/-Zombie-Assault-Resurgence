@@ -1,0 +1,282 @@
+InvAsteroid_Interact_Gate	Открыть ворота
+Story_ReturnRegen	Возвращение [r]в Regen[/r]
+Story_ReturnRegen_Desc	[r]Группа, изучавшая астероид,[/r] пропала со связи, а [r]внезапно появившаяся[/r] странная энергетическая сигнатура [r]требует дальнейшего[/r] расследования.
+RetRegen_Dialogue_Arrival-A	Так, место падения астероида к востоку — дойдёшь быстро. Последний сеанс связи с исследовательской группой был оттуда.
+RetRegen_Dialogue_Arrival-B	Дорогу перегородил огромный строительный грузовик! Похоже, питание у него ещё есть, должен суметь его сдвинуть.
+RetRegen_Dialogue_Arrival-C	Только что разделался с огромной ордой. Этот район небезопасен!
+RetRegen_Dialogue_Arrival-D	Вот чёрт! Доберись до места падения астероида!
+RetRegen_Dialogue_Where-A	Я на месте, тут пусто. Никаких следов исследовательской группы.
+RetRegen_Dialogue_Where-B	Они что-нибудь оставили? Есть признаки того, куда они ушли?
+RetRegen_Dialogue_EquipDead-A	Оставили кучу оборудования, но всё отключено. Перезапущу генератор. Надеюсь, запустится.
+RetRegen_Dialogue_PostSciCheck-A	Генератор сгорел, с оборудования ничего не получить.
+RetRegen_Dialogue_PostSciCheck-B	Скорее всего, они укрылись в комплексе Regen. Проверю.
+RetRegen_Dialogue_Blocked-A	Лаборатория забаррикадирована! Тем же путём, что пришёл, обратно не попасть.
+RetRegen_Dialogue_Blocked-B	Погоди! Соединяю с Циммерманом.
+RetRegen_Dialogue_Blocked-C	Эй! Если нужен другой вход, в том районе есть вход в закрытые лаборатории.
+RetRegen_Dialogue_SkipBlock-A	Есть другой путь внутрь!
+RetRegen_Dialogue_SkipBlock-B	Это вход в закрытые лаборатории. Сообщи, когда будешь внутри.
+RetRegen_Dialogue_AlternateIn-A	Так, я внутри!
+RetRegen_Dialogue_AlternateIn-B	Хорошо, но я сам никогда не был в этих лабораториях, так что с маршрутом не помогу.
+RetRegen_Dialogue_AlternateIn-C	Тут тоже всё кишит ими.
+RetRegen_Dialogue_AlternateIn-D	Эти твари повсюду. Но это не единственная твоя проблема.
+RetRegen_Dialogue_BackInside-A	Как только ты вошёл, начался огромный энергетический каскад. Сигнал намного сильнее всего, что я когда-либо фиксировал.
+RetRegen_Dialogue_BackInside-B	Если найдёшь, что его вызывает, сразу сообщи.
+RetRegen_Dialogue_KeyRequired	Доступ ограничен. Требуется ключ-карта 3-го уровня.
+RetRegen_Dialogue_FoundKey	Ключ-карта. С ней я должен попасть в лифт.
+RetRegen_Dialogue_SciDead-A	Я нашёл исследовательскую группу. Вернее, то, что от неё осталось!
+RetRegen_Dialogue_SciDead-B	Чёрт! Тогда тебе нужно уходить оттуда.
+RetRegen_Dialogue_SciDead-C	Где ты сейчас? Сигнал слабый.
+RetRegen_Dialogue_SciDead-D	Под землёй. Огромный сектор лабораторий. Уровень за уровнем чего-то похожего на... резервуары биоизоляции. Очень защищённая зона, но что-то разорвало этих исследователей на куски!
+RetRegen_Dialogue_SciDead-E	Под землёй? Никогда не слышал ни о чём подземном. Есть следы источника энергии?
+RetRegen_Dialogue_SciDead-F	Пока ничего! Продолжаю искать.
+RetRegen_Dialogue_FoundEnergy-A	Кажется, я нашёл источник энергии!
+RetRegen_Dialogue_FoundEnergy-B	Опиши точно, что видишь!
+RetRegen_Dialogue_FoundEnergy-C	Странная штука! Мерцающая сфера из... не знаю, электричества? Только фиолетовая и просто висит над большим обугленным участком пола. Она подключена к четырём генераторам, которые, похоже, её питают.
+RetRegen_Dialogue_FoundEnergy-D	Что-то тут не так. Запиши видео, проанализирую, когда сигнал станет лучше.
+RetRegen_Dialogue_FoundEnergy-E	Меня устраивает! Мне нужно найти выход.
+RetRegen_Dialogue_LockedElevator	Хм, сканера для ключ-карты нет. Должен быть другой способ сюда попасть!
+RetRegen_Dialogue_PowerOff-A	Что сейчас было?
+RetRegen_Dialogue_PowerOff-B	Я попытался разблокировать лифт, но терминал отключился, и всё здание затряслось!
+RetRegen_Dialogue_PowerOff-C	Выброс энергии зашкаливает! Иди посмотри, что происходит!
+RetRegen_Dialogue_BreachOpen-A	Генераторы отключились, а энергетическая сфера стала намного больше!
+RetRegen_Dialogue_BreachOpen-B	Значит, они сдерживали сферу, а не питали её! Сможешь запустить их вручную?
+RetRegen_Dialogue_Escape-A	Фиксирую взрывы и пожары повсюду — тебе нужно уходить оттуда!
+RetRegen_Dialogue_Escape-B	Дважды повторять не надо! Поднимаюсь!
+RetRegen_Dialogue_Escape-C	Ничего не жди! Мне нужно взлетать прямо сейчас!
+RetRegen_Dialogue_Lockdown	Обнаружены биологические загрязнители
+RetRegen_Obj_1-SciTeam	Найдите научную группу
+RetRegen_Obj_2-AsteroidSite	Двигайтесь к месту падения астероида
+RetRegen_Obj_3-Equip	Проверьте оборудование
+RetRegen_Obj_4-Gen	Запустите генератор
+RetRegen_Obj_5-Facility	Вернитесь в комплекс
+RetRegen_Obj_6-DiffFac	Найдите другой путь в комплекс
+RetRegen_Obj_7-Recon	Обыщите комплекс
+RetRegen_Obj_8-LocateEnergy	Найдите странный источник энергии
+RetRegen_Obj_9-InvEnergy	Исследуйте источник энергии
+RetRegen_Obj_10-PU	Активируйте энергоблок ({0}/{1})
+RetRegen_Obj_11-Esc	Выберитесь из комплекса! {0} с
+RetRegen_Obj_MP-GatherAtGen	Соберитесь у генератора
+RetRegen_Obj_MP-GatherAtElev	Соберитесь у лифта
+RetRegen_Obj_MP-GatherAtPower	Соберитесь у терминала
+RetRegen_Int_LiftCrane	Поднять кран
+Story_RupturedReality	[r]Разорванная[/r] реальность
+Story_RupturedReality_Desc	Энергетическая сигнатура, совпадающая [r]со всплеском на Трусгане,[r] обнаружена на [r]заброшенной электростанции[/r] на Бестере.
+RupturedReal_Dialogue_Welcome-A	Электростанция на севере, отсюда к ней должен вести прямой путь.
+RupturedReal_Dialogue_Welcome-B	Погоди, запускаю дрон.
+RupturedReal_Drone_Instruct-A	Дрон автономный. Он сам пройдёт через станцию, сканируя её в поисках нужного нам энергетического сигнала.
+RupturedReal_Drone_Instruct-B	Но работает он, только когда ты рядом. Так что держись поблизости и всё время защищай его.
+RupturedReal_Drone_Instruct-C	У него есть встроенная система защиты, но, надеюсь, сегодня она не понадобится.
+RupturedReal_Elevator-A	Судя по схемам, где-то рядом есть лифт, который доставит тебя прямо в центр станции.
+RupturedReal_ElevatorDrop-A	Что сейчас было?
+RupturedReal_ElevatorDrop-B	Лифту не помешает ремонт. Похоже, придётся идти в обход!
+RupturedReal_Override_Door1-A	Тупик, дверь заперта.
+RupturedReal_Override_Door1-B	Дрон должен суметь обойти простые протоколы безопасности. Защищай его, пока он подключается к системе.
+RupturedReal_Found_Purple-A	Это ещё что?
+RupturedReal_Found_Purple-B	Тут повсюду какой-то странный нарост. Фиолетовое кристаллическое образование.
+RupturedReal_Found_Purple-C	Интересно, связано ли это с энергетической сигнатурой?
+RupturedReal_Found_Purple-D	Продолжай идти с дроном. Он скоро скажет, совпадает ли что-нибудь с тем, что мы ищем.
+RupturedReal_Manual_Door1-A	Чёрт, управления дверью нет. Придётся искать другой способ её открыть.
+RupturedReal_Manual_Door1-B	Можешь оставить дрон, пока ищешь. Если отойдёшь, он отключится, чтобы защитить себя.
+RupturedReal_Anomaly1-A	Похоже, дрон засёк энергетический сигнал. Он остановился у скопления фиолетовых кристаллов. Этот не такой, как другие, — от него идёт странное свечение.
+RupturedReal_Anomaly1-B	Отлично! Запусти ручное сканирование, чтобы собрать данные.
+RupturedReal_Anomaly1_Finished	Есть! Двигаемся дальше вглубь.
+RupturedReal_Override_Door2	Похоже, дрон сможет это обойти.
+RupturedReal_Scuttlers	Чёрт! Что за...
+RupturedReal_Manual_Door2-A	Ещё одна дверь, которую дрону не взломать. Должен быть способ её открыть.
+RupturedReal_Manual_Door2-B	Какого чёрта?!
+RupturedReal_Manual_Door2-C	Есть!
+RupturedReal_Reactor_Core-A	Я в центре станции. Огромная масса фиолетовых кристаллов срослась с реактором.
+RupturedReal_Reactor_Core-B	Дрон снова остановился. У этого образования такое же свечение, но совсем другого уровня!
+RupturedReal_Reactor_Core-C	Возможно, оно использует исходный источник энергии, чтобы усиливать собственную энергетическую сигнатуру. Как паразит.
+RupturedReal_Reactor_Core-D	Чтобы его остановить, нужны данные. Запрограммирую дрон на отключение после сканирования.
+RupturedReal_Reactor_Core-E	Запускай дрон, когда будешь готов. Будь начеку! Это может привлечь много внимания!
+RupturedReal_Drone_Fried-A	Реактор отключился, но дрон сгорел!
+RupturedReal_Drone_Fried-B	Не волнуйся, у нас есть всё, что нужно. Забери чип с данными из дрона и уходи оттуда!
+RupturedReal_Nearly_There	Отслеживаю твою позицию. Похоже, выход только один. Иди дальше, я буду ждать, чтобы тебя забрать!
+RupturedReal_Snowball_Fight-A	Какого чёрта! Тут настоящая снежная буря.
+RupturedReal_Snowball_Fight-B	Что могло так внезапно изменить погоду?
+RupturedReal_Snowball_Fight-C	Это не атмосферное явление. Объяснить не могу. Но энергетическая сигнатура аномалии тоже скачет!
+RupturedReal_Snowball_Fight-D	Чёрт! Открывается прорыв! Что это за тварь?
+RupturedReal_Stabilisation-A	Уровень энергии стабилизируется.
+RupturedReal_Stabilisation-B	Но, чёрт возьми, зомби становятся сильнее! Тебе нужно понять, почему открываются эти прорывы!
+RupturedReal_Stabilisation-C	Поверь, я над этим работаю, но нам нужны эти данные!
+RupturedReal_Stabilisation-D	На сегодня хватит. Вытащим тебя оттуда!
+RupturedReal_Obj_Drone	Активируйте дрон
+RupturedReal_Obj_DroneHack	Включите протокол взлома дрона
+RupturedReal_Obj_DroneReturn	Вернитесь к дрону
+RupturedReal_Obj_DroneScan	Включите сканирование дрона
+RupturedReal_Obj_DoorSwitch	Найдите аварийный выключатель двери
+RupturedReal_Obj_Security	Отключите системы безопасности
+RupturedReal_Obj_Energy_Source	Найдите источник энергии
+RupturedReal_Obj_Lock	Взлом замка
+RupturedReal_Obj_Manual_Door	Откройте дверь вручную
+RupturedReal_Obj_Scan	Просканируйте аномалию
+RupturedReal_Obj_DroneEscort	Сопроводите дрон
+RupturedReal_Obj_DoorFind	Найдите пульт управления дверью
+RupturedReal_Obj_Escape	Выберитесь со станции
+RupturedReal_Obj_Shredder	Убейте Кромсателя
+RupturedReal_Interact_Hacking	Включить протокол взлома
+RupturedReal_Interact_Security	Отключить системы безопасности
+RupturedReal_Interact_Intel	Забрать данные дрона
+Story_VoidMission	В [r]Пустоту[/r]
+Story_VoidMission_Desc	[r]Архивы раскрывают подробности [/r]давней экспедиции на [r]M29-376 для изучения похожей [/r]энергетической сигнатуры. [r]Связана ли она с новой [/r]вспышкой?
+VoidMS_Dialogue_Arrival-A	Согласись, это потрясающе. Мы, наверное, первые, кто ступил сюда со времён той давней экспедиции?
+VoidMS_Dialogue_Arrival-B	Ага, очень потрясающе. Пыльная старая планета, где пропал экипаж, почти наверняка погибший какой-то жуткой смертью.
+VoidMS_Dialogue_Shield_On-A	Внимание! Проверь мониторы здоровья, твои жизненные показатели падают.
+VoidMS_Dialogue_Shield_On-B	В воздухе что-то токсичное. Включи щит от опасной среды.
+VoidMS_Dialogue_BossPodScan-A	Ого! Это что?
+VoidMS_Dialogue_BossPodScan-B	Научный журнал, запись первая. Обнаружена мясистая, вязкая структура, похожая на кокон. Судя по форме и гибким мембранам, возможно, это инкубационная или пищеварительная камера.
+VoidMS_Dialogue_BossPodScan-C	Я пойду вперёд и осмотрю район. А ты оставайся тут и пиши журнал для потомков. Сообщи по связи, если оно вылупится или нагадит.
+VoidMS_Dialogue_Obj-2-Seal-A	Тут старая оперативная база! Сильно потрёпана, но электричество ещё есть.
+VoidMS_Dialogue_Obj-2-Seal-B	Электричество пригодится. Скоро тебе придётся подзарядить щит, а если базу как следует загерметизировать, она защитит от атмосферы.
+VoidMS_Dialogue_Obj-Setup_Charger-A	Базу я обезопасил, и, похоже, всё работает. Щит перестал терять заряд.
+VoidMS_Dialogue_Obj-Setup_Charger-B	Отлично, теперь установи зарядную станцию. Она будет делать зарядные блоки, чтобы пополнять щит перед выходом наружу.
+VoidMS_Dialogue_First_Multiplier	Какого чёрта?! Ты откуда взялся?
+VoidMS_Dialogue_Obj-Pre_Scans	Внимание! Генератор привлёк орду, и там был зомби, какого я ещё не видел. Он появился из ниоткуда и, похоже, размножался от попаданий.
+VoidMS_Dialogue_Obj-Scans-A	О, это я должен увидеть. Обязательно запиши видео. По моим данным, атмосфера здесь пропитана той же энергией прорывов, что мы видели раньше. Возможно, твои друзья-зомби научились её использовать.
+VoidMS_Dialogue_Obj-Scans-B	Правда, я отметил две точки, где концентрация намного выше. Возьмёшь атмосферный сканер и соберёшь больше данных?
+VoidMS_Dialogue_Obj-7-FirstScan	Я на первой точке, готовлю сканер.
+VoidMS_Dialogue_Obj-7-FirstScanCollected	Есть! Иду ко второй точке.
+VoidMS_Dialogue_Obj-7-Tendril_Hunter-A	Погоди! Этот кокон растёт с пугающей скоростью. Похоже, он питается от внешнего источника.
+VoidMS_Dialogue_Obj-7-Tendril_Hunter-B	У него два больших отростка, уходящих в почву, — как корни или сосудистая система. Ищи что-нибудь похожее на тот первый кокон. Нужно понять, с чем мы имеем дело.
+VoidMS_Dialogue_Obj-7-SecondScan	Я на второй точке. Беру образец.
+VoidMS_Dialogue_Obj-7-SecondScanCollected-A	Сканирование завершено, обе точки собраны!
+VoidMS_Dialogue_Obj-7-SecondScanCollected-B	Отлично! Хочу взглянуть на это, прежде чем передавать USI.
+VoidMS_Dialogue_Obj-7-Mission_Done_No_Tendril-A	Нашёл что-нибудь, что может быть связано с этим коконом?
+VoidMS_Dialogue_Obj-7-Mission_Done_No_Tendril-B	Пока нет! Ничего похожего не видел.
+VoidMS_Dialogue_Obj-7-Mission_Done_One_Tendril-A	Как успехи с поиском второго гнезда? Кокон всё ещё растёт.
+VoidMS_Dialogue_Obj-7-Mission_Done_One_Tendril-B	Там, где я уже был, его нет.
+VoidMS_Dialogue_Obj-7-Mission_Done_Lack_Tendril	Чёрт! Оно должно где-то быть! Мне нужно сделать ещё несколько замеров, так что продолжай искать или встречай меня на точке эвакуации.
+VoidMS_Dialogue_Obj-7-Mission_All_Tendril	У меня есть всё, что нужно. Встретимся на точке эвакуации?
+VoidMS_Dialogue_Discover_First_Nest-A	Кажется, я его нашёл.
+VoidMS_Dialogue_Discover_First_Nest-B	Да, похоже на то — кокон сейчас аж забился в конвульсиях! Что ты сделал?
+VoidMS_Dialogue_Discover_First_Nest-C	Уничтожил уменьшенную копию кокона. Из неё лезли зомби.
+VoidMS_Dialogue_Discover_First_Nest_Destroyed	Должен быть ещё один! Найдёшь — уничтожь. Кокон всё ещё растёт!
+VoidMS_Dialogue_Discover_Second_Nest_Destroyed-A	Второе гнездо уничтожено!
+VoidMS_Dialogue_Discover_Second_Nest_Destroyed-B	На этот раз никакой реакции. Не люблю, когда на один и тот же раздражитель разная реакция: значит, что-то изменилось.
+VoidMS_Dialogue_Discover_Empty_Area	Ничего важного тут нет. Зато эти припасы так и просятся в руки.
+VoidMS_Dialogue_Obj-8-ReturnExtract	Чёрт, помогите!! Кокон лопнул, и там что-то есть! Боже мой?!
+VoidMS_Dialogue_Outro-A	Циммерман. Циммерман! Как слышно?
+VoidMS_Dialogue_Outro-B	Здесь! Я здесь! Ты как будто волновался!
+VoidMS_Dialogue_Outro-C	Волновался только, что придётся отделять твои ошмётки от остальных.
+VoidMS_Dialogue_Outro-D	Но что это за тварь такая? Она создавала зомби — из ничего!
+VoidMS_Dialogue_Outro-E	Понятия не имею, и сейчас мне всё равно. Уходим отсюда.
+VoidMS_Dialogue_Outro-F	С полевой работой я точно завязал.
+VoidMS_Dialogue_Outro-G	Похоже, всем досталось. Возвращаем вас на «Эгиду»!
+VoidMS_Interact_Scanner	Установить сканер
+VoidMS_Interact_Shield-Recharge	Начать зарядку блока
+VoidMS_Interact_DoorLock	Запереть дверь
+VoidMS_Interact_DoorUnlock	Отпереть дверь
+VoidMS_Interact_ScannerPickUp	Подобрать сканер
+VoidMS_Objective_Path	Исследуйте район
+VoidMS_Objective_Seal	Почините базу
+VoidMS_Objective_Seal_Tracker	Починено барьеров: {0}/{1}
+VoidMS_Objective_SuitCharge	Начните зарядку блока
+VoidMS_Objective_Defend	Защитите {0}
+VoidMS_Objective_Scans	Проведите сканирование
+VoidMS_Objective_ScanPlace	Просканируйте {0}
+VoidMS_Objective_ScanPlaceSub	(Необязательно) Исследуйте {0}
+VoidMS_Objective_DestroyNest	Уничтожьте гнездо
+VoidMS_Objective_Reanimator	Убейте Реаниматора
+VoidMS_Objective_Barrier	Барьер {0}
+VoidMS_Objective_Scanning	{0}<color=#facd0b> \\\ Сканирование
+VoidMS_Objective_PickUpScanner	{0}<color=#facd0b> \\\ Заберите сканер
+VoidMS_Objective_ScanComplete	Сканирование завершено
+VoidMS_Zone_A	Зона A
+VoidMS_Zone_B	Зона B
+VoidMS_Zone_C	Зона C
+VoidMS_Zone_D	Зона D
+VoidMS_Zone_E	Зона E
+BonusStat_MovementSpeed	Скорость передвижения
+BonusStat_ReloadTime	Время перезарядки
+BonusStat_CritChance	Шанс крита
+BonusStat_MaxHealth	Макс. здоровье
+BonusStat_DamageResistance	Сопротивление урону
+BonusStat_HealthRegen	Регенерация здоровья
+BonusStat_FreeRevive	Бесплатное воскрешение
+BonusStat_AdditionalAggro	Агрессия
+BonusStat_AdditionalDamage	Бонусный урон
+BonusStat_DodgeChance	Шанс уклонения
+BonusStat_HdAmmoDamageModifier	HD-патроны: бонусный урон
+BonusStat_ExtraHdAmmoMagazines	HD-патроны: доп. магазины
+BonusStat_CritDamageMultiplier	Крит. урон
+BonusStat_WeaponAccuracy	Точность
+BonusStat_ReducedMovementPenalty	Скорость передвижения
+BonusStat_IncreasedDefenses	Защита
+BonusStat_IncreasedHealing	Лечение
+BonusStat_IncreasedReviveRadius	Радиус воскрешения
+BonusStat_IncreasedStunDuration	Длительность оглушения
+BonusStat_IncreasedSlowdown	Замедление
+BonusStat_IncreasedKnockback	Отбрасывание
+BonusStat_SelfHealing	Самолечение
+BonusStat_ApplyStatusEffectSet	Доп. статус
+BonusStat_AddPassiveAbility	Доп. пассивный навык
+BonusStat_StatusEffectSetLevel	ЗАГЛУШКА
+BonusStat_AddEntityBehaviours	ЗАГЛУШКА
+BonusStat_CooldownReduction	Перезарядка
+BonusStat_ProjectileDamage	Урон
+BonusStat_ProjectilePierce	Пробивание
+BonusStat_EntityLifespan	Длительность
+BonusStat_EntityScale	Размер объекта
+BonusStat_StatusEffectDuration	Длительность статуса
+BonusStat_TemporaryShieldDecayDelay	Задержка убывания щита
+BonusStat_TemporaryShieldValue	Прочность щита
+BonusStat_IncreasedMedkitHealth	Лечение аптечки
+BonusStat_WeaponScale	Размер
+BonusStat_WeaponTimeBetweenShots	Скорострельность
+BonusStat_StatusEffectWeaponDamage	Бонусный урон
+BonusStat_StatusEffectWeaponPierce	Пробивание
+BonusStat_StatusEffectDamageResistance	Сопротивление урону
+BonusStat_StatusEffectDOT	Урон
+BonusStat_StatusEffectWeaponTimeBetweenShots	Скорострельность
+BonusStat_StatusEffectMovementSpeed	Скорость передвижения
+BonusStat_StatusEffectScale	Масштаб статуса
+BonusStat_BehaviourWeapon	Поведение оружия
+BonusStat_StatusEffectKnockbackChance	Шанс отбрасывания
+BonusStat_WeaponRange	Дальность
+BonusStat_WeaponMagazineCapacity	Ёмкость магазина
+BonusStat_ProjectileAudibleRange	Радиус шума
+BonusStat_StatusEffectIncomingDamage	Входящий урон
+BonusStat_AdditionalExplodeRadius	Радиус взрыва
+BonusStat_ElementalSetLevel	Уровень стихийного комплекта
+BonusStat_MaxHealthMultiplier	Множитель макс. здоровья
+BonusStat_LiftUpTime	Время подъёма
+BonusStat_DelayDownTime	Задержка падения
+BonusStat_WeaponChargeSpeedMultiplier	Скорость заряда
+BonusStat_DamageFalloffRange	Дальность спада урона
+BonusStat_AmmoRecoveryTime	Время восполнения патронов
+BonusStat_EquippedMovementReductionMultiplier	Движение (в руках)
+BonusStat_FiringMovementReductionMultiplier	Движение (при стрельбе)
+BonusStat_OverheatDelay	Время остывания
+BonusStat_ModPowerCapacity	Мощность под модули
+BonusStat_ApplyHeal	Лечение
+BonusStat_StatusEffectMaxStacks	Макс. стаков
+BonusStat_DamagePierceAttenuation	Ослабление пробивания
+BonusStat_WeaponElementalEffectDuration	Длительность стихийного эффекта
+BonusStat_ProjectileImpactDamage	Урон
+BonusStat_WeaponPerfectReloadTimeWindow	Окно времени
+BonusStat_SharedPistolDamage	Урон пистолета
+BonusStat_SharedPistolStepUpDamage	Прирост урона за модуль
+BonusStat_WeaponStatModifier_Damage	Урон
+BonusStat_WeaponStatModifier_CritChance	Шанс крита
+BonusStat_WeaponStatModifier_CritDamage	Крит. урон
+BonusStat_WeaponStatModifier_Accuracy	Точность
+BonusStat_WeaponStatModifier_TimeBetweenShots	Время между выстрелами
+BonusStat_WeaponStatModifier_ChanceNotToConsumeAmmo	Шанс не потратить патрон
+SmokestackLiberator_desc	В духе перехода от армейской техники к полицейской Liberator отсылает к классической автоматической винтовке: бескомпромиссная марксманская винтовка с убийственной точностью и сквозной кинетической мощью.
+RubiconIgniter_desc	Создана с оглядкой на память о Фракии: термические пули прорезают толпы мертвецов, поджигая как можно больше целей.
+Ronson77-a_desc	Флагманская боевая винтовка Ronson. Большая дальность и стабильный урон. Если видите наёмника с Ronson, скорее всего, это 77-a.
+RonsonWP79_desc	Первая попытка Ronson перевести модель '70 на белый фосфор была рабочей, хоть и грубой. Спустя несколько итераций WP 79 доводит конструкцию до совершенства: в режиме очередей каждый третий выстрел — тяжёлым калибром, что даёт максимальный удар, пока разгорается пламя.
+RancorRazorEdge_desc	Полностью автоматическая винтовка, с огромной скоростью выпускающая зазубренные стреловидные дротики из сплава. Разрушительна против мягких целей и плотных орд.
+MorlokBlizzard_desc	Morlok одними из первых вывели на рынок ручное замораживающее оружие с простыми, но эффективными патронами на жидком азоте. Blizzard — лучшая криогенная штурмовая винтовка.
+HVM055_desc	Флагманская штурмовая винтовка HVM полюбилась многим наёмникам благодаря простой конструкции и надёжной эффективности.
+CMPolaris_desc	Polaris популярна среди гражданских и начинающих наёмников: её пули несут уникальное магнитно-резонансное поле CM, благодаря которому вы всегда попадаете в цель.
+HVM052_desc	Прототип штурмовой винтовки HVM. Было решено, что жертвовать скорострельностью и перезарядкой ради крупного калибра — не для серии 05x. Теперь вы можете решить сами с этим чертежом.
+ShotliteEagle_desc	Shotlite вышла на рынок марксманских винтовок с тяжёлым калибром, пробивающим несколько целей с высоким шансом критического урона. В сочетании с фирменной лёгкой рамой Eagle задаёт новый стандарт марксманской винтовки.
+SmokestackPioneer_desc	Жемчужина линейки: Pioneer сочетает стиль револьвера Дикого Запада с высокотехнологичной смертоносностью. Лейденское ядро повышает шанс сокрушительных критических ударов, а запатентованная технология «Веерной стрельбы» даёт настоящую мощь фронтира.
+RubiconT9_desc	Термический пистолет, прожигающий цели насквозь.
+Ronson46_desc	Ronson обычно не жалует малый калибр. Но успехи в нано-магазинах заставили R&D проверить возможность генерировать боеприпасы на лету. Экспериментальный Ronson 46 синхронизирует наносборщик с умными датчиками попаданий и восполняет патрон только при регистрации критического попадания.
+HVM019_desc	Когда USI переключились с армии на полицию, HVM быстро выпустили надёжный пистолет. Хороший удар и вместительный магазин.
+MorlokVoltaicBolter_desc	Опираясь на успех дробовика Thundershock, Morlok быстро выпустили целую линейку энергетического оружия. Voltaic Bolter стал первым в этой весьма успешной линейке.
+HIKSG44_desc	После расформирования спецназа после Фракии и провала армий наёмников USI заключили с HIKS контракт на перевооружение правоохранительных подразделений. Результатом стал G44 — классический револьвер для самых закалённых офицеров.
+CMPulsar_desc	При быстрой стрельбе Pulsar быстро расправляется с врагами, но если не торопиться и дать термоядерному конденсатору накопить заряд, плазма уничтожит не только цель, но и всё за ней.

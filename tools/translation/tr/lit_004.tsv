@@ -1,0 +1,174 @@
+ModeEradication_Dialogue_Intro_0	Тут зомби кишмя кишат. Задача на сегодня простая — перебить всех до единого!
+ModeEradication_Dialogue_Intro_1	Учёным, изучавшим этот район, пришлось бежать, когда сюда хлынуло сразу несколько орд. Расчистим территорию, чтобы они могли вернуться!
+ModeEradication_Dialogue_Intro_2	Здесь залежи ценных минералов. Беда в том, что шахтёров сюда не пустишь — зомби набито под завязку. Ну, вы знаете, что делать!
+ModeEradication_Dialogue_Intro_3	В чём беда этого места? Слишком много чёртовых зомби. Выжгите их подчистую!
+ModeEradication_Dialogue_Win_0	Похоже, это последние. Иду на посадку.
+ModeEradication_Dialogue_Win_1	Подтверждаю: район чист! Возвращаемся на базу.
+ModeEradication_Dialogue_Win_2	Чистая работа! Сматываемся.
+ModeEradication_Dialogue_Win_3	Сканеры молчат — похоже, вы перебили всех до последнего. Готовьтесь к эвакуации!
+ModeEradication_Dialogue_WaveStart_0	Сканеры горят, как новогодняя ёлка. К вам прёт целая толпа!
+ModeEradication_Dialogue_WaveStart_1	Заряжай! Вижу орду на подходе!
+ModeEradication_Dialogue_WaveStart_2	Орда злая как чёрт и идёт прямо на вас!
+ModeEradication_Dialogue_WaveStart_3	Приготовьтесь, к вашей позиции стягивается куча врагов!
+ModeEradication_Dialogue_WaveClear_0	Сверху всё чисто. Переведите дух и перезарядитесь.
+ModeEradication_Dialogue_WaveClear_1	Пока тихо, но ухо востро!
+ModeEradication_Dialogue_WaveClear_2	Район чист! Только не расслабляйтесь.
+ModeEradication_Dialogue_WaveClear_3	На этот раз всё!
+ModeEradicationTimed_Title	Девятый вал
+ModeEradicationTimed_Desc_MissionCard	Район захлестнула нечисть. Уничтожьте не меньше {0} врагов
+ModeEradicationTimed_Intro	Продержитесь!
+ModeEradicationTimed_Obj_WaitingPeriod_Desc	Косите врагов!
+ModeEradicationTimed_Dialogue_Win_0	Вот это я понимаю! Мы положили достаточно, чтобы нам заплатили. Уходим!
+ModeEradicationTimed_Dialogue_Win_1	Численность зомби в районе стабилизировалась. Похоже, вы своё отработали. Готовлю эвакуацию.
+ModeEradicationTimed_Dialogue_Win_2	Снимаю шляпу! За такое короткое время вы сделали очень много. Уходим отсюда!
+ModeEradicationTimed_Dialogue_Win_3	Похоже, этого хватит, отличная работа. Пора домой, на «Эгиду»!
+ModeEradicationTimed_Dialogue_Lose_0	Ничего не выходит, их слишком много. Вытаскиваю вас!
+ModeEradicationTimed_Dialogue_Lose_1	Сканеры сейчас задымятся! Мы их даже не поцарапали — уходим!
+ModeEradicationTimed_Dialogue_Lose_2	Такого уговора не было! У вас не было ни шанса. Всё, захожу на посадку.
+ModeEradicationTimed_Dialogue_Intro_0	Зомби плодятся как кролики. Перебить всех невозможно, но пустить им кровь мы точно можем!
+ModeEradicationTimed_Dialogue_Intro_1	Две огромные орды вытеснили из соседних районов, и здесь они слились в одну. Нужно перебить как можно больше!
+ModeEradicationTimed_Dialogue_Intro_2	Высаживаю вас прямо в пекло! Угроза здесь — хоть святых выноси. Задайте им жару, валите сколько сможете!
+ModeEradicationTimed_Dialogue_Intro_3	Там внизу их тьма-тьмущая! Всех не перебить, так что валите сколько сможете. Помните: наша задача — проредить поголовье!
+ModeEradicationTimed_Dialogue_WaveStart_0	Не зевайте, идёт орда!
+ModeEradicationTimed_Dialogue_WaveStart_1	Враги прут со всех сторон!
+ModeEradicationTimed_Dialogue_WaveStart_2	Похоже, они вас учуяли — будьте наготове!
+ModeEradicationTimed_Dialogue_WaveStart_3	Орда берёт вас в клещи!
+ModeEradicationTimed_Dialogue_WaveStart_4	К вам гости. Заряжай!
+ModeDroneDefend_Desc_Ingame	Дрон-разведчик должен просканировать местность в поисках улик: откуда взялись новые зомби и прорывы. Пока он сканирует, он беззащитен. Проследите, чтобы он закончил работу.
+ModePods_Desc	Разбейте гнёзда, чтобы выманить зомби-босса, а затем прикончите его
+ModePods_Intro1	Сегодня — осторожнее! Показатели этого гигантского кокона зашкаливают, а то, что внутри, похоже, набирает силу. Пора с ним кончать!
+ModePods_Intro2	Тут вырос ещё один мерзкий зомби-кокон! Разнесите его и разберитесь с тем, что внутри!
+ModePods_Intro3	По всей системе растут гигантские коконы, и с каждым днём их всё больше. Созрев, они становятся серьёзной угрозой, поэтому USI платят за их уничтожение не скупясь!
+ModePods_Intro4	Что сидит в этом огромном коконе, мы точно не знаем, но ясно одно: орешек будет крепкий. Будьте начеку!
+ModePods_Intro5	Сегодня наша цель — ещё одно большое гнездо коконов. Тактику выбирайте сами, но то, что сидит в главном коконе, чертовски сильно — так что берегитесь!
+ModePods_WaveStart1	Главный кокон можно ослабить, если сначала разбить мелкие гнёзда. Но решать вам!
+ModePods_WaveStart2	По нашим данным, если уничтожить гнёзда, главный кокон ослабнет. Как действовать — решайте сами!
+ModePods_WaveStart3	Мелкие гнёзда подпитывают главный кокон. Разбейте их — и то, что вот-вот вылупится, будет слабее!
+ModePods_WaveStart4	Можно сразу брать большой кокон, но это рискованно. Если разбить гнёзда, он ослабнет.
+ModePods_WaveStart5	Большой кормится от гнёзд, разбросанных вокруг. Можно сначала заняться ими.
+ModePods_WaveStart6	Разбейте гнёзда, чтобы ослабить главный кокон, или идите напролом — решать вам!
+ModePods_PodKilled1	Ого! Главный кокон аж передёрнуло — продолжайте!
+ModePods_PodKilled2	Вот это ему не понравилось! Так держать!
+ModePods_PodKilled3	Гнездо уничтожено, главный кокон ослаб!
+ModePods_PodKilled4	Главный кокон получил своё, отличная работа!
+ModePods_Win1	Чистая работа! Уходим отсюда!
+ModePods_Win2	Отличная работа — такую махину завалили! Захожу на посадку.
+ModePods_Win3	Я в вас и не сомневался! Готовьтесь к эвакуации!
+ModePods_Win4	Это было впечатляюще! Лечу за вами.
+ModePods_AllDestroyed_0	Это было последнее гнездо! Теперь займитесь большим!
+ModePods_AllDestroyed_1	Здоровяк на подходе, валите его!
+ModePods_AllDestroyed_2	С гнёздами покончено — теперь босс!
+Extraction_BossFight_InZone_ToastDesc	Выйдите из зоны поражения
+Extraction_Dialogue_BossSpawn	Ого, это ещё что за чудище? Пока оно там, я не сяду. Уберите его!
+Extraction_Dialogue_BossSupplyDrop_0	USI платят премию за альфа-зомби. Бонусный сейф уже летит!
+Extraction_Dialogue_BossSupplyDrop_1	За крупную дичь положена премия. USI высылают вам бонус!
+Extraction_Dialogue_BossSupplyDrop_2	Чем больше шкаф, тем громче падает. Начальство шлёт бонус.
+Extraction_Dialogue_BossSupplyDrop_3	Цель уничтожена, подтверждаю! За устранение угрозы к вам летит бонусный сейф.
+ModeUplink_Title	Канал связи
+ModeUplink_Dialogue_Win_0	Похоже, данные у нас. Отличная работа! Готовлю эвакуацию.
+ModeUplink_Dialogue_Win_1	Данные в кармане! Теперь нам заплатят. Лечу за вами!
+ModeUplink_Dialogue_Win_2	Пришло подтверждение: данные успешно загружены. Уходим отсюда.
+ModeUplink_Dialogue_Lose_0	Время вышло. Забудьте про данные, уходим.
+ModeUplink_Dialogue_Lose_1	Окно закрылось, данных маловато. Готовьтесь к эвакуации.
+ModeUplink_Dialogue_Lose_2	Да чёрт с ними, с данными, — тут становится слишком жарко. Вытаскиваю вас.
+ModeUplink_Dialogue_Intro_0	Местный исследовательский центр собирал данные об орде. Учёные вот-вот начнут загрузку, но работающие передатчики притягивают зомби как магнит. Защитите их!
+ModeUplink_Dialogue_Intro_1	Когда район наводнили зомби, здесь бросили банк сверхсекретных данных. Их нужно перекачать на новое место. Охраняйте передатчики, пока они работают.
+ModeUplink_Dialogue_Intro_2	Сегодня — без лишних вопросов! USI нужны данные с ближайшего объекта. Охраняйте передатчики, пока идёт загрузка!
+ModeUplink_Dialogue_Intro_3	На старом заводе Critical Mass неподалёку хранятся сверхсекретные сведения о прототипах оружия. Нам поручено охранять передатчики, пока данные выкачивают.
+ModeUplink_Dialogue_Intro_4	Данные USI здесь не защищены от энергетических всплесков прорывов. Их выкачивают и перевозят в другое место. Наша задача — чтобы всё прошло без сучка без задоринки!
+ModeUplink_Dialogue_Round_Start_0	Блоки готовятся к передаче данных. Бегом туда и охраняйте их.
+ModeUplink_Dialogue_Round_Start_1	Передатчики раскручиваются. Не дайте их повредить, пока идёт загрузка.
+ModeUplink_Dialogue_Round_Start_2	Передача данных пошла. К блокам!
+ModeUplink_Dialogue_Round_Start_3	Канал устанавливается, блоки выходят на связь.
+ModeUplink_Dialogue_Round_Start_4	Следующая порция данных готова к загрузке. Не дайте передатчику заглохнуть!
+ModeUplink_Dialogue_Round_End_0	Текущие передатчики отключают, пока мы не собрали всех зомби в округе.
+ModeUplink_Dialogue_Round_End_1	Передатчики уходят в спячку. Помните: чинить их можно и когда они не работают.
+ModeUplink_Dialogue_Round_End_2	На текущих передатчиках помехи. Переключаемся на другие.
+ModeUplink_Dialogue_Round_End_3	Меняем передатчики из соображений безопасности. Мало ли кто ещё пытается к нам подключиться.
+ModeUplink_Dialogue_Beacon_Down_0	Один из передатчиков отказал. Почините, иначе нам крышка.
+ModeUplink_Dialogue_Beacon_Down_1	Почините повреждённый передатчик, иначе он не будет грузить данные. Когда работают все передатчики, сигнал сильнее.
+ModeUplink_Dialogue_Beacon_Down_2	Похоже, один из передатчиков сгорел. Почините его, чтобы загрузка пошла дальше.
+ModeDroneRecon_Dialogue_Intro_0	В районе появились аномалии. Высаживаю вас с дроном. Проводите его к точкам сканирования и верните целым и невредимым!
+ModeDroneRecon_Dialogue_Intro_1	По всему району скачут странные энергетические сигналы. Запускайте дрон и прикрывайте его, пока он делает своё дело!
+ModeDroneRecon_Dialogue_Intro_2	Здесь нашли какие-то странные артефакты! Откуда они — никто не знает, а данных мало. Берите дрон и просканируйте их.
+ModeDroneRecon_Dialogue_Intro_3	Аномальные тепловые сигнатуры сбоят здесь всё подряд. Просканируйте их дроном, и мы доставим данные в USI в целости.
+ModeDroneRecon_Dialogue_LocationScanned_0	Скан получен! Держитесь рядом с дроном, пока он летит к следующей точке.
+ModeDroneRecon_Dialogue_LocationScanned_1	Есть! Прикрывайте дрон в пути.
+ModeDroneRecon_Dialogue_LocationScanned_2	Отлично, двигаемся к следующей.
+ModeDroneRecon_Dialogue_LocationScanned_3	Цель подтверждена! Дрон наводится на следующую точку — берегите его как зеницу ока.
+ModeDroneRecon_Dialogue_Win_0	Все точки подтверждены, данные у нас. Ведите дрон, и уходим отсюда!
+ModeDroneRecon_Dialogue_Win_1	Это была последняя, молодцы! Ведите дрон к эвакуации.
+ModeDroneRecon_Dialogue_Win_2	Все аномалии просканированы, данные у нас. Пора и честь знать!
+ModeDroneRecon_Dialogue_Lose_0	Дрон сгорел! Миссия сорвана — иду на эвакуацию.
+ModeDroneRecon_Dialogue_Lose_1	Они разнесли дрон, миссия провалена! Двигайтесь в зону эвакуации!
+ModeDroneRecon_Dialogue_Lose_2	Дрон сбит! Без него цели не просканировать — уходим.
+ModeDroneRecon_Dialogue_OnDroneDamage_0	У дрона есть встроенная система самообороны — она срабатывает, когда ему слишком сильно достаётся.
+ModeDroneRecon_Dialogue_OnDroneDamage_1	Дрону досталось. Его нужно сохранить целым, иначе миссию не выполнить.
+ModeDroneRecon_Dialogue_OnDroneDamage_2	Защищайте дрон любой ценой. Без него данных нам не видать!
+ModeRescue_Dialogue_Intro_1	Пришёл новый приказ. Совсем недавно раненый наёмник включил спасательный маяк.
+ModeRescue_Dialogue_Intro_2	Планы меняются, на «Эгиду» пока не летим. В этом районе подбили наёмника — надо его найти!
+ModeRescue_Dialogue_Intro_3	Стоп! Работа здесь ещё не закончена. Неподалёку сработал спасательный маяк, но врагов тут видимо-невидимо.
+ModeRescue_Dialogue_Intro_4	Только что сообщили: наёмник попал в беду и включил аварийный маяк. Похоже, у нас поисково-спасательная операция!
+ModeRescue_Dialogue_StartOfWave_1	Сигнал пропал, а в районе полно врагов. Перебейте их и найдите наёмника!
+ModeRescue_Dialogue_StartOfWave_2	Спасательный сигнал погас — значит, дело плохо! Валите всё, что видите!
+ModeRescue_Dialogue_StartOfWave_3	Видно, сигнал бедствия привлёк слишком много внимания! Здесь огромная орда — перебейте её и найдите наёмника!
+ModeRescue_Dialogue_StartOfWave_4	Чёрт, точных координат нет, сигнал пропал. Сметайте всё на своём пути и найдите наёмника!
+ModeRescue_Dialogue_EndOfWave_1	Впереди огромная тварь! Вы на верном пути, вперёд!
+ModeRescue_Dialogue_EndOfWave_2	Неподалёку от вас что-то крупное! Вы идёте в правильную сторону, продолжайте!
+ModeRescue_Dialogue_EndOfWave_3	Держите курс! Уже недалеко, но впереди огромная тварь!
+ModeRescue_Dialogue_EndOfWave_4	Вы движетесь к цели. Вперёд, но на подходе угроза!
+ModeRescue_Dialogue_Win_1	Отличная работа! Лечу за вами. Медики на «Эгиде» уже ждут!
+ModeRescue_Dialogue_Win_2	Захожу на посадку! Медбригада наготове!
+ModeRescue_Dialogue_Win_3	Цель подтверждена! Готовьтесь к эвакуации. Предупрежу «Эгиду»!
+ModeRescue_Dialogue_LocateRescuee_1	Сверху всё чисто. Нашли цель?
+ModeRescue_Dialogue_LocateRescuee_2	Район чист. Сяду, как только дадите знать, что нашли его!
+ModeRescue_Dialogue_LocateRescuee_3	Для эвакуации чисто. Дайте знать, как найдёте бедолагу!
+SupplyDrop_Dialogue_Incoming_0	Спорим, вам не помешает подкрепиться? Отправляю припасы!
+SupplyDrop_Dialogue_Incoming_1	Не давайте запасам иссякнуть. Сброс на подлёте!
+SupplyDrop_Dialogue_Incoming_2	Внимание, сбрасываю припасы!
+SupplyDrop_Dialogue_Incoming_3	Посылка с припасами летит к вам!
+GatherTrigger_TriggeredByOther	{0} объявляет сбор
+Story_InvestigateAsteroid_Desc	[r]Астероид, сбивший[/r] корабль, найден на [r]Трусгане. Отправляйтесь к месту[/r] падения и обезопасьте его.
+InvAsteroid_Dialogue_1_a	Ближе подлететь не могу!
+InvAsteroid_Dialogue_1_b	Астероид, который нас сбил, пропахал весь этот район. Где именно он остановился, неизвестно, но USI засекли его где-то к северу от лаборатории Regen.
+InvAsteroid_Dialogue_1_c	С лабораторией связи нет никакой, так что гляди в оба.
+InvAsteroid_Dialogue_2_a	Астероид снёс дорогу, тут не пройти.
+InvAsteroid_Dialogue_2_b	Хм, спутник показывает просеку слева от тебя. Крюк, конечно, но она должна вывести обратно на главную дорогу.
+InvAsteroid_Dialogue_3_a	Я снова на дороге. Пришлось прочесать лес — там зомби было как грибов после дождя!
+InvAsteroid_Dialogue_3_b	Пробирайся к лаборатории. Будем надеяться, главный корпус ещё держится.
+InvAsteroid_Dialogue_4_a	Астероид пропахал тут всё насквозь, на ту сторону не перебраться. Придётся импровизировать.
+InvAsteroid_Dialogue_7A-RecKey_a	Я у входа в комплекс Regen, но он наглухо закрыт!
+InvAsteroid_Dialogue_7A-RecKey_b	Эй! Есть там кто живой?
+InvAsteroid_Dialogue_7A-RecKey_c	Что? Кто это?
+InvAsteroid_Dialogue_7A-RecKey_d	Помогите! Я заперт в комплексе, тут повсюду эти твари!
+InvAsteroid_Dialogue_7A-RecKey_e	Мне нужно пройти через лаборатории, откроешь?
+InvAsteroid_Dialogue_7A-RecKey_f	Двери я не открою, слишком опасно! Пущу тебя через эти ворота, но предупреждаю: там их целая орда!
+InvAsteroid_Dialogue_7A-RecKey_g	Открывай!
+InvAsteroid_Dialogue_7B_Thanks_a	Ого! Ты ещё живой? Вытащишь меня отсюда?
+InvAsteroid_Dialogue_7B_Thanks_b	Если не пропустишь меня через лаборатории, отсюда вообще никто не выберется!
+InvAsteroid_Dialogue_7B_Thanks_c	Ладно, ладно, открываю! Я просто хочу поскорее выбраться отсюда! Как войдёшь — запечатаю двери.
+InvAsteroid_Dialogue_7C_WatchOut_b	ДОБРО ПОЖАЛОВАТЬ В КОМПЛЕКС ТЕРРАФОРМИРОВАНИЯ REGEN. ВМЕСТЕ МЫ СДЕЛАЕМ БУДУЩЕЕ ЗЕЛЕНЕЕ.
+InvAsteroid_Dialogue_8_RecDoor_b	За стойкой регистрации есть аптечка, если надо подлататься.
+InvAsteroid_Dialogue_9_DoorTimer_a	Дверь заперта. Тут есть обходной путь?
+InvAsteroid_Dialogue_9_DoorTimer_b	Погоди, сейчас взломаю.
+InvAsteroid_Dialogue_9_DoorTimer_c	Когда эти твари начали захватывать комплекс, включились протоколы экстренной биологической изоляции.
+InvAsteroid_Dialogue_9B_RightPath_a	Я на верном пути — астероид прошил весь комплекс насквозь.
+InvAsteroid_Dialogue_9B_RightPath_b	Будем надеяться, далеко он не улетел. Держи меня в курсе!
+InvAsteroid_Dialogue_10_DoorOpen_a	Взломал — есть! Ох, да у тебя там дел по горло!
+InvAsteroid_Dialogue_11_Atrium_a	Сейчас ты войдёшь в Биолабораторию № 4.
+InvAsteroid_Dialogue_11_Atrium_b	Внутри тебя запрёт, пока со всеми «загрязнителями» не будет покончено.
+InvAsteroid_Dialogue_11B_ScientistHey	Эй! Я здесь!
+InvAsteroid_Dialogue_12_Scientist_a	Ты добрался! Сейчас соберу вещи и...
+InvAsteroid_Dialogue_12_Scientist_b	Не так быстро! Мне нужно обезопасить место падения астероида, который тут всё разворотил.
+InvAsteroid_Dialogue_12_Scientist_c	Ты что, бросишь меня тут?!
+InvAsteroid_Dialogue_12_Scientist_d	Там тебе безопаснее — ты же как-то продержался до сих пор!
+InvAsteroid_Dialogue_12_Scientist_e	Разберусь с астероидом — и вернусь за тобой до прилёта эвакуации.
+InvAsteroid_Dialogue_12_Scientist_f	Ладно, логично. Только не забудь про меня!
+InvAsteroid_Dialogue_12_Scientist_g	Держи мою карту доступа — она откроет остальные заблокированные лаборатории.
+InvAsteroid_Dialogue_13_TargetLoc_a	Я в конце следа астероида. Эта штука огромная!
+InvAsteroid_Dialogue_13_TargetLoc_b	Докладываю! Иду на эвакуацию...
+InvAsteroid_Dialogue_13_TargetLoc_c	Ого! Это ещё что за чертовщина? Пока она там, я не сяду, уничтожь её!
+InvAsteroid_Dialogue_14_MissionComplete_a	Чисто!
+InvAsteroid_Dialogue_14_MissionComplete_b	Отличная работа, снимаю шляпу! Готовься к эвакуации.
+InvAsteroid_Dialogue_14_MissionComplete_c	В лабораториях прячется учёный. Я обещал, что заберём его с собой.
+InvAsteroid_Dialogue_14_MissionComplete_d	Подлатайся на борту, потом заберём его — и валим отсюда к чертям!
