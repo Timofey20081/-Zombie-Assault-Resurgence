@@ -11,7 +11,7 @@ import glob, json, re, sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 import za_build as B
 
-W = "/home/claude/work/tr"
+W = os.path.join(os.environ.get("ZA_WORK") or os.path.abspath("work"), "tr")  # env ZA_WORK, иначе ./work
 def load(pat):
     d = {}
     for f in sorted(glob.glob(f"{W}/{pat}")):

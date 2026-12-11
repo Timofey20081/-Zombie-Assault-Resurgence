@@ -46,7 +46,9 @@ dotnet build -c Release
 
 ## Сборка перевода
 
-Скрипты на Python 3 (UnityPy, lz4, Pillow, numpy, pymorphy3). Пути к рабочей папке заданы в начале скриптов (`W = ...`), поправьте под себя.
+Скрипты на Python 3 (UnityPy, lz4, Pillow, numpy, pymorphy3). Рабочая папка задаётся переменной окружения `ZA_WORK` (по умолчанию `./work` относительно текущей папки); в ней ожидаются `tr/` (TSV перевода и `en_all.json`), `extract/`, `out/`, `vo/`, `snd/ww2ogg/`, `tex/fonts/`, `fonts/gf/ofl/`. Для `sfx_pack.py` путь к установленной игре задаётся `ZA_GAME` (по умолчанию `./game`).
+
+Пример: `ZA_WORK=~/za_work python3 tools/translation/za_build.py check`
 
 1. `za_build.py check`: проверка перевода (плейсхолдеры, теги, разделители, переносы).
 2. `za_variants.py OUT`: четыре варианта (авторский/точный × русские/английские названия) в XML.
