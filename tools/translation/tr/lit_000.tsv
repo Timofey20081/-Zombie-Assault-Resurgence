@@ -1,0 +1,69 @@
+ChatMessage_NeedHealing	Подлатайте меня!
+ChatMessage_Thanks	Спасибо, выручил!
+ChatMessage_OnMyWay	Уже бегу!
+ChatMessage_NeedBackup	Нужна подмога!
+ChatMessage_WatchOut	Берегись!
+ChatMessage_StayTight	Держимся кучнее!
+HoldToSkip	Удерживайте для пропуска
+ExtractionComplete	Эвакуация прошла успешно
+ExtractionFailed	Эвакуация сорвана
+CallForHelp!	ПОЗОВИТЕ НА ПОМОЩЬ!
+SelfReviveTip	Вколите стимулятор и возвращайтесь в бой, пока не истекло время!
+TeamReviveTip	Вколите стимулятор и снова в строй — или ждите, пока вас поднимут товарищи.
+RewardResult_WasDowned	Повержен
+RewardResult_FullTeamExtraction	Эвакуация в полном составе
+RewardResult_RushExtraction	Под огнём
+assault_Desc	Быстрый и смертоносный: носится по полю боя и готов к любому повороту событий.
+blackops_Desc	Скользит в тенях и бьёт без промаха — цель даже не успевает понять, откуда пришла смерть.
+squadcommander_Desc	Воодушевляет союзников и ведёт отряд к победе, полагаясь на продуманную тактику.
+assault_dash_Desc	Резкий бросок, чтобы унести ноги... или влететь в самую гущу.
+assault_pds_Desc	Бьёт физическим уроном по всем врагам вокруг вас — во все стороны разом.
+assault_adrenaline_desc	Разгоняет всё сразу: бег, темп стрельбы и перезарядку.
+assault_go_dark_title	Уйти в тень
+assault_go_dark_desc	На время делает вас невидимым — и враги разом теряют к вам всякий интерес.
+assault_terminate_desc	Выпускает перед вами энергетическое поле, которое катится вперёд. Тем, кто вас не заметил, достаётся вдвое.
+assault_squad_orders_desc	Повышает урон и защиту всех союзников рядом с вами.
+assault_hornets_nest_desc	Выпускает рой белых энергетических ракет, и каждая сама находит свою жертву. Бьют без промаха и больно — до 12 врагов на экране.
+DashViciousTackleTitle	Таран
+DashViciousTackleDesc	Расшвыривает всех, в кого вы врезаетесь, а личинок и ползунов размазывает на месте.
+DashCriticalEnduranceDesc	После рывка сопротивления растут на 10% на 4 с.
+DashDropnRollTitle	Сбить пламя
+DashDropnRollDesc	Рывок снимает все эффекты периодического урона и на 3 сек повышает шанс уклонения на 20%.
+DashMotionMunitionTitle	Перезарядка на бегу
+DashMotionMunitionDesc	Рывок заодно перезаряжает оружие в руках.
+DashLeavingPresentTitle	Подарочек на прощание
+DashLeavingPresentDesc	Совершая рывок, вы оставляете за собой гранату. Она наносит {0} физического урона.
+DashRelayRaceDesc	В конце рывка Командир отряда и все наёмники в радиусе 5 получают +25% к скорости передвижения на 5 сек. Но перезарядка способности утраивается.
+KineticBurstExplosiveAdditivesDesc	Радиус Кинетического взрыва увеличивается до 4 м.
+KineticBurstTightlyPackedChargeTitle	Плотная набивка
+KineticBurstStackedChargesTitle	Про запас
+KineticBurstStackedChargesDesc	Добавляет ещё два заряда Кинетического взрыва, у каждого своя перезарядка.
+KineticBurstChargedBurstDesc	Удерживайте кнопку, чтобы накачать радиус и урон — вплоть до 250%.
+KineticBurstHoloDistractionTitle	Голографическая обманка
+KineticBurstHoloDistractionDesc	На вашем месте возникает голограмма, на которую клюют враги. Через 3 сек она взрывается и наносит {0} энергетического урона.
+KineticBurstExposedTitle	Без прикрытия
+KineticBurstExposedDesc	Враги в радиусе 6 м, пережившие взрыв, оглушаются на 2 секунды и становятся уязвимыми.
+AdrenalineDesperateLethalityTitle	Отчаянная ярость
+AdrenalineIgnorethePainTitle	Боли нет
+AdrenalineIgnorethePainDesc	Пока бушует Адреналин, вы получаете {0}% сопротивления физическому, термическому, криогенному и коррозийному урону.
+AdrenalineDeadlyThrillDesc	Каждое убийство под Адреналином восстанавливает вам 0,5% здоровья.
+AdrenalineMurderousRetributionTitle	Кровавая расплата
+AdrenalineMurderousRetributionDesc	Враги взрываются при смерти и оглушают соседей на 0,25 секунды.
+AdrenalineConserveAmmoTitle	Береги патроны
+AdrenalineConserveAmmoDesc	Пока действует Адреналин, оружие может выстрелить, не потратив патрон.
+TerminateObliterateTitle	Стереть в порошок
+TerminateResidualEnergyDesc	Ликвидация оставляет на земле опасную зону: каждые 0,2 сек в течение 3 сек она наносит 2,5% урона способности.
+TerminateRoundTripDesc	Поле урона больше не исчезает в конце пути, а возвращается обратно — но каждый проход наносит 75% урона.
+TerminateEmpoweringFieldDesc	Поле ползёт со скоростью 60% от обычной, зато выстрелы сквозь него бьют в 1,5 раза сильнее.
+GoDarkGhostlyManeuversDesc	На 3 секунды вы проходите сквозь врагов, как призрак.
+GoDarkPartingGiftTitle	Сюрприз
+GoDarkPartingGiftDesc	Выходя из тени, вы оглушаете всех врагов в радиусе 2,5 м на 2 секунды.
+GoDarkSubsonicSilencerDesc	Стрельба больше не выдаёт вас — невидимость сохраняется.
+GoDarkShadowStepDesc	Перезарядка вдвое короче, но в тени вы проводите на 25% меньше времени.
+GoDarkIntoTheNightTitle	Раствориться в ночи
+GoDarkIntoTheNightDesc	Уход в тень снимает негативные эффекты и восстанавливает 25% здоровья.
+SquadOrdersCheckYourCornersTitle	Смотри по углам
+SquadOrdersStackUpDesc	Наёмники за пределами ауры Приказов бегут быстрее, когда спешат к Командиру отряда.
+SquadOrdersLethalPreparationsDesc	Союзники, перезаряжающиеся в ауре, могут зарядить усиленные HD-патроны.
+SquadOrdersCoordinatedAttackTitle	Слаженный удар
+SquadOrdersCoordinatedAttackDesc	Когда союзники в радиусе Приказов бьют по той же цели, что и Командир, они наносят больше урона. Чем больше стрелков, тем выше бонус: 4% вдвоём, 8% втроём и 12% всей командой.

@@ -1,0 +1,295 @@
+HealingTetherExtendedReleaseTitle	Пролонгированное действие
+HealingTetherExtendedReleaseDesc	Периодическое лечение усилено на 20%
+ChemicalAdaptionSynthesizedViolenceTitle	Синтезированная жестокость
+ChemicalAdaptionSynthesizedViolenceDesc	Убийства продлевают Химическую адаптацию на 0,1 секунды (максимум 5 секунд)
+ChemicalAdaptionCausticBurnTitle	Едкий ожог
+ChemicalAdaptionCausticBurnDesc	Шанс 25% вызвать кровотечение с физическим уроном. Кровотечение длится 3 секунды и наносит 25% урона пули
+ChemicalAdaptionChaosTheoryTitle	Теория хаоса
+ChemicalAdaptionChaosTheoryDesc	Химическая адаптация действует и на оружие союзников в радиусе игрока (4 м), но только на 25%
+ChemicalAdaptionVitalityHypothesisTitle	Гипотеза жизненной силы
+ChemicalAdaptionVitalityHypothesisDesc	При активации способности испускается лечебный импульс. Каждый союзник в радиусе 4 получает лечение
+ChemicalAdaptionVigorousOutbreakTitle	Бурная вспышка
+ChemicalAdaptionVigorousOutbreakDesc	Убитые враги выпускают небольшое облако радиусом 1,5 м на 1 с. Все враги в облаке становятся уязвимыми
+BioStimProlongedEffectTitle	Продлённый эффект
+BioStimProlongedEffectDesc	Длительность увеличена на 6 секунд
+BioStimCognitiveRecalibrationTitle	Когнитивная перекалибровка
+BioStimCognitiveRecalibrationDesc	Под действием биостимулятора перезарядка активных способностей сокращается на тот же процент, что и прибавка к урону и защите. Скорость передвижения повышается на тот же процент, что и урон
+BioStimScienceLessonTitle	Урок науки
+BioStimScienceLessonDesc	Биостимулятор действует и на союзников в радиусе игрока (4 м) в момент применения, но только на 25% эффективности
+BioStimSustainedPotencyTitle	Стойкая сила
+BioStimSustainedPotencyDesc	Перезарядка ×1,5 за усиление ×2
+BioStimSharedApplicationsTitle	Общее применение
+BioStimSharedApplicationsDesc	Биостимулятор можно применять на других игроков. Нажмите, чтобы применить на себя, удерживайте, чтобы прицелиться.
+CoatedBulletsTitle	Пули с покрытием
+CoatedBulletsDesc	Каждые несколько выстрелов делают врага уязвимым.
+CoatedBulletsUpgradeDesc	Число выстрелов: {0}¶Длительность: {1} с {2:¶>> Действует на боссов; ; }
+EnchancedReviveTitle	Улучшенное воскрешение
+EnhancedReviveDesc	Шанс 10/15/20% не потратить воскрешение.
+ImprovedFormulasTitle	Улучшенные формулы
+ImprovedFormulasDesc	Усиливает всё лечение, исходящее от вас.
+ImprovedFormulasUpgradeDesc	Сила лечения: +{0:0.0}%
+MaimingCritTitle	Калечащий крит
+MaimingCritDesc	Криты снижают скорость передвижения врага на 2 сек
+MaimingCritUpgradeDesc	Снижение скорости передвижения: {0}%
+ProtectiveMedsTitle	Защитные препараты
+ProtectiveMedsDesc	При лечении повышается защита от энергетического, термического, коррозийного и криогенного урона.
+ProtectiveMedsUpgradeDesc	Прирост защиты: {0}%¶Длительность: {1} сек
+SelfCareTitle	Забота о себе
+SelfCareDesc	Лечение союзников восстанавливает часть и вашего здоровья.
+SelfCareUpgradeDesc	Лечение восстанавливает: {0}%
+TriageTitle	Сортировка раненых
+TriageDesc	Увеличивает радиус кругов воскрешения (суммируется у нескольких медиков). Внутри круга воскрешения вы наносите больше урона и сохраняете бонус к урону ещё недолго после воскрешения.
+TriageUpgradeDesc	Размер радиуса: {0}%¶Бонус к урону: {1}%¶Длительность бонуса: {2} с
+AgainsttheVoidTitle	Против Пустоты
+AgainsttheVoidDesc	Когда персонаж получает лечение от медика, его сопротивление физическому урону и урону Пустоты повышается на 5 секунд.
+AgainsttheVoidUpgradeDesc	Прирост сопротивления: {0}%¶Длительность: {0} сек
+CriticalHealsTitle	Критическое лечение
+CriticalHealsDesc	Шанс 20% усилить любое ваше лечение.
+CriticalHealsUpgradeDesc	Прирост лечения: {0}%
+DefibTitle	Дефибриллятор
+DefibDesc	При воскрешении другого наёмника есть шанс поднять его мгновенно. Любое начатое вами воскрешение (включая самовоскрешение) может оглушить врагов в радиусе круга воскрешения.
+DefibUpgradeDesc	Шанс мгновенного воскрешения: {0}%¶Шанс оглушения: {1}%
+LifeSaverTitle	Спаситель
+LifeSaverDesc	При лечении наёмника с 10% здоровья или меньше сбрасывает все перезарядки, перезаряжает оружие и даёт +10% к урону на 10 сек.
+PublicHealthcareTitle	Общественное здравоохранение
+PublicHealthcareDesc	Любой наёмник в радиусе 5 м от вылеченного тоже получает немного лечения.
+PublicHealthcareUpgradeDesc	Лечение: {0}%
+RemoteProtectionTitle	Удалённая защита
+RemoteProtectionDesc	Ваши турели создают ауру, передающую наёмникам поблизости часть вашего сопротивления.
+RemoteProtectionUpgradeDesc	Передаётся сопротивления: {0}%
+SkilledPreparationTitle	Полевая медицина
+SkilledPreparationDesc	Убитые враги с небольшим шансом роняют мини-аптечку (лечит 5% здоровья)
+SkilledPreparationUpgradeDesc	Шанс: {0}%
+AcclimatizationTitle	Акклиматизация
+AcclimatizationDesc	Годы работы с опасными химикатами дают дополнительную защиту от термического, коррозийного и криогенного урона.
+AcclimatizationUpgradeDesc	Прирост сопротивлений: {0:0.0}%
+AttentiveImmobilityTitle	Внимательная неподвижность
+AttentiveImmobilityDesc	Даёт шанс оглушить врагов при получении удара.
+AttentiveImmobilityUpgradeDesc	Шанс оглушения: {0}%¶Длительность: {1:0.0} с
+ConfusionTitle	Замешательство
+ConfusionDesc	Шанс ошеломить врагов.
+ConfusionUpgradeDesc	Шанс ошеломления: {0}%¶Длительность ошеломления: {1} сек
+QuickenedReactionTitle	Ускоренная реакция
+QuickenedReactionDesc	Повышает скорость действия длительного стихийного урона, чтобы он наносил больше за то же время.
+QuickenedReactionUpgradeDesc	Скорость урона: +{0}%
+SpikedMedsTitle	Заряженные препараты
+SpikedMedsDesc	Вылеченные наёмники также получают повышенную скорострельность и скорость перезарядки на 10 сек.
+SpikedMedsUpgradeDesc	Скорострельность и перезарядка: {0}%
+UnstableChemistryTitle	Нестабильная химия
+UnstableChemistryDesc	Когда заканчивается любой периодический стихийный урон от оружия, происходит взрыв радиусом 1,5 м, заражающий всех врагов в зоне.
+VentingGasesTitle	Выброс газов
+VentingGasesDesc	При перезарядке стихийного оружия есть шанс оставить небольшое облако газа той же стихии, которое держится 3 сек. Шанс тем выше, чем меньше патронов оставалось в сброшенном магазине.
+VentingGasesUpgradeDesc	Шанс: до {0:0.0}%
+passive_fast_movement_title	Быстрое передвижение
+passive_fast_movement_desc	Повышенная скорость бега.
+passive_fast_movement_upgrade_desc	Скорость передвижения: {0}%
+passive_fast_movement_max_rank_desc	Если двигаться без стрельбы, через 1 сек скорость передвижения плавно вырастает ещё на 25%
+passive_powerful_build_title	Мощное телосложение
+passive_powerful_build_desc	Повышенная сила.
+passive_powerful_build_upgrade_desc	Штраф к скорости передвижения: -{0}%
+passive_powerful_build_max_rank_desc	+1 турель и граната
+passive_fast_reload_title	Быстрая перезарядка
+passive_fast_reload_desc	Сокращает время перезарядки.
+passive_fast_reload_upgrade_desc	Время перезарядки: {0}%
+passive_critical_shot_title	Критический выстрел
+passive_critical_shot_desc	Повышает шанс крита для всего оружия.
+passive_critical_shot_upgrade_desc	Шанс крита: +{0}%
+passive_hardy_title	Выносливость
+passive_hardy_desc	Больше здоровья.
+passive_hardy_upgrade_desc	Макс. здоровье: +{0}
+passive_hardy_max_rank_desc	Вы получаете щит, равный 20% вашего здоровья. Во время миссии он не восстанавливается.
+passive_resistance_title	Сопротивляемость
+passive_resistance_desc	Повышает сопротивление каждому типу урона.
+passive_resistance_upgrade_desc	Сопротивление: {0}%
+passive_fitness_title	Физподготовка
+passive_fitness_desc	Здоровье постепенно восстанавливается.
+passive_fitness_upgrade_desc	Скорость: {0} ({1}%) в минуту
+passive_fitness_max_rank_desc	Когда здоровье впервые за миссию падает до 0, вместо падения вы восстанавливаете 20% здоровья
+passive_payday_title	День зарплаты
+passive_payday_desc	Повышает шанс выпадения добычи из врагов.
+passive_payday_upgrade_desc	Шанс добычи с врагов: +{0}%
+passive_payday_max_rank_desc	Из зомби теперь могут выпадать сплав и детали производителей, а награды в кредах наёмника увеличены на 10%
+passive_battle_ready_title	Боевая готовность
+passive_battle_ready_desc	Сокращает перезарядку ваших способностей
+passive_battle_ready_upgrade_desc	Сокращение перезарядки: {0}%
+passive_battle_ready_max_rank_desc	Убийства сокращают перезарядку всех способностей на 0,05 секунды
+TeamPlayerActivity_ExploringMercHq	Осматривает «Эгиду»
+TeamPlayerActivity_WaitingToReadyUp	Ждёт отряд
+TeamPlayerActivity_SearchingForSquad	Ищет отряд
+TeamPlayerActivity_InMissionSelect	Выбирает миссию
+TeamPlayerActivity_PlayingMission	Проходит миссию
+TeamPlayerActivity_PlayingMissionWithLevelId	Играет: {0}
+TeamPlayerActivity_InEndGame	Итоги миссии
+TeamPlayerActivity_PlayingOperation	Проходит операцию
+TeamPlayerActivity_InOperationSelect	Выбирает операцию
+TeamPlayerActivity_SelectingCharacter	Выбирает персонажа
+TeamPlayerActivity_CreatingCharacter	Создаёт персонажа
+MissionsStory_Title	Миссия
+MissionsStory_Desc	Раскройте тайну происхождения зомби-эпидемии.
+MissionsOperation_Title	Операции
+MissionsOperation_Desc	Присоединяйтесь к продолжающейся битве с ордами зомби.
+SinglePlayer	Одиночная игра
+Multiplayer	Мультиплеер
+PrivateSquad	Закрытый отряд
+FillSquad	Набрать отряд
+FindSquad	Найти отряд
+MissionSelectHeader	ВЫБОР МИССИИ
+WaitingForParty	Ожидание группы
+WaitingForSquad	Ожидание отряда
+ReadyTimer_Format	СТАРТ ЧЕРЕЗ \\ {0}
+VoteTimer_Format	Время на голосование \\ {0}
+MissionDifficultyWarning_Tough	Тяжело
+MissionsStory_Locked	Миссия откроется после прохождения предыдущей и по достижении {0}-го уровня репутации
+CharacterName_CaptainSamson	Капитан Самсон
+CharacterName_Pilot	Спасательный шаттл
+CharacterName_Scientist	Циммерман
+CharacterName_RegenAnnouncement	Объявление
+CharacterName_Unknown	[Заглушка] Неизвестный
+CharacterName_USIRep	[Заглушка] Представитель USI
+CharacterName_AegisAlerts	Оповещения «Эгиды»
+CharacterName_AegisAdmin	Администрация «Эгиды»
+CharacterName_HVMVendor	Торговец HVM
+CharacterName_MorlokVendor	Торговец Morlok
+CharacterName_RubiconVendor	Торговец Rubicon
+CharacterName_RonsonVendor	Торговец Ronson
+BountyHeader	Заказы
+BountyRefresh	Обновление через \\ <mspace=0.6em>{0}
+BountyProgress_Complete	<color=#FACD09>Заказ выполнен</color>
+BountyProgress_BonusComplete	<color=#FA7A08>Заказ выполнен</color>
+Bounty_ActiveBounties	Активные заказы
+Bounty_AvailableBounties	Доступные заказы
+Bounty_CategoryList_SystemThreats	Угрозы системе
+Bounty_CategoryList_Vendor	Торговцы
+Bounty_CategoryList_Research	Исследования
+Bounty_CategoryList_Misc	Разное
+Bounty_CategoryList_All	Все заказы
+Bounty_Category_SystemThreats	Угроза системе
+Bounty_Category_Vendor	Торговец
+Bounty_Category_Research	Исследование
+Bounty_Category_Misc	Разное
+Bounty_Name_USI	Заказ USI
+Bounty_Slot1	Ячейка 1
+Bounty_Slot2	Ячейка 2
+Bounty_Slot3	Ячейка 3
+Bounty_Slot4	Ячейка 4
+Bounty_Locked	Закрыто
+Bounty_Locked_Desc	Откроется на ур. {0}
+Bounty_Empty	Пусто
+Bounty_Empty_Desc	Подойдите к терминалу заказов, чтобы взять новый заказ
+Bounty_Objective_Kills	[zombie]: уничтожить [count] \\
+Bounty_Objective_KillsMulti	Уничтожить: [zombie1] — [count1], [zombie2] — [count2] \\
+Bounty_Objective_KillsWithWeapon	[zombie]: уничтожить [count] (оружие: [weapon]) \\
+Bounty_Objective_KillsWithWeaponWithCategory	[zombie]: уничтожить [count] (оружие: [weaponcategory]) \\
+Bounty_Objective_KillsWithWeaponWithManufacturer	[zombie]: уничтожить [count] (оружие [manufacturer]) \\
+Bounty_Objective_KillsWithWeaponWithManufacturerAndCategory	[zombie]: уничтожить [count] (оружие: [weaponcategory] [manufacturer]) \\
+Bounty_Objective_KillsMultiWithCategory	Уничтожить: [zombie] — [count], [zombie2] — [count2] (оружие: [weaponcategory]) \\
+Bounty_Objective_KillsMultiWithManufacturerCategory	Уничтожить: [zombie] — [count], [zombie2] — [count2] (оружие: [weaponcategory] [manufacturer]) \\
+Bounty_Objective_SpecifcWeapon	Используйте оружие: [weaponcategory] [manufacturer] \\
+Bounty_Objective_KnockbackWithCategory	[zombie]: отбросить [count] (оружие: [weaponcategory]) \\
+Bounty_Objective_KnockbackWithManufacturerAndCategory	[zombie]: отбросить [count] (оружие: [weaponcategory] [manufacturer]) \\
+Bounty_Objective_KnockbackMultiWithCategory	Отбросить: [zombie1] — [count1], [zombie2] — [count2] (оружие: [weaponcategory]) \\
+Bounty_Objective_KnockbackMultiWithManufacturerAndCategory	Отбросить: [zombie1] — [count1], [zombie2] — [count2] (оружие: [weaponcategory] [manufacturer]) \\
+Bounty_Objective_CompleteOperation	Выполнить операции: [count] \\
+Bounty_Objective_CompleteOperation_Single	Выполнить операции: [count] \\
+Bounty_Objective_CompleteOperationWithDifficulty	Выполнить операции ([difficulty]): [count] \\
+Bounty_Objective_CompleteOperationWithDifficulty_Single	Выполнить операции ([difficulty]): [count] \\
+Bounty_Objective_CompleteOperationWithModifier	Выполнить операции ([modifier]): [count] \\
+Bounty_Objective_CompleteOperationWithModifier_Single	Выполнить операции ([modifier]): [count] \\
+Bounty_Objective_CompleteOperationOnMode	Выполнить операции в режиме «[mode]»: [count] \\
+Bounty_Objective_CompleteOperationOnMode_Single	Выполнить операции в режиме «[mode]»: [count] \\
+Bounty_Objective_CompleteOperationOnLevel	Выполнить операции на карте «[level]»: [count] \\
+Bounty_Objective_CompleteOperationOnLevel_Single	Выполнить операции на карте «[level]»: [count] \\
+Bounty_Objective_CompleteOperationOnLevel_Story	Пройти: [level] \\
+Bounty_Objective_PowerUnitTime	Заряжать энергоблоки: [time] мин \\
+Bounty_Objective_PlayMultiplayerGame	Сыграть игры с 2+ наёмниками: [count] \\
+Bounty_Objective_PlayMultiplayerGame_Single	Сыграть игры с 2+ наёмниками: [count] \\
+Bounty_Objective_PlayMultiplayerHighestContribution	Наибольший вклад в задачи в играх с 3+ наёмниками: [count] \\
+Bounty_Objective_PlayMultiplayerHighestContribution_Single	Наибольший вклад в задачи в играх с 3+ наёмниками: [count] \\
+Bounty_Objective_PlayMultiplayerHighestKills	Больше всех убийств в играх с 3+ наёмниками: [count] \\
+Bounty_Objective_PlayMultiplayerHighestKills_Single	Больше всех убийств в играх с 3+ наёмниками: [count] \\
+Bounty_Objective_PlayMultiplayerFullExtraction	Эвакуация всей команды в играх с 3+ наёмниками: [count] \\
+Bounty_Objective_PlayMultiplayerFullExtraction_Single	Эвакуация всей команды в играх с 3+ наёмниками: [count] \\
+Bounty_Objective_DismantleGear	Разобрать оружие или броню [manufacturer]: [count] \\
+Bounty_Objective_DismantleGear_Single	Разобрать оружие или броню [manufacturer] \\
+Bounty_Short_Kills	Убийства
+Bounty_Short_KnockbackEnemies	Отбрасывания
+Bounty_Short_DestroyShield	Щиты
+Bounty_Short_GroupedKill	Убийства
+Bounty_Short_KillStreak	Серии убийств
+Bounty_Short_HDAmmoKills	Убийства HD
+Bounty_Short_Default	Прогресс
+Bounty_Bonus	Бонус
+Bounty_Action_Accept	Принять
+Bounty_Action_Discard	Отказаться
+Bounty_Action_Complete	Забрать
+Bounty_PlaceholderDesc	ЗАГЛУШКА: Это проверка системы экстренного оповещения. Сохраняйте спокойствие и оставайтесь в помещении.
+Bounty_EmptySlot_Title	Пустая ячейка
+Bounty_EmptySlot_Desc	Выберите заказ из списка доступных
+Bounty_LockedSlot_Title	Закрыто
+Bounty_LockedSlot_Desc	Достигните {0}-го уровня репутации, чтобы открыть эту ячейку
+Bounty_Complete	Выполнено
+Bounty_BonusComplete	Бонус выполнен
+Bounty_ST_Provider	USI
+Bounty_ST_Provider_Sanitation	Санитарная служба
+Bounty_ST_Eradicate_Title	Истребление
+Bounty_ST_Eradicate_Desc	Зомби захватывают каждый уголок нашей галактики. Уничтожайте всё и вся.
+Bounty_ST_Takedown	Ликвидация
+Bounty_ST_Takedown_Regurgitator_Desc	ТРЕВОГА: Изрыгатели уничтожают наши десантные корабли. Истребить без пощады.
+Bounty_ST_Takedown_Shredder_Desc	ТРЕВОГА: Взводы охраны потеряны из-за яростного натиска Кромсателей. Запрашиваем подкрепление.
+Bounty_ST_Takedown_Bulwark_Desc	ТРЕВОГА: Бастионы расплющили несколько патрульных машин! Мы не успеваем их заменять! Уничтожайте каждого встреченного Бастиона.
+Bounty_ST_Takedown_Whiplash_Desc	ТРЕВОГА: По всему сектору фиксируются отключения электричества. Скользких Хлыстов тянет к генераторам — их нужно остановить!
+Bounty_ST_Takedown_Reanimator_Desc	ТРЕВОГА: Нам нужно избавиться от Реаниматоров, но на месте каждого убитого появляются ещё трое! Помогите подавить их раз и навсегда!
+Bounty_ST_Takedown_Necrosis_Desc	ЗАГЛУШКА: ТРЕВОГА: Не знаю, что это такое, но звучит весело!
+Bounty_ST_Operative	Оперативник
+Bounty_ST_Operative_Desc	Работы хватает. Вперёд, за дело.
+Bounty_ST_Operative_Easy	Без спешки
+Bounty_ST_Operative_Easy_Desc	Свежая статистика по нашей обороне плохо сказывается на боевом духе. Отправляйтесь и успешно выполняйте простые задания, чтобы поднять цифры!
+Bounty_ST_Operative_Medium	Золотая середина
+Bounty_ST_Operative_Medium_Desc	Слишком много оперативников берутся либо за лёгкие, либо за тяжёлые операции. Нам нужны добровольцы, чтобы бить врага где-то посередине!
+Bounty_ST_Operative_Hard	На передовой
+Bounty_ST_Operative_Hard_Desc	Мы продвигаемся в этой войне, но нужно делать больше. Пора показать врагу, что мы не склонимся. Вперёд — и выложитесь по полной!
+Bounty_ST_Operative_Tough	Хватит духу?
+Bounty_ST_Operative_Tough_Desc	Вызываем только самых храбрых оперативников! Впереди несколько операций, которые окажутся тяжелее всего, за что вы брались раньше. Полевой поддержки в этих районах не будет.
+Bounty_ST_Liberator	Освободитель
+Bounty_ST_Liberator_MiningFacility	Требуется помощь на горнодобывающем комплексе. Крайне важно сохранить линии снабжения, поддерживая работу комплекса!
+Bounty_ST_Liberator_AbandonedColony	Колония, может, и заброшена, но через неё по-прежнему идёт крупный транспортный маршрут. Мы не можем позволить зомби захватить её. Район должен оставаться под нашим контролем!
+Bounty_ST_Liberator_Icefield	Все обходят станцию «Имир» стороной! Видимо, холод и ветер не добавляют ей привлекательности. Но станция — главный узел связи в системе. Отправляйтесь туда и защитите её!
+Bounty_ST_Liberator_Geode	Научным группам, изучающим кристаллические образования на Дженнаро, пришлось бежать. Нужно взять численность врага под контроль, чтобы мы могли отправить их обратно!
+Bounty_ST_Liberator_Terra	Странная энергия и атмосфера площадки терраформирования, похоже, идеальны для размножения огромных орд зомби. Если ударить по ним здесь, мы наконец сможем взять верх!
+Bounty_ST_Liberator_Void	Мы хотим продолжить исследование Забытого аванпоста на M29-376. Но отправлять полевые исследовательские группы в заражённый район небезопасно — держите его чистым.
+Bounty_ST_Mode_Eradication	Стереть с лица земли
+Bounty_ST_Mode_Eradication_Desc	ПРИОРИТЕТ: Необходимо сократить число зомби по всему сектору. Уничтожайте их любыми средствами!
+Bounty_ST_Mode_EradicationTimed	Проредить стадо
+Bounty_ST_Mode_EradicationTimed_Desc	Несколько районов захвачены: на них надвигаются сразу несколько орд. Мы не должны терять надежду! Пусть зачистить их не удастся, но отбросить нужно хотя бы немного!
+Bounty_ST_Mode_Uplink	Точки данных
+Bounty_ST_Mode_Uplink_Desc	Враги атакуют передатчики данных, как только мы их запускаем. Мы теряем ключевые разведданные. Нужно починить передатчики связи, чтобы восстановить данные!
+Bounty_ST_Mode_Drone	Запускайте дрон
+Bounty_ST_Mode_Drone_Desc	Аномалии, внезапно возникающие в случайных местах, могут дать важные ответы о том, откуда пришли враги. Нам нужны данные. Отправляйтесь и просканируйте их дронами.
+Bounty_ST_Mode_Pods	Разбитые яйца
+Bounty_ST_Mode_Pods_Desc	Боссы — серьёзная проблема для кого угодно, но те, что вылупляются из гигантских коконов, ещё опаснее. Эти коконы нужно уничтожить, и поскорее!
+Bounty_ST_Mode_CacheRecovery	Возврат имущества
+Bounty_ST_Mode_CacheRecovery_Desc	Важные припасы теряются при перевозке. Нам нужно как можно больше наёмников, чтобы вернуть их!
+Bounty_ST_Mode_Breach	Сыны прорывов
+Bounty_ST_Mode_Breach_Desc	Зомби лезут из прорывов быстрее, чем мы успеваем их закрывать. Всем наёмникам — удвоить усилия по закрытию прорывов. Мы нарастили выпуск энергоблоков, чтобы не отставать!
+Bounty_ST_Mode_Rescue	Маяк надежды
+Bounty_ST_Mode_Rescue_Desc	Поступают многочисленные сообщения о раненых наёмниках, застрявших на поле боя. Спасательные маяки включаются по всей системе — их не сосчитать! Следите за оповещениями и благополучно доставляйте раненых на «Эгиду».
+Bounty_ST_CollectCaches	Утилизация
+Bounty_ST_CollectCaches_Desc	Важную документацию USI по ошибке упаковали и отправили неизвестно куда. Её нужно вернуть — соберите как можно больше посылок!
+Bounty_ST_CollectCaches_Obj	Соберите тайники и доставьте их в зону высадки \\
+Bounty_ST_PowerUnits	Подзарядка
+Bounty_ST_PowerUnits_Desc	Энергоблоки — эффективное средство закрытия прорывов. Однако медотдел беспокоится об их возможном вреде для людей. Докажите, что они неправы, — подойдите поближе!
+Bounty_ST_RepairUplink	Мастер на все руки
+Bounty_ST_RepairUplink_Desc	Бухгалтерия считает, что мы сэкономим кучу кредов, если полевые агенты будут ремонтировать оборудование прямо во время миссий. Ищем добровольцев для проверки этой теории!
+Bounty_ST_RepairUplink_Obj	Потратьте [time] на ремонт передатчиков связи \\
+Bounty_ST_DroneExtract	Вооружён и опасен
+Bounty_ST_DroneExtract_Desc	Завод дронов недавно выпустил партию с критической ошибкой в ПО. Есть совсем небольшой шанс, что дрон внезапно самоуничтожится. Повода для тревоги нет, но, пожалуйста, возвращайте все дроны на «Эгиду» после использования, чтобы мы могли установить патч.
+Bounty_ST_DroneExtract_Obj	Обеспечьте эвакуацию дрона в операциях с дронами \\
+Bounty_ST_DestroyPods	Бригада уборщиков
+Bounty_ST_DestroyPods_Desc	Корпорация послеоперационной дезактивации местности снова грозит забастовкой! На этот раз они ссылаются на «верную гибель при уборке мест уничтожения зомби-коконов». Якобы из-за «не до конца уничтоженных» гнёзд зомби. Просим всех наёмников зачищать эти места перед эвакуацией!
+Bounty_ST_DestroyPods_Obj	Нанесите урон гнёздам зомби \\
+Bounty_ST_RescueMerc	Стимуляция
+Bounty_ST_RescueMerc_Desc	Несколько спасательных операций провалились: наёмники увлекались боем и забывали вернуться с раненым оперативником. Пожалуйста, вколите наёмнику стимулятор и доставьте его на «Эгиду»!
+Bounty_ST_RescueMerc_Obj	Поднимите поверженных наёмников в спасательных операциях \\
+Bounty_ST_Story_Asteroid	Захватить скалу
+Bounty_ST_Story_Asteroid_Desc	Весь этот чёртов бардак начался с астероида, упавшего на Трусган! Нужно провести дополнительные исследования, чтобы выяснить его происхождение. Обезопасьте район, чтобы научная группа могла вернуться туда.
+Bounty_ST_Story_ReturnToRegen	Проект «Регенерация»

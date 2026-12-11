@@ -1,0 +1,212 @@
+SquadOrdersGoryRapportTitle	Кровное братство
+SquadOrdersGoryRapportDesc	Каждое убийство Командира отряда с шансом 5% восстанавливает союзникам в ауре 5% здоровья.
+HornetStrikeExposedTargetsTitle	Мишени на виду
+HornetStrikeExposedTargetsDesc	Шершни могут делать врагов уязвимыми: шанс 10% пометить зомби на 2 с, и каждое новое попадание продлевает метку.
+HornetStrikePayloadChamberTitle	Полный боекомплект
+HornetStrikeCollateralDamageDesc	Взрыв каждого шершня разбрасывает вокруг мелкие кассетные заряды: радиус 2 м, урон — 25% от ракеты.
+HornetStrikeFriendlyFireTitle	Огонь по своим
+HornetStrikeFriendlyFireDesc	Четыре шершня несут не смерть, а лечение: каждый восстанавливает наёмнику 10% здоровья. Если отряд неполный, первыми лечатся самые потрёпанные.
+HornetStrikeHellfireMissilesTitle	Адское пламя
+HornetStrikeHellfireMissilesDesc	Вместо роя — восемь ракет, но каждая бьёт в 2,5 раза сильнее обычного шершня. В первую очередь целятся в самых живучих.
+CQCTitle	Рукопашная
+CQCDesc	Получив удар в ближнем бою, вы возвращаете обидчику часть урона.
+AgileTitle	Вёрткость
+AgileDesc	Шанс увернуться от любого урона, кроме периодического.
+DeadlyCriticalTitle	Смертельный крит
+EfficientKillerTitle	Добивающий
+EfficientKillerDesc	Больше урона по врагам, у которых осталось меньше 30% здоровья.
+KillingSpreeTitle	Кровавая жатва
+KillingSpreeDesc	Убейте 20 врагов за 3 секунды — и войдёте во вкус: урон растёт. Эффект длится 4 секунды, и каждое новое убийство продлевает его заново.
+StackedArsenalTitle	Полный подсумок
+StackedArsenalDesc	Перезарядка может зарядить HD-патроны. Чем пустее был сброшенный магазин, тем выше шанс.
+AdaptiveMagDesc	2 секунды после смены оружия вы стреляете быстрее.
+BloodyAuthorityTitle	Кровавый авторитет
+BloodyAuthorityDesc	Кровавая жатва вдобавок ускоряет стрельбу и перезарядку.
+CriticalSurgeTitle	Критический кураж
+CriticalSurgeDesc	Критическое попадание ненадолго придаёт вам прыти. Каждый следующий крит разгоняет ещё сильнее и продлевает эффект.
+CruelAdvantageTitle	Бей лежачего
+CruelAdvantageDesc	Больше урона по врагам, которые уже замедлены или оглушены.
+LoneWolfDesc	Если союзники дальше 15 м, шанс крита растёт, но при стрельбе вы двигаетесь медленнее.
+ShadowOpsTitle	Работа в тени
+ShadowOpsDesc	Больше урона по врагам, которые заняты не вами, и меньше агрессии в вашу сторону. Есть шанс замедлить противника.
+ReaperAmmoTitle	Патроны «Жнец»
+ReaperAmmoDesc	HD-патроны превращаются в патроны «Жнец» с тройным уроном.
+GroupedShotsTitle	Кучная стрельба
+GroupedShotsDesc	Союзники рядом с вами наносят больше критического урона.
+ReloadMasteryTitle	Мастер перезарядки
+ReloadMasteryDesc	Союзники рядом с вами перезаряжаются быстрее.
+SupplyChainTitle	Каптёрка на ходу
+SupplyChainDesc	Применение способности может пополнить патроны союзникам поблизости.
+GotYourSixTitle	Прикрою!
+GotYourSixDesc	Пока вы перезаряжаетесь, у союзников поблизости растёт шанс крита.
+InspiredGreatnessTitle	Пример для подражания
+InspiredGreatnessDesc	Атаки по врагам, которых вы пометили уязвимыми, могут пройти насквозь, не расходуя пробивание.
+ThreatIdentificationTitle	Опознать угрозу
+ThreatIdentificationDesc	Враг, ранивший вас, может ненадолго стать уязвимым. А стоит метке лечь заново — она может перекинуться на всех зомби в радиусе 2 м от него, с тем же уровнем и длительностью.
+SnapCooldownTitle	Второе дыхание
+SnapCooldownDesc	Во время Кровавой жатвы есть 1% шанс мгновенно сбросить перезарядку способностей — у вас и у союзников поблизости.
+heavy_Desc	Убить его — задача не из лёгких, а огневой мощи у него хоть отбавляй.
+shock_trooper_Title	Штурмовик-разрушитель
+shock_trooper_Desc	Максимум огневой мощи: разнесёт любую цель и всё, что рядом.
+dreadnaught_Desc	Почти несокрушимая стена — даже против самой огромной орды.
+heavy_die_another_day_Desc	Ненадолго делает вас почти неуязвимым и временно добавляет здоровья.
+heavy_hold_the_line_Desc	Вы стягиваете на себя всю ярость врагов, получаете куда меньше урона и замедляете всех вокруг. Ваш урон и пробивание растут.
+heavy_orbitalstrike_Desc	Вызывает удар с орбиты: огромный урон, а уцелевших зомби оглушает.
+dreadnought_face_me_Title	А ну, ко мне!
+dreadnought_face_me_Desc	Приковывает к вам внимание всех врагов поблизости.
+dreadnought_gravity_well_Desc	Граната стягивает всех врагов, кроме боссов, в тесную кучу, нанося урон и оглушая.
+ShockandAweDesc	Вы превращаетесь в ходячий генератор молний: разряды бьют по ближайшим врагам, наносят чудовищный урон, оглушают и перескакивают на соседних зомби.
+DualWieldTitle	По-македонски
+DualWieldDesc	Стреляйте из обоих основных стволов одновременно!
+HoldTheLine_None_Shall_Pass_Title	Ты не пройдёшь!
+HoldTheLine_Moly_Coated_Bullets_Title	Молибденовые пули
+HoldTheLine_One_For_All_Title	Один за всех
+HoldTheLine_One_For_All_Desc	Все наёмники в радиусе «Держать строй» получают половину её бонусов.
+HoldTheLine_The_Line_Is_Drawn_Here_Title	Отступать некуда!
+HoldTheLine_The_Line_Is_Drawn_Here_Desc	+25% к урону и пробиванию, но вы становитесь вдвое медленнее.
+HoldTheLine_I_Can_Do_This_All_Day_Title	Я могу так целый день
+HoldTheLine_I_Can_Do_This_All_Day_Desc	Каждое убийство во время «Держать строй» продлевает её на 0,5 с.
+DieAnotherDayUnstoppableDesc	Щит держится 5 с, а временное здоровье начинает таять только через 12 с.
+DieAnotherDayForcedReversalTitle	Ответка
+DieAnotherDayForcedReversalDesc	Щит копит весь полученный от врагов урон, а когда исчезает — выплёскивает его энергетическим взрывом.
+DieAnotherDayLastStandTitle	Последний рубеж
+DieAnotherDayLastStandDesc	Если здоровье падает до нуля, «Умри, но не сегодня» срабатывает сама. Один раз за игру.
+DieAnotherDayThunderdomeTitle	Под куполом грома
+DieAnotherDayThunderdomeDesc	Когда «Умри, но не сегодня» заканчивается, в вас бьёт молния и даёт временный щит здоровья. Враги рядом получают {0} урона
+DieAnotherDayUnbreakableDesc	Пока действует «Умри, но не сегодня», вы получаете сопротивление Пустоте. Временное здоровье увеличено до 30%.
+OrbitalStrike_precision-strike_Title	Ювелирная работа
+OrbitalStrike_precision-strike_Desc	Уменьшает радиус Орбитального удара.
+OrbitalStrikeHeavyBombardmentTitle	Ковровая бомбардировка
+OrbitalStrikeHeavyBombardmentDesc	Ещё четыре ракеты в Орбитальный удар.
+OrbitalStrike_Ray_Of_Doom_Title	Луч смерти
+OrbitalStrike_Ray_Of_Doom_Desc	Вместо ракет — орбитальный лазер, который выжигает всю зону энергетическим уроном.
+OrbitalStrike_Napalm_Strike_Desc	Там, где упала ракета, 5 секунд горит земля. Все враги в огне — и те, кто в него зайдёт, — вспыхивают.
+OrbitalStrike_Lightning_Storm_Title	Гроза
+OrbitalStrike_Lightning_Storm_Desc	Зону накрывают молнии. Выжившие враги 5 секунд еле волочат ноги.
+OrbitalStrike_Resupply_Title	Посылка с орбиты
+OrbitalStrike_Resupply_Desc	Ракет меньше, зато после удара к вам телепортируется контейнер с припасами.
+FaceMe_WarriorsCall_Desc	«А ну, ко мне!» действует в радиусе 20 м.
+FaceMe_Intimidation_Desc	Враги, атакующие вас, с шансом 10% становятся уязвимыми (уровень 2).
+FaceMe_WarCry_Desc	Ненадолго воодушевляет других игроков в радиусе провокации: их урон растёт на 10%.
+FaceMe_HeavySmash_Title	Землетрясение
+FaceMe_HeavySmash_Desc	Персонаж с размаху топает, сбивая с ног всех врагов в радиусе 5 м и нанося урон, равный 15% от макс. здоровья Тяжеловеса.
+FaceMe_CourageousRoar_Title	Рёв храбреца
+FaceMe_CourageousRoar_Desc	За 5 сек лечит других наёмников в радиусе на 5% от макс. здоровья игрока (самого Тяжеловеса — нет).
+GravityWell_GravityRend_Desc	После взрыва все, кого затянуло в колодец, ещё 4 сек остаются уязвимыми.
+GravityWell_SpaceVacuum_Desc	Гравитационный колодец работает на 1 сек дольше.
+GravityWell_CrushingPressure_Desc	Враги в поле получают дополнительный урон: 30 каждые 0,3 с. За каждый уровень выше 30 урон за тик растёт на 3.
+GravityWell_BigBangTheory_Desc	Радиус увеличен до 8, а за каждый уровень выше 30 — ещё 225 урона.
+GravityWell_ReverseGravity_Title	Антигравитация
+GravityWell_ReverseGravity_Desc	Колодец не притягивает, а взрывается и расшвыривает врагов с той же силой. Игроки в зоне бегут на 20% быстрее, а покинув ещё активную зону — на 200%, и этот бонус тает за 2 секунды.
+DualWield_TacticalReload_Desc	Во время стрельбы «по-македонски» каждый ствол перезаряжается на 15% быстрее.
+DualWield_LockedandLoaded_Title	Заряжен и готов
+DualWield_LockedandLoaded_Desc	При активации оба ствола перезаряжаются сами.
+DualWield_MurderousIntent_Title	Жажда крови
+DualWield_MurderousIntent_Desc	Каждое убийство продлевает способность на 0,1 секунды.
+DualWield_NeverBackDown_Title	Ни шагу назад
+DualWield_NeverBackDown_Desc	+0,5% к урону за каждые 2% потерянного здоровья.
+DualWield_NoSuchThingAsOverkill_Title	Патронов не жалеть
+DualWield_NoSuchThingAsOverkill_Desc	Союзники в радиусе 4 стреляют на 15% быстрее.
+ShockAndAwe_Electrocute_Desc	Каждый задетый враг с шансом 20% оглушается.
+ShockAndAwe_ArcLightning_Desc	Если рядом нет новых целей, разряд может вернуться к уже поражённому врагу (такие цели — в последнюю очередь). Дальность перескока — 5 м.
+ShockAndAwe_HighVoltage_Title	Высокое напряжение
+ShockAndAwe_HighVoltage_Desc	Зомби, убитые молнией, взрываются: соседи пошатываются и получают 25% урона разряда в радиусе 2.
+ShockAndAwe_ThunderStorm_Desc	«Шок и трепет» выпускает сразу 3 молнии, но каждая перескакивает не больше 4 раз.
+ShockAndAwe_121GWHandshake_Title	1,21 гигаватта
+ShockAndAwe_121GWHandshake_Desc	Молния может проходить через союзников. Задетые разрядом союзники получают временный щит в 15% от макс. здоровья игрока.
+ReactiveDefenseDesc	Получив урон, вы на 3 секунды становитесь крепче к этому типу урона. Срабатывает не чаще раза в 5 с для каждого типа.
+HeavyGearExpertTitle	Своя ноша не тянет
+HeavyGearExpertDesc	Снаряжение меньше сковывает движения, а вся броня защищает лучше.
+BravadoTitle	Бравада
+BravadoDesc	Враги охотнее идут на вас. При 50% агрессии перезарядка постепенно ускоряется — до 10/15/20%. При полной агрессии разгон идёт вдвое быстрее.
+RiotControlTitle	Разгон толпы
+RiotControlDesc	Оглушение, замедление и отбрасывание становятся сильнее.
+BlastBackTitle	Отдача
+BlastBackDesc	Чем больше урон, тем выше шанс отбросить врага.
+StillStandingTitle	Ещё повоюем
+StillStandingDesc	Чем хуже вам, тем больнее вы бьёте: урон растёт при 50%, 25% и 10% здоровья.
+CriticalBlastDesc	Взрывное оружие теперь тоже может критовать.
+DefensiveCounterblowTitle	Ответный удар
+DefensiveCounterblowDesc	Когда вас атакуют, есть шанс выпустить энергетическую волну шириной 2 м, которая ранит и оглушает врагов.
+FinalSparkTitle	Последняя искра
+FinalSparkDesc	При 10% здоровья вы выпускаете энергетическую волну: 20% вашего макс. здоровья в радиусе 4 м. Перезарядка 120 секунд.
+GiantKillerTitle	Победитель великанов
+GiantKillerDesc	Повышенный шанс крита по боссам.
+HeavyOrdnanceExpertTitle	Мастер тяжёлых боеприпасов
+HeavyOrdnanceExpertDesc	Взрывное оружие бьёт сильнее и шире.
+RelentlessTitle	Неумолимый
+RelentlessDesc	Убийства с небольшим шансом дают вам щит, который постепенно тает.
+EnergyConversionTitle	Преобразование энергии
+EnergyConversionDesc	Удар энергетического врага на несколько секунд усиливает ваше текущее оружие.
+BloodLettingTitle	Кровопускание
+BloodLettingDesc	Стихийные эффекты врагов действуют на вас меньше
+HitemHarderTitle	Врежь им посильнее
+HitemHarderDesc	Усиливает оглушение, замедление и отбрасывание у союзников поблизости
+NoTimetoBleedTitle	Некогда истекать кровью
+NoTimetoBleedDesc	Получив урон, вы 6 секунд бьёте сильнее. Бонус к урону — не выше 10/15/20%.
+QuickRecoveryTitle	Живучесть
+QuickRecoveryDesc	Когда здоровье падает ниже 10%, вы восстанавливаете 20%. Перезарядка 90 секунд.
+SplitSufferingTitle	Боль на двоих
+SplitSufferingDesc	Принимаете на себя часть урона союзников поблизости, если у них меньше половины здоровья. Не работает, если у вас самого меньше 10%.
+SpikedArmorTitle	Броня с шипами
+SpikedArmorDesc	Часть урона в ближнем бою отражается в нападающего.
+UnyieldingMightTitle	Несгибаемая мощь
+UnyieldingMightDesc	Союзники рядом с вами получают меньше урона.
+medic_Desc	Лечит товарищей и подстёгивает их полезными бонусами.
+Field_Surgeon_Desc	Сделает всё, чтобы команда выжила даже перед самой неудержимой ордой.
+Science_Ops_Desc	Пускает в ход передовую химию: усиливает свои способности и калечит врагов.
+medic_biocleanse_Title	Биоочистка
+medic_medkit_Desc	Бросает аптечку — любой подобравший её наёмник мгновенно подлечится.
+medic_biocleanse_Desc	Газовая граната: облако травит и замедляет врагов.
+medic_haven_title	Убежище
+medic_haven_desc	Ставит генератор поля, создающий щит, под которым урон меньше.
+CleansingPulseDesc	Вокруг Полевого хирурга расходится целебная волна, снимающая периодический урон и прочие негативные эффекты
+HealingTetherTitle	Целительная нить
+HealingTetherDesc	Луч целительной энергии быстро ставит выбранного наёмника на ноги, пока он в радиусе действия.
+ChemicalAdaptionDesc	Особый состав позволяет оперативнику Научного отдела обходить часть сопротивлений цели — и пуля бьёт в полную силу на любой дистанции.
+BioStimDesc	Экспериментальные стимуляторы: немного больше урона, защиты и лечения.
+MedkitReinventedMedicineTitle	Новое слово в медицине
+MedkitMagneticRestorationTitle	Магнитная аптечка
+MedkitMedkitPrepTitle	Аптечка про запас
+MedkitMedkitPrepDesc	Ваши аптечки можно подбирать и при полном здоровье — они сработают сами, как только здоровье наёмника упадёт ниже объёма лечения.
+MedkitFreshStartTitle	С чистого листа
+MedkitAnti-ZombieKitsTitle	Аптечка с сюрпризом
+MedkitAnti-ZombieKitsDesc	Если аптечку никто не подобрал, она взрывается, нанося коррозийный урон вдвое больше её лечения. Взорвать её можно и раньше — повторным нажатием кнопки способности.
+HavenStaticShockTitle	Электроразряд
+HavenStaticShockDesc	Враг, сунувшийся в Убежище, получает {0} энергетического урона.
+HavenStaticBarricadeTitle	Световой барьер
+HavenStaticBarricadeDesc	Убежище окружает стена твёрдого света, не пускающая врагов. Её можно разрушить, но само Убежище при этом продолжит работать
+HavenProtectiveAuraTitle	Ангел-хранитель
+HavenProtectiveAuraDesc	Убежище медленно следует за вами.
+HavenEnergizedDefensesTitle	Энергощит
+HavenEnergizedDefensesDesc	Каждый вошедший в Убежище наёмник получает временный щит здоровья. При необходимости Убежище его перезаряжает.
+HavenAnasthesiaDesc	Внутри Убежища враги атакуют медленнее.
+BiocleanseBombCurativeVaccineDesc	Наёмники в облаке Биоочистки получают слабую регенерацию, которая держится ещё 3 секунды после выхода из облака.
+BiocleanseBombViralCureTitle	Клин клином
+BiocleanseBombViralCureDesc	Заражённые враги слабеют и получают на 5% больше урона.
+BiocleanseBombContagionTitle	Зараза
+BiocleanseBombContagionDesc	Враги взрываются при смерти, заражая и ненадолго оглушая соседей.
+BiocleanseBombElementalManipulationTitle	Повелитель стихий
+BiocleanseBombElementalManipulationDesc	Биоочистка снижает стихийные сопротивления врагов на 25% и на столько же повышает их наёмникам в зоне.
+BiocleanseBombPreventetiveRemedyTitle	Профилактика
+BiocleanseBombPreventetiveRemedyDesc	Регенерация от Биоочистки сильнее.
+BiocleanseBombChemicalWarfareTitle	Химическая война
+BiocleanseBombChemicalWarfareDesc	Любой враг, у которого осталось 25% здоровья, погибает (кроме боссов). Длительность — 8 секунд.
+CleansingPulseEnvironmentalDecontaminationTitle	Генеральная уборка
+CleansingPulseEnvironmentalDecontaminationDesc	В момент применения исчезают все вражеские снаряды, ядовитые облака, кислотные лужи и огонь — в пределах радиуса импульса
+CleansingPulseHastyRecoveryTitle	Скорая помощь
+CleansingPulseHastyRecoveryDesc	Все задетые на 5 секунд ускоряются на 10%, после чего бонус плавно сходит на нет за 3 сек
+CleansingPulseHealingSurgeTitle	Прилив сил
+CleansingPulseHealingSurgeDesc	Периодическое лечение длится на 5 секунд дольше
+CleansingPulseCripplingFlowTitle	Подножка
+CleansingPulseCripplingFlowDesc	Враги, задетые импульсом, становятся уязвимыми и на 3 секунды замедляются на 20%
+CleansingPulsePainInhibitorsTitle	Обезболивающее
+CleansingPulsePainInhibitorsDesc	Союзники, задетые импульсом, 5 секунд не получают урона
+HealingTetherExtendedTetherTitle	Длинный поводок
+HealingTetherExtendedTetherDesc	+25% к дальности нити и к дистанции, на которой она рвётся
+HealingTetherLongDistanceCareTitle	Забота на расстоянии
+HealingTetherLongDistanceCareDesc	Нить рвётся только через 5 секунд после выхода из радиуса
+HealingTetherInfusedEnduranceTitle	Запас прочности
+HealingTetherInfusedEnduranceDesc	Когда здоровье игрока полное, лечение продолжает работать и наращивает щит — до 5% здоровья игрока
+HealingTetherGoryRejuvenationTitle	Кровавое омоложение
+HealingTetherGoryRejuvenationDesc	Каждое убийство медиком с шансом 1% продлевает действие на 1%
