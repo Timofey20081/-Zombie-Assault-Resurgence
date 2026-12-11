@@ -1,7 +1,7 @@
 # Русификатор «Зомби-штурм: Пробуждение» (Zombie Assault: Resurgence)
 
 ![Game Version](https://img.shields.io/badge/Game%20Patch-13%20Nov%202026-blue)
-![Version](https://img.shields.io/badge/Release-4.0-brightgreen)
+![Version](https://img.shields.io/badge/Release-4.1-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Steam%20Deck-lightgrey?logo=steam)
 
 Полная локализация **Zombie Assault: Resurgence** на русский язык с графическими, звуковыми и геймпад-улучшениями.
@@ -16,9 +16,9 @@
 
 | Файл | Платформа и состав |
 | :--- | :--- |
-| **`ZA_Rusifikator_Setup_4.0.exe`** | **Windows (Полная 4.0):** перевод на выбор, русские названия и логотипы, надписи на уровнях, моды геймпада (DualSense / Xbox), NVIDIA DLAA, Discord RPC, подсветка ASUS Aura |
-| **`ZA_Rusifikator_Setup_1.0(Lite).exe`** | **Windows (Lite 1.0):** только перевод текста и шрифты с кириллицей, оригинальные названия и логотипы, без модов (`2,8 МБ`) |
-| **`ZA_Rusifikator_Setup_1.0(Lite)_Linux.sh`** | **Linux и Steam Deck (Lite 1.0):** только перевод текста и шрифты |
+| **`ZA_Rusifikator_Setup_4.1.exe`** | **Windows (Полная 4.1):** перевод на выбор, русские названия и логотипы, надписи на уровнях, моды геймпада (DualSense / Xbox), NVIDIA DLAA, Discord RPC, подсветка ASUS Aura (`117 МБ`) |
+| **`ZA_Rusifikator_Setup_1.0.Lite.exe`** | **Windows (Lite 1.0):** только перевод текста и шрифты с кириллицей, оригинальные названия и логотипы, без модов (`2,8 МБ`) |
+| **`ZA_Rusifikator_Setup_1.0.Lite._Linux.sh`** | **Linux и Steam Deck (Lite 1.0):** только перевод текста и шрифты (`2,6 МБ`) |
 
 ---
 
@@ -38,7 +38,7 @@
   1. Скачайте файл `.sh`.
   2. Запустите его двойным щелчком или выполните в терминале:
      ```bash
-     bash ZA_Rusifikator_Setup_1.0\(Lite\)_Linux.sh
+     bash ZA_Rusifikator_Setup_1.0.Lite._Linux.sh
      ```
   3. Выберите нужный пункт меню. *(Для работы скрипта нужен `python3` — на Steam Deck он уже предустановлен).*
 
@@ -100,4 +100,16 @@
 * **Игра не на русском.** Проверьте язык в настройках игры: `English` или `Português` (если ставили вместо португальского).
 * **Геймпад не вибрирует и триггеры не работают.** Отключите Steam Input, закройте DSX и DS4Windows, подключите геймпад проводом.
 * **Нет звука из динамика DualSense.** Динамик работает только по кабелю USB. Громкость настраивается в `ZAPad.ini` (раздел `[DualSense]`).
-* **Нет DLAA.** Нужна видеокарта GeForce RTX. Нажмите `Ctrl+F12` в игре — возможно
+* **Нет DLAA.** Нужна видеокарта GeForce RTX. Нажмите `Ctrl+F12` в игре — возможно, DLAA просто выключено. Если не помогло, обновите драйвер NVIDIA и проверьте, что в `ZAPad.ini` в разделе `[DLAA]` стоит `Enabled=1`. Причина ошибки записывается в `ZAPad.log` (строки, начинающиеся с `dlaa:`).
+* **Нет мода геймпада, DLAA или файла `ZAPad.ini`.** Мод геймпада, DLAA, Discord и Aura есть только в полной версии для Windows. В Lite и в версии для Linux / Steam Deck их нет.
+* **Перевод пропал после обновления игры.** Это нормально: Steam заменил файлы игры новыми. Установщик сверяет файлы перед заменой и не трогает изменившиеся, поэтому дождитесь версии русификатора под новое обновление и установите её поверх.
+* **На Linux скрипт не запускается.** Убедитесь, что установлен `python3`, и запустите файл через терминал командой `bash`, как указано выше.
+
+---
+
+## 🙏 Благодарности
+
+* Фото геймпадов в гифках: Evan-Amos, Wikimedia Commons, общественное достояние.
+* `DualSenseHelper.h`: порт помощника DualSense от Microsoft на GameInput v4 (MIT).
+
+*Zombie Assault: Resurgence принадлежит Ninja Kiwi. Это неофициальный фанатский проект.*
