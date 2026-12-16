@@ -1,0 +1,272 @@
+ZAGatewayScreen_FreshLogin	Я уже играл раньше
+ZAGatewayScreen_Continue	Продолжить
+ZAGatewayScreen_ChangeMerc	Сменить наёмника
+ZAGatewayScreen_MainText	Этот объект действует под руководством Инициативы Объединённых Систем. Все наёмники на борту станции обязуются соблюдать закон, установленный протоколом «Новый рассвет». USI благодарит вас за службу!\n\nимя пользователя: {0}\nрепутация: {1}
+ZAGatewayScreen_BackupPrompt	Инициатива Объединённых Систем рекомендует привязать аккаунт через LiNK для надёжного резервного копирования послужного списка и профиля.\nСоздать резервную копию сейчас?
+ZAGatewayScreen_Unknown	Неизвестно
+ZAGatewayScreen_TOS	Поднимаясь на борт «Эгиды», вы принимаете <style="Link"><link="https://ninjakiwi.com/terms">Условия использования</link></style> и <style="Link"><link="https://ninjakiwi.com/privacy_policy">Политику конфиденциальности</link></style>
+ZAGatewayScreen_Title	Добро пожаловать на «Эгиду»
+ZAGatewayScreen_Connecting	Подключение к сети безопасности «Эгиды»
+ZAGatewayScreen_TOSButton	Условия использования
+ZAGatewayScreen_PPButton	Политика конфиденциальности
+ZAGatewayScreen_LoginNo	Продолжить как гость
+ZAGatewayScreen_LoginYes	Сохранить данные
+MatchReconnectFail_Title	Не удалось вернуться в матч
+MatchReconnectFail_Desc	При попытке вернуться в матч возникла проблема.
+MatchReconnectFail_GameEnded_Desc	Не удалось вернуться в матч: он уже закончился.
+ErrorWithCode	Ошибка: {0}
+GameDisconnect_Title	Связь с игрой потеряна
+GameDisconnect_General_Desc	Соединение с игрой прервано. Проверьте подключение.
+GameDisconnect_HostGone_Desc	Хост отключился.
+GameDisconnect_Reconnecting_Desc	Попытка переподключения...
+HostMigration_PhaseActive_Desc	Выбор нового хоста...
+HostMigration_PhasePending_Desc	Хост игры отключился. Ожидание переподключения или смены хоста...
+HostMigration_PhaseWaitingOnHost_Desc	Ожидание переподключения хоста...
+MatchDisconnect_Title	Связь с матчем потеряна
+MatchDisconnect_Desc	Возникла проблема с подключением к матчу. Проверьте сетевое подключение и повторите попытку.
+MatchError_Title	Ошибка матча
+MatchError_Desc	В матче произошла ошибка. Проверьте подключение и повторите попытку.
+GameLoadError_Title	Ошибка загрузки игры
+GameLoadError_Desc	При загрузке произошла непредвиденная ошибка.
+PartyError_Title	Ошибка группы
+PartyError_Desc	С группой возникла проблема.
+LoadingPhase_DestroyLocalServer	Завершение работы хоста...
+LoadingPhase_DisconnectFromHost	Отключение...
+LoadingPhase_DestroyClient	Очистка...
+LoadingPhase_FindingOnlineHub	Ожидание разрешения на стыковку со станцией «Эгида»
+LoadingPhase_InitLocalServer	Запуск хоста игры...
+LoadingPhase_WaitingForHost	Ожидание хоста игры...
+LoadingPhase_InitClient	Запуск игры...
+LoadingPhase_WaitForStart	Ожидание начала игры...
+LoadingPhase_WaitForStart_N_M	Ожидание игроков... ({0}/{1})
+LoadingPhase_Reconnecting	Переподключение к миссии...
+StatsHeader_PlayerStats	Статистика игрока
+StatsHeader_EnemyKills	Убито врагов
+StatsHeader_Resources	Ресурсы
+StatsHeader_ManufacturerParts	Детали производителей
+Stats_MissionsCompleted	Миссий выполнено
+Stats_OpsCompleted	Операций выполнено
+Stats_BountiesCompleted	Заказов выполнено
+Stats_TimesDowned	Раз повержен
+Stats_TimesRevived	Раз поднят
+Stats_GearAuthority	Допуск к снаряжению
+Player_Delete	Удалить персонажа
+Zombies	Зомби
+Zombies_Shamblers	Шатуны
+Zombies_Slashers	Резаки
+Zombies_Runners	Бегуны
+Zombies_Detonators	Детонаторы
+Zombies_Spitters	Плевуны
+Zombies_Shielders	Щитоносцы
+Zombies_Bloaters	Раздутые
+Zombies_Maggots	Личинки
+Zombies_Hives	Ульи
+Zombies_Scuttlers	Ползуны
+Zombies_Swampers	Болотники
+Zombies_Multipliers	Размножители
+Zombies_Regurgitator	Изрыгатель
+Zombies_Regurgitators	Изрыгатели
+Zombies_Shredder	Кромсатель
+Zombies_Shredders	Кромсатели
+Zombies_Bulwark	Бастион
+Zombies_Bulwarks	Бастионы
+Zombies_Devastator	Опустошитель
+Zombies_Devastators	Опустошители
+Zombies_Whiplash	Хлыст
+Zombies_Whiplashes	Хлысты
+Zombies_Reanimator	Реаниматор
+Zombies_Reanimators	Реаниматоры
+Zombies_Necrosis	Некроз
+Zombies_Necrosises	Некрозы
+Zombies_Mods_ChitinousHide	Хитиновая шкура
+Zombies_Mods_ChitinousHide_Desc	Описание: Хитиновая шкура
+Zombies_Mods_FierySkin	Огненная кожа
+Zombies_Mods_FierySkin_Desc	Описание: Огненная кожа
+Zombies_Mods_CorrosiveLimbs	Едкие конечности
+Zombies_Mods_CorrosiveLimbs_Desc	Описание: Едкие конечности
+Zombies_Mods_EnergyBurst	Энергетический взрыв
+Zombies_Mods_EnergyBurst_Desc	Описание: Энергетический взрыв
+Zombies_Mods_ChilledToTheBone	Промёрзший до костей
+Zombies_Mods_ChilledToTheBone_Desc	Описание: Промёрзший до костей
+Zombies_Mods_ExtraFast	Сверхбыстрый
+Zombies_Mods_ExtraFast_Desc	Описание: Сверхбыстрый
+Zombies_Mods_Berserk	Берсерк
+Zombies_Mods_Berserk_Desc	Описание: Берсерк
+Zombies_Mods_HealthRegen	Регенерация здоровья
+Zombies_Mods_HealthRegen_Desc	Описание: Регенерация здоровья
+Zombies_BossMod_Savage	Свирепый {0}
+Zombies_BossMod_Volatile	Нестабильный {0}
+Zombies_BossMod_Ruinous	Губительный {0}
+Zombies_BossMod_Elite	Элитный {0}
+Location_Raktaa	Рактаа
+Location_Trusgan	Трусган
+Location_Gennaro	Дженнаро
+Location_Bester	Бестер
+Location_Bhodi	Бодхи
+Location_AegisStation	Станция «Эгида»
+Location_Systen_Advent	Система Адвент
+Location_Systen_Ballard	Система Баллард
+Location_Systen_Camuston	Система Камустон
+Location_Systen_Metis	Система Метида
+Location_Systen_Selenite	Система Селенит
+Location_Systen_Ventax	Система Вентакс
+Location_System_Unknown	Ничейный космос
+Location_Trusgan_RegenFacility	Комплекс Regen
+Codex_Terminal	База данных
+Codex_Category_Enemies	База данных врагов
+Codex_Category_Enemies_Desc	Архив встреченных врагов.
+Codex_Category_Locations	База данных мира
+Codex_Category_Locations_Desc	Архив посещённых миров и сведений о галактике.
+Codex_Section_Zombies	Зомби
+Codex_Section_Bosses	Боссы
+Codex_Section_Planets	Планеты
+Codex_Section_Locations	Локации
+Codex_Zombie_Stage1	Ур. 1
+Codex_Zombie_Stage2	Ур. 2
+Codex_Zombie_Stage3	Ур. 3
+Codex_Zombie_Stage4	Ур. 4
+Codex_Unknown_Desc	Сведений по этой теме нет.
+Codex_NoData	Данные неполны
+Codex_Entry_Planet_Bester	Более тридцати лет назад рабочие Бестера подняли бунт. Три корпорации, работавшие там, сначала пытались подавить восстание, но продолжать борьбу стало слишком дорого, и они отозвали своих представителей, бросив бывших сотрудников на произвол судьбы. ¶¶Небольшие поселения существуют и сегодня. Но это не объясняет количества зомби, о которых сообщают из этой заброшенной колонии.¶¶Население: необитаема (по имеющимся данным)¶¶Система: Баллард
+Codex_Entry_Planet_Bodhi	Изначально колонизированная в более умеренном северном полушарии, Бодхи стала важнее и давно зарекомендовала себя как перспективная для развития планета. Местное правительство начало изучать возможность основать пятый город на замёрзшем южном континенте в рамках проекта «Имир».¶¶Население: полностью колонизирована¶¶Система: Адвент
+Codex_Entry_Planet_Raktaa	Раньше носила упрощённое обозначение «Зета», пока Morlok не переименовала планету в рамках ребрендинга в более крупного производителя. Рактаа, как и остальные четыре планеты системы, должна быть на карантине: там до сих пор есть зомби с прошлой эпидемии. Однако Morlok старательно держала этих зомби подальше от обитаемых аванпостов — и подальше от инспекторов USI.¶¶Население: только персонал Morlok¶¶Система: Селенит
+Codex_Entry_Planet_Gennaro	Необитаема, если не считать горнодобывающих комплексов и небольших колоний при руднике, созданных Regen. Когда начались раскопки, местная фауна стала серьёзной помехой. С тех пор Regen нанимает для охраны комплекса не самых щепетильных наёмников. ¶¶Население: только персонал Regen¶¶Система: Вентакс
+Codex_Entry_Planet_M29376	Планета в ничейном космосе, «где-то за Монтано». Сразу за границей пространства USI.¶¶По записям, после первичной разведки к M29-376 отправился колонизационный корабль, но эта миссия была ещё до заселения даже Старого Аартиса. С тех пор записей нет.¶¶Население: неизвестно¶¶Система: ничейный космос
+Codex_Entry_Planet_Trusgan	Принадлежащая Regen планета на краю зоны обитаемости в системе Камустон.¶¶Семьдесят шесть лет назад это была голая скала. Regen договорилась с USI о контроле над ней, чтобы продвигать свои технологии терраформирования. Переименовав её в Трусган, компания превратила планету в цветущий лес — её возможности терраформирования намного превосходят чьи-либо ещё. ¶¶Этот мир — частная собственность.¶¶Население: только персонал Regen¶¶Система: Камустон
+Codex_Entry_Location_MiningFacility	Один из многих горнодобывающих комплексов Morlok на вулканической планете Рактаа. Morlok замалчивала первое нападение зомби, но быстро поняла, что происходит нечто большее, чем возвращение давно забытых мертвецов.
+Codex_Entry_Location_AbandonedColony	В столице Бестера бунты не утихали вплоть до взлёта последнего корпоративного шаттла. Официально планета значится необитаемой: корпорации настаивают, что эвакуировали всех.
+Codex_Entry_Location_Ymir	Эта исследовательская станция была основана на южном континенте в рамках проекта «Имир», чтобы лучше изучить экологию мира перед расширением новых поселений.
+Codex_Entry_Location_Geode	Regen начала разработку участков Дженнаро, богатых этими кристаллами. Похоже, они играют какую-то роль в новом процессе терраформирования компании. Предполагалось, что объект надёжно защищён от вторжений.
+Codex_Entry_Location_ForgottenOutpost	Всё, что осталось от давно пропавшей экспедиции по колонизации этого мира. В другие времена это стало бы археологическим чудом. Сейчас — лишь диковинка, пока на первом месте более серьёзные угрозы.
+Codex_Entry_Location_Terraforming	Последний объект планетарной инженерии Regen по изменению атмосферы Трусгана. Правда о её процессе наконец раскрыта и выставлена на всеобщее обозрение.
+Codex_Entry_Location_RegenFacility	Штаб-квартира и научные лаборатории Regen на Трусгане. Место её величайшего триумфа. Новый процесс терраформирования в десять раз быстрее и намного эффективнее, чем у ближайшего конкурента. И всё это было создано здесь.
+Codex_Entry_Location_AsteroidSite	Теперь, когда наши учёные успели прочесать комплекс, мы узнали правду о процессе терраформирования Regen. Эти загадочные прорывы — источник энергии, который мы до сих пор с трудом понимаем.
+Codex_Entry_Location_Aegis	Старая военная станция, построенная ещё до прошлого нашествия зомби. Её центральной операционной системой был Комбот, и после Эвакуации Аартиса станция стала одним из его главных плацдармов. В битве за станцию силам USI удалось вывести из строя все её антенны связи, но Комбот успел перенести все основные процессы за её пределы. ¶¶Десятилетиями станция оставалась во власти зомби. В короткий период, когда корпорации финансировали частные армии, Critical Mass отбила станцию с помощью своей, учтя ошибки USI при повторном захвате Куриоса за несколько лет до этого. Когда USI приняли законы, запрещающие оружейным компаниям содержать армии, генерал, руководивший наступлением на станцию, забрал её себе, чтобы координировать полностью независимых наёмников.
+Codex_Entry_Zombie_Shambler	Шатуны — результат вируса зомби, вызывающего в основном дегенеративные симптомы. Медленные и довольно слабые: лучше всего избавить их от мучений парой метких выстрелов.
+Codex_Entry_Zombie_Slasher	Сильнее и быстрее Шатунов, а их руки-клинки напоминают описания вариантов Мирафилуса. Многочисленны и опасны.
+Codex_Entry_Zombie_Runner	Очень быстрые и крайне агрессивные. Бегуны отвратительны, но довольно слабы: при обращении они сбросили большую часть кожи. Сохраняйте хладнокровие и цельтесь точно.
+Codex_Entry_Zombie_Detonator	Вирус превратил жидкости в теле этих зомби в крайне нестабильные газы и жидкости, из-за чего при смерти они бурно взрываются. Держите дистанцию.
+Codex_Entry_Zombie_Spitter	Плевуны — гротескная форма, чьи внутренние органы превратились в едкую кислоту, которую они выплёвывают со смертельным эффектом.
+Codex_Entry_Zombie_Shielder	У Щитоносцев на одной руке разрослась кость, которая служит защитой и выдерживает даже самый плотный огонь. Медленные, но хорошо бронированные — лучше всего заходить с фланга.
+Codex_Entry_Zombie_Bloater	Раздутые двигаются медленно: их мышечные волокна залиты липкой массой из желчи, жира и адреналина. Они служат носителями для других мутаций, которые при их смерти появляются в форме личинок.
+Codex_Entry_Zombie_Hive	Этот зомби стал инкубатором для других существ. Улей держится на расстоянии, но рождённые им ползуны бросаются прямо на вас. Подберитесь поближе и прикончите его навсегда.
+Codex_Entry_Zombie_Multiplier	Существа, пропитанные энергией Пустоты. Убив одного, вы лишь выпускаете новых. С каждым поколением они быстрее и смертоноснее. К счастью, и убить их проще. Сосредоточьте огонь, прежде чем переходить к следующему.
+Codex_Entry_Boss_Regurgitator	Изрыгатели — огромные чудовища, извергающие смертельную кислоту и личинок-паразитов. Их чудовищные руки толщиной со ствол дерева легко раздавят человека.
+Codex_Entry_Boss_Bulwark	Бастион укреплён межзвёздной породой, пропитанной странной энергией, и может превращать этот камень из брони в оружие. В таком состоянии он почти невосприимчив к физическому урону — дождитесь, пока он сбросит броню, и тогда бейте.
+Codex_Entry_Boss_Whiplash	Сверхзаряженный зомби, движущийся со скоростью молнии. Способен мгновенно пересечь поле боя и за секунды вывести из строя всю команду.
+Codex_Entry_Boss_Reanimator	Реаниматор управляет энергией Пустоты по своей воле: создаёт малые прорывы и призывает зомби сражаться на своей стороне.
+Codex_Entry_Boss_Shredder	Ледяной великан, который сковывает жертв замораживающей аурой, а затем разбивает их ледяными осколками.
+Notification_NewEquipment	Доступно новое снаряжение
+Notification_NewMission	Доступна новая миссия
+Notification_SkillPoints	Доступны очки навыков
+Notification_BountyClaimable	Награда за заказ ждёт
+Notification_BountyAvailable	Доступны новые заказы
+Notification_StoreUpgradeAvailable	Доступно улучшение
+Notification_VisitBarracks	Открыт жилой отсек
+Notification_VisitVendor	Посетите торговца {0}
+Store_Terminal	Улучшения
+Store_Category_Weapons	Оружие
+Store_Category_Armour	Броня
+Store_Category_Dropships	Десантные корабли
+Store_Category_Bundles	Наборы
+Store_Category_Cosmetics	Косметика
+Store_Category_Upgrades	Улучшения
+Store_Upgrade_LockerCapacity	Занято {0}/{1}
+Store_Upgrade_WeaponLocker_Name	Расширение оружейного шкафчика
+Store_Upgrade_WeaponLocker_Desc	Больше места для оружия
+Store_Upgrade_WeaponLocker_Current	Ячеек для оружия сейчас \\ {0}
+Store_Upgrade_WeaponLocker_Upgrade	Ячеек для оружия после улучшения \\ {0}
+Store_Upgrade_WeaponLocker_Details	Расширьте оружейный шкафчик до {0} ячеек, чтобы хранить больше оружия.
+Store_Upgrade_ArmourLocker_Name	Расширение шкафчика брони
+Store_Upgrade_ArmourLocker_Desc	Больше места для брони
+Store_Upgrade_ArmourLocker_Current	Ячеек для брони сейчас \\ {0}
+Store_Upgrade_ArmourLocker_Upgrade	Ячеек для брони после улучшения \\ {0}
+Store_Upgrade_ArmourLocker_Details	Расширьте шкафчик брони до {0} ячеек, чтобы хранить больше брони.
+Store_Upgrade_CharacterSlot_Name	Дополнительная койка в жилом отсеке
+Store_Upgrade_CharacterSlot_Desc	Дополнительные ячейки персонажей
+Store_Upgrade_CharacterSlot_Current	Ячеек персонажей сейчас \\ {0}
+Store_Upgrade_CharacterSlot_Upgrade	Ячеек персонажей после улучшения \\ {0}
+Store_Upgrade_CharacterSlot_Details	Откройте новую ячейку для создания персонажа.
+Store_Upgrade_LoadoutSlot_Name	Дополнительный комплект
+Store_Upgrade_LoadoutSlot_Desc	Дополнительные ячейки комплектов
+Store_Upgrade_LoadoutSlot_Current	Текущие комплекты
+Store_Upgrade_LoadoutSlot_Upgrade2	Откройте персонажу вторую ячейку комплекта.
+Store_Upgrade_LoadoutSlot_Upgrade3	Откройте персонажу третью ячейку комплекта.
+Store_Upgrade_FullyUpgraded	Полностью улучшено
+Store_Unlock_InvalidRepLevel	Требуется {0}-й уровень репутации
+Store_Purchase_Upgrade	Купить это улучшение?
+Store_Characters	Персонажи
+SellGearPopup_EquippedOnLoadout_Title	Внимание
+SellGearPopup_EquippedOnLoadout_Desc	Это снаряжение входит в комплект {0}.¶Вы уверены, что хотите его уничтожить?
+SellWeaponPopup_Title	Продать оружие
+SellWeaponPopup_Body	Продать это оружие за креды?¶(все установленные модули будут сняты и возвращены в инвентарь)
+SellArmourPopup_Title	Продать броню
+SellArmourPopup_Body	Продать эту броню за креды?
+DismantleWeaponPopup_Title	Разобрать оружие
+DismantleWeaponPopup_Body	Разобрать это оружие на сплав и детали производителя?¶(все установленные модули будут сняты и возвращены в инвентарь)
+DismantleArmourPopup_Title	Разобрать броню
+DismantleArmourPopup_Body	Разобрать эту броню на сплав и детали производителя?
+UpgradeWeaponPopup_Title	Улучшить оружие
+UpgradeArmourPopup_Title	Улучшить броню
+DismantlePopup_Reward	Детали
+SellPopup_Reward	Цена
+UpgradePopup_Reward	Стоимость
+InventoryLimitPopup_Title	Инвентарь полон
+InventoryLimitPopup_Weapons_Body	Ваш инвентарь полон. Чтобы забрать это оружие, сначала уберите из инвентаря другое.
+InventoryLimitPopup_Armour_Body	Ваш инвентарь полон. Чтобы забрать эту броню, сначала уберите из инвентаря другую.
+CraftBlueprint_Title	Создание по чертежу
+CraftBlueprint_Desc	Потратить эти ресурсы на создание по чертежу?
+Purchase_Title	Покупка
+Purchase_Desc	Купить этот предмет?
+XPFormat	Опыт \\ {0}/{1}
+Vendor_RepXPFormat	Репутация у торговца
+Vendor_MaxLevel	Макс. уровень
+Vendor_VendorStock	Товары торговца
+Vendor_RestockTime	Пополнение \\ <mspace=0.6em>{0}
+Vendor_PurchaseHeader	Покупка
+Vendor_ManufacturerParts	{0} используются для создания нового оружия по чертежам.
+Vendor_ItemOwned	Уже есть
+Vendor_Locked	Закрыто
+Vendor_AccessDenied	ДОСТУП ЗАПРЕЩЁН
+Vendor_Unavailable	Недоступно
+Vendor_ReachRepLevelToUnlock	Достигните {0}-го ранга репутации у этого торговца, чтобы получить доступ к предмету
+Vendor_ReachPlayerLevelToUnlock	Достигните {0}-го уровня репутации, чтобы получить доступ к этому торговцу
+Vendor_RankUp	Повышение ранга
+Vendor_AlreadyPurchased	Этот товар распродан.¶Загляните позже, когда торговец пополнит запасы.
+Vendor_DeployableUpgradeNotAvailable	Этот товар распродан.
+Vendor_SoldOut	Распродано
+Vendor_LockerFull	Шкафчик полон
+Vendor_LockerFull_Weapons	Нельзя купить — оружейный шкафчик полон.
+Vendor_LockerFull_Armour	Нельзя купить — шкафчик брони полон.
+Vendor_Craft_LockerFull_Weapons	Нельзя создать — оружейный шкафчик полон.
+Vendor_Craft_LockerFull_Armour	Нельзя создать — шкафчик брони полон.
+Weapons_Locker	Оружейный шкафчик
+Barracks	Жилой отсек
+Vendors	Торговцы
+Skills_Abilities	Навыки и способности
+Bounty_Board	Доска заказов
+Mission_terminal	Миссии и операции
+Main_Area	Зона подготовки
+Flush	Смыть
+Blueprint	Чертёж
+NSUserTrackingUsageDescription	Эта информация используется только для оценки эффективности внешней рекламы. Мы не храним и не продаём её.
+GameEvent_CreatedCharacter_Title	Создан персонаж
+GameEvent_CreatedCharacter_Desc	Создан: {0}
+GameEvent_SelectedCharacter_Title	Выбран персонаж
+GameEvent_SelectedCharacter_Desc	Выбран: {0}
+GameEvent_PlayerDeath_Title	Гибель игрока
+GameEvent_PlayerRevived_Title	Игрок поднят
+GameEvent_MissionRewards_Title	Награды за миссию
+GameEvent_BountyCompleted_Title	Заказ выполнен
+GameEvent_BountyBonusCompleted_Title	Бонус заказа выполнен
+GameEvent_MissionStarted_Title	Миссия начата
+GameEvent_MissionStarted_Desc	Начато: {0}
+GameEvent_MissionStarted_DescWithMode	Начато: {0} — {1}
+GameEvent_MissionComplete_Title	Миссия выполнена
+GameEvent_MissionFailed_Title	Миссия провалена
+GameEvent_MissionQuit_Title	Миссия покинута
+CMSupport_ForceRenameTitle	Предупреждение поддержки
+CMSupport_ForceRenameDescription	Пожалуйста, выбирайте приличные имена персонажей. Персонаж в ячейке {0} переименован. — NK
+CMSupport_ChatRestrictionTitle	Ограничение чата
+CMSupport_ChatRestrictionAdded	Пожалуйста, пишите в чат приличные сообщения. Доступ к чату ограничен на {0} ч. — NK
+CMSupport_ChatRestrictionRemoved	Доступ к чату восстановлен. — NK

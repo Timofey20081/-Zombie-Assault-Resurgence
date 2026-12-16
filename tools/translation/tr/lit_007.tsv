@@ -1,0 +1,20 @@
+EquipmentMenu_EquipWarning_Level	Нельзя надеть — нет допуска к такому классу снаряжения
+EquipmentMenu_NoBlueprints_Hint	Чертежи продают торговцы
+EquipmentMenu_ModCraftingNoMods_Hint	МОДУЛИ попадаются в сейфах и продаются у торговцев
+EquipmentMenu_Unavailable_Weapon_OtherCharacter	Это оружие сейчас у другого вашего наёмника.
+EquipmentMenu_Unavailable_Armor_OtherCharacter	Эта броня сейчас на другом вашем наёмнике.
+EquipmentMenu_Unavailable_Deployable_OtherCharacter	Эта установка сейчас у другого вашего наёмника.
+Equipment_ModCapacityUpgrade_Desc	ЭЛИТНОЕ ЯДРО АУГМЕНТАЦИИ даёт ещё 50 МОЩНОСТИ МОДУЛЕЙ
+Equipment_ArmourOverloadPopup_Content	Вашей МОЩНОСТИ МОДУЛЕЙ не хватает на все установленные модули, поэтому эти модули отключены:
+Equipment_ArmourOverloadPopup_Content2	Перетасуйте модули, чтобы снова их включить.
+Equipment_UpgradeModPopup_Content	Пустить эти модули в переплавку ради улучшения {0}?
+Equipment_ModCrafting_ChangesPopup_Content	Бросить улучшение этого модуля?
+Equipment_ModCrafting_ChooseSacrificeMod	Выберите в инвентаре модуль, который пойдёт в переплавку
+Equipment_Sacrifice_Mod	Модуль в переплавку
+Equipment_Warning_NoWeaponLoadout	В выбранном комплекте нет ни одного ствола.¶¶Голыми руками миссию не пройти.¶¶Мы вернули вам комплект 1.¶
+Equipment_ValidateError_Generic_Desc	С вашим комплектом что-то не так. Проверьте экипировку.
+MenuGameEnd_DownedCountLabel	Сколько раз повержен
+MenuGameEnd_Reward_AbilityIncrease	Способности прокачаны
+Settings_GoreLabel	Кровь и кишки
+Settings_StayInTouchLable	Будем на связи
+Settings_FeedbackLabel	Оставить отзыв

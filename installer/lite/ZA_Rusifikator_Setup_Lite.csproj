@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Lite-установщик 1.0 (WinForms, .NET Framework 4.8). Сборка: dotnet build -c Release -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>ZA_Rusifikator_Setup_Lite</AssemblyName>
+    <ApplicationIcon>assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>manifest.xml</ApplicationManifest>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="assets\payload.zip" LogicalName="payload.zip" />
+    <EmbeddedResource Include="assets\wizard.png" LogicalName="wizard.png" />
+    <EmbeddedResource Include="assets\small.png" LogicalName="small.png" />
+  </ItemGroup>
+</Project>

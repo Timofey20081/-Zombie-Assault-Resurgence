@@ -1,0 +1,300 @@
+Bounty_ST_Story_ReturnToRegen_Desc	Мы потеряли связь с научной группой USI, развёрнутой на Трусгане. К тому же от комплекса Regen исходит странная энергетическая рябь — эти события наверняка связаны. Разберитесь!
+Bounty_ST_Story_RupturedReality	Назад в реальность
+Bounty_ST_Story_RupturedReality_Desc	Электростанция на Бестере стала эпицентром мощного энергетического всплеска, похожего на прорывы. Внятного объяснения нет — станция годами стояла без дела! Проверьте, в чём дело.
+Bounty_ST_Story_Pods	Есть тут кто-нибудь?
+Bounty_ST_Story_Pods_Desc	Ищем первопроходца, который исследует M29-376 и выяснит источник необъяснимого сигнала. Оплата — по возвращении с рассказом об увиденном.
+Bounty_ST_PlayMultiplayer	Командная работа
+Bounty_ST_PlayMultiplayer_Desc	Из-за недавней аварии в ангаре конвертопланов у нас несколько наёмников, которые хотят, но не могут вылететь на операции. Вызываем отряды, которым нужна дополнительная огневая мощь...
+Bounty_ST_PlayMultiplayerHighestContribution	Объективно лучший
+Bounty_ST_PlayMultiplayerHighestContribution_Desc	Мы отстаём в этой войне! У нас есть дополнительный фонд для награды самых эффективных наёмников. Сделайте дело!
+Bounty_ST_PlayMultiplayerHighestKills	Главный стрелок
+Bounty_ST_PlayMultiplayerHighestKills_Desc	Лучшие наёмники умеют делать несколько дел сразу. Задачи нужно выполнять, но это не мешает набивать счёт убийств по пути. Будьте примером! Покажите остальным, как это делается!
+Bounty_ST_PlayMultiplayerFullExtraction	Полная эвакуация
+Bounty_ST_PlayMultiplayerFullExtraction_Desc	Сила — в численности, и нам нужен каждый боец. Проследите, чтобы ни один наёмник не остался позади!
+Bounty_V_KillsPistol	Пистолетный удар
+Bounty_V_KillsPistol_Desc	Нам нужны баллистические данные о пистолетах против разных типов угроз. Возьмите один в поле и оторвитесь!
+Bounty_V_KillsRifle	Полный штурм
+Bounty_V_KillsRifle_Desc	Штурмовые винтовки — основа любого снаряжения, а наши — лучшие на рынке! Применяйте их в бою и покажите всем, насколько они эффективны.
+Bounty_V_KillsSMG	Беги и стреляй
+Bounty_V_KillsSMG_Desc	В ближнем бою скорость и эффективность — на первом месте! И знаете, что ещё на первом месте? Наши пистолеты-пулемёты! Возьмите их в бой и помогите нам это доказать!
+Bounty_V_KillsLMG	Свинцовый дождь
+Bounty_V_KillsLMG_Desc	Количество и качество — главное оружие против орд врагов. Хватит перезаряжаться каждые несколько секунд: наши ручные пулемёты с большими магазинами — самый эффективный способ разогнать толпу. Отправляйтесь и добудьте нам данные, чтобы заткнуть конкурентов!
+Bounty_V_KillsLauncher	Ракетная наука
+Bounty_V_KillsLauncher_Desc	Не только Regen умеет терраформировать! Наша новая линейка ракетниц навсегда изменит ландшафт поля боя. Привезите видеозапись учинённых вами разрушений!
+Bounty_V_KillsSniper	Меткий стрелок
+Bounty_V_KillsSniper_Desc	Зачем рисковать, подбираясь вплотную? С твёрдой рукой и зорким глазом вы уничтожите врага прежде, чем он поймёт, что вы вступили в бой. Докажите, что наши снайперские винтовки — самые точные на сегодняшний день!
+Bounty_V_KnockbacksShotgun	Назад!
+Bounty_V_KnockbacksShotgun_Desc	Мы изучаем радиус поражения наших дробовиков — подберитесь к врагу вплотную.
+Bounty_V_DismantleGear	Анализ конкурентов
+Bounty_V_DismantleGear_Desc	Мы хотим узнать всю подноготную новейших технологий [manufacturer].
+Bounty_V_Accuracy	Точные заявления
+Bounty_V_Accuracy_Desc	Мы считаем, что у нас самое точное оружие на рынке. Докажите это!
+Bounty_V_Accuracy_Obj	Завершите операцию с точностью не ниже [percent]% \\
+Bounty_V_HDKills	Высокий урон
+Bounty_V_HDKills_Desc	Наше оружие переломит ход войны против зомби. Отправляйтесь в бой, зарядите HD-патроны в магазин и докажите это всем!
+Bounty_V_HDKills_Obj	[zombie]: уничтожить [count] оружием с HD-патронами
+Bounty_V_HDKills_ObjCombined	Уничтожить оружием с HD-патронами: [zombie1] — [count1], [zombie2] — [count2]
+Bounty_V_Eliminator	Ликвидатор
+Bounty_V_Eliminator_Desc_1	Наши грузовые конвои атакуют [zombies]. [action]
+Bounty_V_Eliminator_Desc_2	Ключевые оборонительные объекты захватывают [zombies]. [action]
+Bounty_V_Eliminator_Desc_3	Важный завод остановил производство: там хозяйничают [zombies]. [action]
+Bounty_V_Eliminator_Desc_4	Один из наших крупнейших торговцев оружием залёг на дно: вокруг кишат [zombies]. [action]
+Bounty_V_Eliminator_Desc_5	Склад с запасом боеприпасов недоступен: его окружили [zombies]. [action]
+Bounty_V_Eliminator_TargetMulti	{0} и {1}
+Bounty_V_Eliminator_Target_shambler	орды Шатунов
+Bounty_V_Eliminator_Target_slasher	агрессивные Резаки
+Bounty_V_Eliminator_Target_runner	быстрые Бегуны
+Bounty_V_Eliminator_Target_detonator	нестабильные Детонаторы
+Bounty_V_Eliminator_Target_spitter	едкие Плевуны
+Bounty_V_Eliminator_Target_shielder	бронированные Щитоносцы
+Bounty_V_Eliminator_Target_bloater	мерзкие Раздутые
+Bounty_V_Eliminator_Target_hive	гнусные Ульи
+Bounty_V_Eliminator_Target_multiplier	жуткие Размножители
+Bounty_V_Eliminator_Action_1	Уничтожьте их.
+Bounty_V_Eliminator_Action_2	Выследите их.
+Bounty_V_Eliminator_Action_3	Устраните их.
+Bounty_V_Eliminator_Action_4	Зачистите их.
+Bounty_V_Eliminator_Action_5	Сотрите их.
+Bounty_R_PestControl	Борьба с вредителями
+Bounty_R_PestControl_Provider	Horizon Medical
+Bounty_R_PestControl_Desc	Новые тревожные данные показывают, что личинки и ползуны ускоряют распространение болезни. Похоже, единственное надёжное решение — сжигание, но для подтверждения теории нам нужны полевые испытания.
+Bounty_R_PestControl_Obj	Уничтожайте личинок или ползунов термическим оружием \\
+Bounty_R_SmashAndGrab	Налёт
+Bounty_R_SmashAndGrab_Provider	Департамент науки и техники USI
+Bounty_R_SmashAndGrab_Desc	Нам поручили выявить слабые места Щитоносцев. Для этого нужны образцы материала их щитов. Атакуйте их в лоб и доставьте фрагменты.
+Bounty_R_SmashAndGrab_Obj	Разрушьте защитный щит Щитоносцев \\
+Bounty_R_SmashAndGrab_Obj_Bonus	Уложитесь в 3 попадания или меньше, чтобы образцы были лучше \\
+Bounty_R_Resisting	Сопротивление сопротивлению
+Bounty_R_Resisting_Desc	Мы изучаем зомби, устойчивых к определённым типам урона. Исследование может подсказать, как преодолевать эти сопротивления. Нам нужна помощь в его проведении.
+Bounty_R_Resisting_Obj	Добивайте устойчивых зомби уроном того типа, к которому они устойчивы \\
+Bounty_R_Detonation	Детонация
+Bounty_R_Detonation_Provider	Jinsoku
+Bounty_R_Detonation_Desc	Ясно, что детонаторы крайне нестабильны. Но чтобы точнее рассчитать, насколько именно, нам нужны дополнительные полевые данные.
+Bounty_R_Detonation_Obj	Убейте не менее [killcount] зомби взрывом Детонатора [count] раз \\
+Bounty_R_TripleThreat	Тройная угроза
+Bounty_R_TripleThreat_Provider	Delrose
+Bounty_R_TripleThreat_Desc	Нас интересует, насколько эффективны крупнокалиберные боеприпасы против слабых групп зомби. Это перебор или в самый раз?
+Bounty_R_TripleThreat_Obj	Убейте [killcount] зомби одним выстрелом \\
+Bounty_R_OffensivePush	Наступательный рывок
+Bounty_R_OffensivePush_Provider	Lakatan
+Bounty_R_OffensivePush_Desc	Мы снимаем рекламный ролик, призывающий вступать в войну с зомби. Убейте как можно больше зомби за короткое время, чтобы мы засняли ваш бой с дрона.
+Bounty_R_OffensivePush_Obj	Убейте [killcount] зомби за [timespan] секунд [count] раз \\
+Bounty_R_OffensivePush_Bonus	Добейтесь этого [count] раз за одну операцию \\
+Bounty_R_UnconventionalAttacks	Нестандартные атаки
+Bounty_R_UnconventionalAttacks_Desc	Убивать зомби из оружия умеет любой солдат! А хватит ли вам духу запачкать руки? Пора показать, что ещё есть в вашем арсенале!
+Bounty_R_UnconventionalAttacks_Obj	Наберите более [percent]% всех убийств за операцию не оружием, а другими средствами \\
+Bounty_R_UnconventionalAttacks_Bonus	Наберите более [percent]% \\
+Bounty_R_Untouchable	Неприкасаемый
+Bounty_R_Untouchable_Desc	Нет ничего хуже солдата, который не следит за своим видом. Если ваше оружие в зомби-кишках, это производит не то впечатление!
+Bounty_R_Untouchable_Obj	Победите в одиночных играх, где в радиусе 3 м от игрока погибло не более [killcount] зомби \\
+Bounty_R_Untouchable_Bonus	Используйте оружие [manufacturer] \\
+Bounty_R_Untouchable_Provider	Shiplite
+Searching	Поиск...
+HostGameButton	Создать миссию
+JoinGameButton	Присоединиться к миссии
+JoinRandomGameButton	Случайная миссия
+Story	Сюжет
+Operation	Операция
+ObjMopUp_Desc	Убейте оставшихся зомби
+ObjMopUpN_Desc	Осталось убить зомби: {0}
+ObjKillN_Desc	Убейте зомби: {0}
+Obj-SecureLZ	Защитите зону высадки
+Obj_KillAll	Зачистите район
+Obj_Regroup	Перегруппируйтесь
+Obj_ReturnLZ	Вернитесь в зону высадки
+FirstLaunchCinematic_ShipIntroText	Судно S4S5814 на орбите станции «Эгида» (система Метида). 3206 год.
+FirstLaunchCinematic_Captain_1	Добро пожаловать на борт, новичок!
+FirstLaunchCinematic_Captain_2	Я имел удовольствие прочитать твоё досье, так что прекрасно знаю: за себя ты постоять умеешь.
+FirstLaunchCinematic_Captain_3	Но у нас тут не армия, так что пистолет можешь держать в кобуре! Мы берём простую работу и получаем деньги!
+FirstLaunchCinematic_Captain_4	Здесь можно честно зарабатывать, если не ввязываться в неприятности. Я на тебя рассчитываю, так что не подведи.
+FirstLaunchCinematic_Captain_5	Ладно, лекция окончена. Распишись в бортовом журнале, и вылетаем...
+TutorialCinematic_Captain_1	Так, отряд, слушайте...
+TutorialCinematic_Captain_2	Сегодняшняя операция — простая починка. Опять вышел из строя передатчик данных. На этот раз на Трусгане, летим его подлатать.
+TutorialCinematic_Captain_3	Без глупостей: прилетели, сделали дело, получили деньги. Regen почасовую оплату не даёт.
+TutorialCinematic_Captain_4	Готовы вылетать?
+TutorialCinematic_LetsGo	Вперёд
+TutorialCinematic_EditCharacter	Изменить персонажа
+Tutorial1_Title	Пролог 1
+Tutorial1_Desc	На Трусгане вышел из строя передатчик данных. Должна быть простая починка.
+Tutorial_Dialogue_1_a	Ты очнулся! Двигаться можешь?
+Tutorial_Dialogue_2_a	Отлично! Похоже, ты в лучшей форме, чем я.
+Tutorial_Dialogue_2_b	Иди в кабину, проверь пилотов. Доложи по связи!
+Tutorial_Dialogue_2B_a	Кабины нет! Корабль разорвало пополам!
+Tutorial_Dialogue_2B_b	Чёрт! Похоже, нам повезло, что мы живы! Узнай, выжили ли пилоты.
+Tutorial_Dialogue_3_a	Пилоты живы, идут сюда.
+Tutorial_Dialogue_3_b	Стоп, что-то не так! Что у вас с лицами?!
+Tutorial_Dialogue_3_d	Назад, или я стреляю!
+Tutorial_Dialogue_4_a	Что случилось?
+Tutorial_Dialogue_4_b	Пилоты мертвы! Иду в кабину включать спасательный маяк.
+Tutorial_Dialogue_4B	Тут ещё одно тело, но это не из нашего экипажа. Форма незнакомая.
+Tutorial_Dialogue_5	Кем бы они ни были, оружие у них серьёзное. Возьму с собой!
+Tutorial_Dialogue_Cockpit2_a	Кабина всё ещё заблокирована, но дверь сильно повреждена. Должен прорваться силой!
+Tutorial_Dialogue_6_a	Координаты судна S4S5814 получены. Спасатели в пути. Готовьтесь к эвакуации.
+Tutorial_Dialogue_6_b	Сигнал также вызовет контейнер с припасами. Почему бы не забрать!
+Tutorial_Dialogue_7_a	Судно S4S5814, пытаемся сесть, но в зоне посадки слишком много гражданских.
+Tutorial_Dialogue_7_b	Это не гражданские! Сейчас расчищу!
+Tutorial_Dialogue_8	Район чист! Готовьтесь к эвакуации.
+Tutorial_Dialogue_9_a	Ты единственный выживший?
+Tutorial_Dialogue_9_b	Капитан выжил, но ему нужен медик.
+Tutorial_Dialogue_9_c	Понял! Высылаем медицинскую эвакуационную группу.
+Tutorial_Obj_GoToCockpit	Найдите пилотов
+Tutorial_Obj_2-Kill	Застрелите пилотов!
+Tutorial_Obj_2b-Gun	Осмотрите тело
+Tutorial_Obj_5-Cockpit	Выбейте дверь кабины
+Tutorial_Obj_5a_Signal	Включите маяк
+Tutorial_Obj_6-Resupply	Заберите припасы
+Tutorial_Obj_6-LeaveCockpit	Доберитесь до точки эвакуации
+Tutorial_Obj_7-Secure	Защитите зону высадки
+TutorialHint_Movement_Prompt	Подойдите к капитану Самсону
+TutorialHint_Shooting_Prompt	Целься и стреляй
+TutorialHint_Reload_Prompt	Перезарядите оружие
+TutorialHint_Change_Weapon_Prompt	Смените оружие
+TutorialHint_Grenade_Prompt	Быстрый бросок гранаты
+TutorialHint_Aim_Grenade_Prompt	Прицельный бросок гранаты
+TutorialHint_Pick_Up	Подберите оружие
+Tutorial_MercHQ1_Dialogue1_a	Эй! Как ты? Хочу от души поблагодарить — ты нас там здорово выручил!
+Tutorial_MercHQ1_Dialogue1_b	Я в порядке, рад, что ты снова на ногах! «Берём простую работу и получаем деньги», да?
+Tutorial_MercHQ1_Dialogue1_c	Чёрт, хорошо, что ты был с нами, иначе я кончил бы как остальные. Там творилось какое-то безумие.
+Tutorial_MercHQ1_Dialogue1_d	Ты сказал, что те люди были похожи на зомби?
+Tutorial_MercHQ1_Dialogue1_e	Не похожи! Они и были зомби! Никогда такого не видел.
+Tutorial_MercHQ1_Dialogue1_f	Ко мне в медотсек приходили представители USI. Достали меня своими расспросами.
+Tutorial_MercHQ1_Dialogue1_g	Они мало что рассказывают, но оказалось, что это они заказали ту работу от имени Regen.
+Tutorial_MercHQ1_Dialogue1_h	Им очень нужны данные с того передатчика. Нас отправляют обратно. Могу на тебя рассчитывать?
+Tutorial_MercHQ1_Dialogue1_i	А у нас есть выбор?
+Tutorial_MercHQ1_Dialogue1_j	Не особо! Подбери нужное снаряжение и иди к терминалу миссий.
+Tutorial_MercHQ1_Dialogue1_GearUp	Советую экипироваться, прежде чем вылетать. Мы не знаем, на что наткнёмся.
+Tutorial2_Title	Пролог 2
+Tutorial2_Desc	USI нужны данные с передатчика. Вернитесь на место и обеспечьте их сохранность.
+Tutorial2_Dialogue_Welcome	Так! Сначала главное. Иди к передатчику связи.
+Tutorial2_Dialogue_FirstRepair_a	Передатчик нашёл. Спасибо за метку на HUD.
+Tutorial2_Dialogue_FirstRepair_b	Похоже, он повреждён.
+Tutorial2_Dialogue_FirstRepair_c	Он ещё работает, но пока не на 100%, загрузка пойдёт медленнее. Время не ждёт, так что приведём его в порядок!
+Tutorial2_Dialogue_FirstRepair_d	Хех. Ручной труд. Ровно за этим я и нанимался.
+Tutorial2_Dialogue_OnDamaged_a	Если передатчик получает урон, скорость загрузки падает. Чини его при каждой возможности!
+Tutorial2_Dialogue_OnDamaged_b	Под атакой починить его не выйдет, так что сначала расчисти путь!
+Tutorial2_Dialogue_Protect_a	Отлично! Когда начнётся загрузка, она наверняка привлечёт ненужное внимание, так что передатчик придётся защищать.
+Tutorial2_Dialogue_Protect_b	Вот за это мне и платят.
+Tutorial2_Dialogue_PostWave1_a	USI подтверждают, что данные идут, так держать!
+Tutorial2_Dialogue_PostWave1_b	Может, поставишь одну из турелей, чтобы сдерживать их?
+Tutorial2_Dialogue_PostWave1_c	Класс. Я не был уверен, что нам разрешено их использовать.
+Tutorial2_Dialogue_OnSupplyDrop_a	Почти всё, это последний рывок. Сбрасываю тебе припасы.
+Tutorial2_Dialogue_OnSupplyDrop_b	Отлично. Надеюсь, они появятся у меня на HUD.
+Tutorial2_Dialogue_Complete	Мы получили то, за чем пришли! Молодец, лечу за тобой!
+Tutorial2_Dialogue_Class_Assault	Если попадёшь в переделку или просто нужно ускориться, используй способность «Рывок».
+Tutorial2_Dialogue_Class_Heavy	Также можешь использовать способность «Держать строй», чтобы отвлечь врагов и увести их от передатчика.
+Tutorial2_Dialogue_Class_Medic	Похоже, тебя ранило. Используй аптечку, чтобы подлечиться!
+Tutorial2_Obj_Repair	Почините передатчик данных
+Tutorial2_Obj_DataUpload	Загрузка данных
+Tutorial2_Obj_6-Resupply	Пополните запасы
+Tutorial2_Obj8_Grab Scanner	Подберите дрон
+TutorialHint_Throw_Medkit	Бросьте аптечку
+TutorialHint_Assault_Dash	Нажмите для рывка
+TutorialHint_Heavy_HTL	Активируйте «Держать строй»
+TutorialHint_Turret_Prompt	Бросьте турель
+Tutorial_MercHQ2_Dialogue1_a	USI подтвердили, что все данные успешно переданы.
+Tutorial_MercHQ2_Dialogue1_b	Значит, мы закончили?
+Tutorial_MercHQ2_Dialogue1_c	Я тоже так думал. Но у меня нехорошее предчувствие, что мы ввязались во что-то очень серьёзное.
+Tutorial_MercHQ2_Dialogue1_d	Оказывается, астероид, который нас сбил, упал на Трусган. Там неподалёку лаборатория Regen, но USI не могут ни с кем связаться.
+Tutorial_MercHQ2_Dialogue1_e	Они хотят, чтобы мы разобрались.
+Tutorial_MercHQ2_Dialogue1_f	Это работа для отряда побольше. Нас всего двое!
+Tutorial_MercHQ2_Dialogue1_g	Думаю, они пытаются всё замять. Нас предупредили никому об этом не рассказывать.
+Tutorial_MercHQ2_Dialogue2_a	Что ещё за чертовщина?
+Tutorial_MercHQ2_Dialogue2_b	Это система экстренного оповещения. Что-то серьёзное случилось!
+Tutorial_MercHQ2_Dialogue2_c	ЭКСТРЕННЫЙ КОД IRBM! ВСЕМ НАЁМНИКАМ ПОВЫШЕННАЯ ГОТОВНОСТЬ!
+Tutorial_MercHQ2_Dialogue2_d	ПОСТУПАЮТ МНОГОЧИСЛЕННЫЕ СООБЩЕНИЯ О БЕСПОРЯДКАХ ПО ВСЕМУ СЕКТОРУ...
+Tutorial_MercHQ2_Dialogue2_e	НЕМЕДЛЕННО ВЫСТУПАЙТЕ! ПРИМЕНЕНИЕ СИЛЫ РАЗРЕШЕНО!
+Tutorial_MercHQ2_Dialogue2_f	Похоже, секрет раскрыт! Собирай снаряжение и иди к терминалу миссий!
+TutorialCaptainDialogue_Captain_1	Привет, это я. Слушай, хочу от души тебя поблагодарить. Ты меня не знаешь и не обязан был рисковать ради меня.
+TutorialCaptainDialogue_Captain_2	Но я правда это ценю.
+TutorialCaptainDialogue_Player_1	Без проблем, обращайся.
+TutorialCaptainDialogue_Captain_3	Серьёзно, хорошо, что ты был с нами, иначе я кончил бы как остальные. Там творилось что-то невероятное!
+TutorialCaptainDialogue_Player_2	Ага, а теперь меня отправляют одного чинить маяк.
+TutorialCaptainDialogue_Captain_4	Слышал. USI и меня достают с тех пор, как мы вернулись. Похоже, мы наткнулись на то, чего не должны были видеть.
+TutorialCaptainDialogue_Captain_5	Слушай, это немного, но загляни в оружейную — там кое-что из моего старого снаряжения, можешь забрать. Тебе оно пригодится больше, чем мне.
+TutorialCaptainDialogue_Captain_6	Как заберёшь, иди в док, там мой старый корабль. Не самый быстрый и не самый красивый, но довезёт куда надо.
+TutorialCaptainDialogue_Player_3	Я не могу это взять...
+TutorialCaptainDialogue_Captain_7	Это меньшее, что я могу сделать: ты спас мне жизнь. Я ещё долго буду восстанавливаться, но помогу, чем смогу.
+TutorialCaptainDialogue_Player_4	Посмотрю, что можно сделать!
+TutorialCaptainDialogue_Captain_8	Если что-то понадобится, связывайся по этому каналу.
+TutorialCaptainDialogue_Captain_9	И ещё кое-что. Их это не вернёт, но если найдёшь там жетоны моих ребят, принеси их, пожалуйста, — хочу проводить их как следует.
+TutorialScientistChat_Scientist1	Теперь, когда вы полностью экипированы, у нас для вас новая миссия.
+TutorialScientistChat_Scientist2	Мы потеряли связь с нашей исследовательской группой на Трусгане.
+TutorialScientistChat_Scientist3	Я загрузил координаты в ваш корабль.
+TutorialOperationChat_Scientist1	Нужно продолжить расследование, можете идти.
+ModeCacheRecovery_Title	Сбор тайников
+ModeCacheRecovery_Desc_MissionCard	Соберите ящики: {0}
+ModeCacheRecovery_Desc_ObjectiveSummary	Собрать ящики: {0}
+ModeCacheRecovery_Desc	Собирайте ящики по карте и доставляйте их в зону сдачи
+ModeCacheRecovery_Intro	Заберите посылки!
+ModeCacheRecovery_Obj_WaitingPeriod_Desc	Ждите сброса тайников
+ModeCacheRecovery_Obj_Timer_Desc	Осталось времени \\\ <color=#FACD09> {0}
+ModeCacheRecovery_ObjSet_Desc	Осталось тайников \\\ <color=#FACD09> {0}
+ModeCacheRecovery_Deliver	ДОСТАВИТЬ
+ModeCacheRecovery_MarkerText_Collect	ЗАБРАТЬ
+ModeCacheRecovery_MarkerText_Return	СДАТЬ
+ModeCacheRecovery_ShortDesc	Соберите как можно больше посылок
+ModeCacheRecovery_SetResult_Caches	Собрано тайников
+ModeCacheRecovery_PerformaceRewardResult	Собрано тайников
+ModeCacheRecovery_Dialogue_Win_0	Отличная работа! Это был последний, готовлюсь к эвакуации.
+ModeCacheRecovery_Dialogue_Win_1	Похоже, вы собрали всё. Захожу на посадку.
+ModeCacheRecovery_Dialogue_Win_2	Это должно быть всё. Готовлюсь к эвакуации.
+ModeCacheRecovery_Dialogue_Lose_0	Этот тайник приманил слишком много падальщиков. Бросайте остальное, нужно уходить!
+ModeCacheRecovery_Dialogue_Lose_1	Топливо на исходе, бросайте остальное. Возвращаемся на базу.
+ModeCacheRecovery_Dialogue_Lose_2	Мы слишком задержались. Забудьте про посылки, уходим!
+ModeCacheRecovery_Dialogue_Intro_0	В нынешней ситуации USI открывают учебный лагерь для новобранцев-наёмников. Припасы на подлёте — соберите их.
+ModeCacheRecovery_Dialogue_Intro_1	USI готовятся к масштабному контрнаступлению в этом районе. Они припрятали тут всевозможные средства для истребления зомби, и нам нужно их собрать.
+ModeCacheRecovery_Dialogue_Intro_2	HVM готовят неподалёку масштабные испытания оружия. Припасы сбрасывают сюда — собирайте их по мере падения.
+ModeCacheRecovery_Dialogue_Intro_3	Кто-то собирает здесь сверхсекретный прототип оружия. Сюда сбрасывают всевозможные компоненты. Не задавайте вопросов, просто собирайте!
+ModeCacheRecovery_Dialogue_CacheIncoming_0	Сканер показывает, что к вам летит партия тайников.
+ModeCacheRecovery_Dialogue_CacheIncoming_1	Внимание, вижу, как падают посылки.
+ModeCacheRecovery_Dialogue_CacheIncoming_2	Похоже, на подлёте сброс тайников.
+ModeCacheRecovery_Dialogue_CacheIncoming_3	Готовьтесь! Посылки летят к вам.
+ModeCacheRecovery_Dialogue_CacheIncoming_4	Сброс тайников! Приготовьтесь их забрать.
+ModeCloseBreach_Title	Закрыть прорыв
+ModeCloseBreach_Desc_MissionCard	Активируйте энергоблоки ({0}), чтобы закрыть Кошмарный прорыв
+ModeCloseBreach_Desc_ObjectiveSummary	Активировать энергоблоки: {0}
+ModeCloseBreach_Desc	Активируйте энергоблоки, чтобы принудительно закрыть Кошмарный прорыв
+ModeCloseBreach_Intro	Активируйте энергоблоки!
+ModeCloseBreach_PUWidget_Awaiting_Desc	Развёртывание
+ModeCloseBreach_PUWidget_ReqActivation_Desc	Требуется активация
+ModeCloseBreach_PUWidget_Active_Desc	Активация блока
+ModeCloseBreach_Obj_WaitingPeriod_Desc	Ждите энергоблок
+ModeCloseBreach_Obj_AwaitingDeployment_Desc	Ждите следующий энергоблок
+ModeCloseBreach_Obj_BreachPower_Desc	Мощность прорыва \\\ <color=#FACD09> {0}
+ModeCloseBreach_Obj_BreachPowerNearCritical_Desc	Мощность прорыва близка к критической \\\ <color=#FACD09> {0}
+ModeCloseBreach_ObjSet_Desc	Энергоблоки \\\ <color=#FACD09> {0}/{1}
+ModeCloseBreach_ObjSwitch_Activate	Активировать
+ModeCloseBreach_SetResult_CompletedPowerUnits	Запущено энергоблоков
+ModeCloseBreach_SetResult_ObjectiveTime	Активация энергоблоков
+ModeCloseBreach_PerformaceRewardResult	Время на задачи
+ModeCloseBreach_ShortDesc	Активируйте энергоблоки!
+ModeCloseBreach_Dialogue_Win_0	Этого заряда должно хватить, чтобы разорвать прорыв. Уходим!
+ModeCloseBreach_Dialogue_Win_1	Энергоблоки запущены, отличная работа! Уходим отсюда.
+ModeCloseBreach_Dialogue_Win_2	Все энергоблоки включены и подтверждены. Наша работа здесь окончена. Двигайтесь в зону эвакуации!
+ModeCloseBreach_Dialogue_Lose_0	Прорыв достиг критической массы. Вытаскиваю вас!
+ModeCloseBreach_Dialogue_Lose_1	Эту штуку не остановить! Надо убираться!
+ModeCloseBreach_Dialogue_Lose_2	Слишком поздно, теперь его не закрыть. Миссия прервана, готовьтесь к эвакуации!
+ModeCloseBreach_Dialogue_Intro_0	Неподалёку засечён нарастающий энергетический сигнал, и Циммерман говорит, что вот-вот откроется прорыв. Отправим этих зомби туда, откуда они пришли!
+ModeCloseBreach_Dialogue_Intro_1	Такие прорывы открываются повсюду, и USI хотят, чтобы их закрыли ещё вчера! Запустите энергоблоки, чтобы запечатать прорыв, пока он не вышел из-под контроля.
+ModeCloseBreach_Dialogue_Intro_2	В этом районе открылся прорыв — перегрузим его, пока он не достиг критической массы. Действовать надо быстро!
+ModeCloseBreach_Dialogue_Intro_3	От прорывов одни неприятности! Запускаем энергоблоки и закрываем эту штуку, пока её ещё можно остановить.
+ModeCloseBreach_Dialogue_PUIncoming_0	Отправляю координаты для развёртывания энергоблока. Приготовьтесь!
+ModeCloseBreach_Dialogue_PUIncoming_1	Внимание, отмечаю координаты энергоблока!
+ModeCloseBreach_Dialogue_PUIncoming_2	Энергоблок на подлёте, готовьтесь его запустить!
+ModeCloseBreach_Dialogue_PULanded_0	Энергоблок приземлился, скорее идите и активируйте его.
+ModeCloseBreach_Dialogue_PULanded_1	Энергоблок готов к активации!
+ModeCloseBreach_Dialogue_PULanded_2	Энергоблок зафиксирован. Запускайте!
+ModeDefendBeacon_Title	Защита маяка
+ModeDefendBeacon_Desc	Защищайте маяк от наступающих зомби, пока он заряжается
+ModeDefendBeacon_Desc_Ingame	Маяк медленно заряжается, но привлекает зомби. Уничтожьте их, прежде чем они уничтожат маяк
+ModeDefendBeacon_ObjBeacon_Desc	Защитите маяк: {0}
+ModeStockpileRetrieval_Title	Возврат запасов
+ModeStockpileRetrieval_Desc	Найдите ящик и доставьте его в зону эвакуации
+ModeStockpileRetrieval_Desc_ingame	Где-то в этом районе находится ящик. Найдите его и доставьте в зону сдачи.
+ModeStockpileRetrieval_ObjStk_Desc	Найдите ящик
+ModeEradication_Title	Истребление
+ModeEradication_Desc_MissionCard	Уничтожьте врагов: {0}
+ModeEradication_Desc_ObjectiveSummary	Убийства: {0}
+ModeEradication_Desc	Выживите
+ModeEradication_Intro	Зачистите район! Убейте всех врагов!
+ModeEradication_Obj_WaitingPeriod_Desc	Убейте всех врагов!

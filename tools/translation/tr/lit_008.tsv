@@ -1,0 +1,87 @@
+Settings_AimingInstructions	*Установки и некоторые способности можно применять двумя способами.¶Быстрое нажатие — бросок прямо перед собой.¶Удержание кнопки — зона прицеливания для точной установки.¶
+PartyJoinInstructions	Введите код, чтобы присоединиться к группе, или соберите свою.
+PartyJoinInstructions_InParty	Дайте код друзьям, чтобы они присоединились, или пригласите их из списка друзей.
+PartyJoinInstructions_LeavePreviousPartyConfirmation	Приняв приглашение, вы покинете текущую группу. Продолжить?
+ChatTab_MercHQ	Станция
+SquadHistory	Журнал боёв
+ReportPlayerMsg_Desc	Вы собираетесь пожаловаться на игрока {0} за неподобающие сообщения.
+LinkPrompt_Desc	Чтобы играть с другими, войдите в аккаунт Ninja Kiwi.
+ProfileConflict_Description	У вас несколько сохранений, а оставить можно только одно. Какое берём?
+MinimumVersion_Description	Вышла новая версия игры. Обновитесь, чтобы получить свежие функции и исправления.
+ProfilePrompt_InvestigateAsteroidComplete_1	USI подтвердили: отправляют на астероид полевую группу учёных.
+ProfilePrompt_InvestigateAsteroidComplete_2	Я уж думал, нам влетит за то, что притащили учёного, а он, оказывается, выкладывает им кучу подробностей о комплексе Regen. Так что мы ещё и в плюсе!
+ProfilePrompt_InvestigateAsteroidComplete_3	Мне плевать, в каком я списке у USI! Мы закончили?
+ProfilePrompt_InvestigateAsteroidComplete_4	Новых указаний пока нет, но губу я бы не раскатывал.
+ProfilePrompt_InvestigateAsteroidComplete_5	А пока подыщем себе другую работёнку.
+ProfilePrompt_ReturnRegenUnlocked_1	Недолго музыка играла! Похоже, полевая группа на Трусгане пропала со связи.
+ProfilePrompt_ReturnRegenUnlocked_2	Они разбили лагерь, слали данные по астероиду — и вдруг тишина.
+ProfilePrompt_ReturnRegenUnlocked_3	Дай угадаю! Кроме нас, больше некому...
+ProfilePrompt_ReturnRegenUnlocked_4	Эй, мне тоже не нравится, что нас дёргают за ниточки! Но, похоже, всё это — только верхушка айсберга.
+ProfilePrompt_ReturnRegenUnlocked_5	Ладно, экипируюсь — и к терминалу миссий!
+ProfilePrompt_ReturnRegenComplete_1	Вернулся! Что ещё расскажешь про тот шар?
+ProfilePrompt_ReturnRegenComplete_2	Расскажу, что из него повалили зомби — целой толпой!
+ProfilePrompt_ReturnRegenComplete_3	Что?! Ты хочешь сказать, зомби выходили из шара?
+ProfilePrompt_ReturnRegenComplete_4	Ага. Возникали из ниоткуда, как кролики из шляпы какого-то больного фокусника!
+ProfilePrompt_ReturnRegenComplete_5	Всё гораздо хуже, чем я думал.
+ProfilePrompt_ReturnRegenComplete_6	Ты же учёный из Regen! И хочешь сказать, что понятия не имеешь, что это такое?
+ProfilePrompt_ReturnRegenComplete_7	Клянусь, я ничего не знал о том, что творилось в тех закрытых лабораториях! Мне нужно время, чтобы разобраться.
+ProfilePrompt_ReturnRegenComplete_8	Да хоть вечность, с меня хватит!
+ProfilePrompt_RupturedRealityUnlocked_1	Тот шар, что ты описал в лабораториях... Думаю, это был прорыв.
+ProfilePrompt_RupturedRealityUnlocked_2	Прорыв?
+ProfilePrompt_RupturedRealityUnlocked_3	Представь себе точку, где пересекаются... или сталкиваются пространство-времена. Получается проход, ведущий из одного места прямиком в другое.
+ProfilePrompt_RupturedRealityUnlocked_4	То есть такие проходы могут открыться где угодно?
+ProfilePrompt_RupturedRealityUnlocked_5	Теоретически — да! Только данных у меня пока маловато, поэтому я тебя и позвал.
+ProfilePrompt_RupturedRealityUnlocked_6	Та странная энергетическая сигнатура, которую мы засекли, пока ты был в лабораториях Regen, появилась снова.
+ProfilePrompt_RupturedRealityUnlocked_7	Ищи другого дурака, я туда больше ни ногой!
+ProfilePrompt_RupturedRealityUnlocked_8	Тогда тебе понравится: сигнал идёт совсем из другого места.
+ProfilePrompt_RupturedRealityUnlocked_9	Сигнатуру не раз засекали на старой электростанции на Бестере.
+ProfilePrompt_RupturedRealityUnlocked_10	А там-то она откуда взялась, у чёрта на куличках?
+ProfilePrompt_RupturedRealityUnlocked_11	Это нам и нужно выяснить. Нужно больше данных.
+ProfilePrompt_RupturedRealityUnlocked_12	Я запрограммировал дрон — он просканирует любые аномалии, какие ты найдёшь.
+ProfilePrompt_RupturedRealityUnlocked_13	Проведи дрон через станцию, собери данные и верни его сюда целым.
+ProfilePrompt_RupturedRealityUnlocked_14	Ну хоть на этот раз будет с кем поболтать!
+ProfilePrompt_RupturedRealityComplete_1	Чип с данными из дрона у тебя?
+ProfilePrompt_RupturedRealityComplete_2	Держи, он твой!
+ProfilePrompt_RupturedRealityComplete_3	А ещё я прихватил кусочек того лилового кристалла. Подумал, тебе захочется самому посмотреть.
+ProfilePrompt_RupturedRealityComplete_4	Тебе нельзя его трогать! Мы же не знаем, что у него внутри!
+ProfilePrompt_RupturedRealityComplete_5	Ты отправил меня на станцию, сплошь заросшую этой дрянью, а теперь брезгуешь потрогать?
+ProfilePrompt_RupturedRealityComplete_6	Мы не знаем, как он поведёт себя в другой атмосфере!
+ProfilePrompt_RupturedRealityComplete_7	Его нужно срочно поместить в изолированную среду.
+ProfilePrompt_IntoTheVoidUnlocked_1	Вот ты где! Я тебя обыскался!
+ProfilePrompt_IntoTheVoidUnlocked_2	Я изучил твои данные — и нашёл невероятную связь!
+ProfilePrompt_IntoTheVoidUnlocked_3	По архивам USI, Старое правительство когда-то снарядило экспедицию на M29-376 — за пределы изведанного космоса!
+ProfilePrompt_IntoTheVoidUnlocked_4	И знаешь зачем? Изучать точно такую же энергетическую сигнатуру!
+ProfilePrompt_IntoTheVoidUnlocked_5	Но это же было лет сто назад, не меньше? Что стало с экипажем?
+ProfilePrompt_IntoTheVoidUnlocked_6	Вот именно! Понятия не имею — почти всё важное о миссии засекречено.
+ProfilePrompt_IntoTheVoidUnlocked_7	Нужно исследовать M29-376. Кто знает, что мы там откопаем!
+ProfilePrompt_IntoTheVoidUnlocked_8	Мы?
+ProfilePrompt_IntoTheVoidUnlocked_9	Да-да, я лечу с тобой!
+ProfilePrompt_IntoTheVoidComplete_1	Знаю, я не мастер считывать намёки, да и общаться вообще, но сегодня там у меня словно глаза открылись.
+ProfilePrompt_IntoTheVoidComplete_2	Ты спас меня уже дважды, так что отныне можешь официально рассчитывать на мою вечную благодарность.
+ProfilePrompt_IntoTheVoidComplete_3	Э-э, мне нужно сложить кучу данных воедино. Пойду работать.
+ProfilePrompt_IntoTheVoidComplete_4	Свяжусь, как только будет что-то определённое.
+ProfilePrompt_IntoTheVoidComplete_5	Гляньте-ка на них — прямо боевые товарищи.
+ProfilePrompt_IntoTheVoidComplete_6	Полегче!
+ProfilePrompt_IntoTheVoidComplete_7	Пошли, наёмник, мне нужно выпить!
+ProfilePrompt_BarracksUnlocked_2	Вам выделен собственный жилой отсек. Добраться до него можно на лифте.
+ProfilePrompt_BountiesUnlocked_2	Теперь вам доступны заказы. Брать их можно у терминала заказов.
+ProfilePrompt_BountiesUnlocked_3	Наконец-то тебе дали допуск к заказам. Сразу глянь, что там есть, — теперь деньги потекут быстрее.
+ProfilePrompt_BountiesUnlocked_4	Заказы — отличный способ получить побольше за работу, которую мы и так собирались делать. Люблю, когда за одно и то же платят дважды! Чем выше уровень репутации, тем жирнее и ценнее награды!
+ProfilePrompt_VendorBountiesUnlocked_1	О вас тут уже легенды ходят, и нам пригодились бы ваши услуги. Не только USI готовы платить толковым наёмникам.
+ProfilePrompt_VendorBountiesUnlocked_2	Мы повесили несколько новых заданий на доску заказов. Покажите, из какого вы теста, — тогда и поговорим!
+ProfilePrompt_BountyComplete_HVM	Сразу к делу! Именно такая хватка нам и нужна. Загляните ко мне в магазин HVM, как будет минутка.
+ProfilePrompt_BountyComplete_Morlok	Признаться, впечатлён! Заходите ко мне в магазин Morlok, когда в следующий раз будете у торговцев.
+ProfilePrompt_BountyComplete_Ronson	Вот это разговор! Похоже, вы именно тот, кого мы искали. Загляните ко мне в магазин Ronson, когда будете рядом.
+ProfilePrompt_BountyComplete_Rubicon	Вы именно тот оперативник, который нам нужен! Заглядывайте, когда снова будете у торговцев.
+ProfilePrompt_FirstVendorVisit_HVM	Неплохо для начала, но работы ещё много. Дружить с HVM выгодно. Поднимайте репутацию у нас — и мы откроем вам свой каталог!
+ProfilePrompt_FirstVendorVisit_Morlok	Хорошее начало, наёмник! Берите и дальше заказы Morlok — у нас для вас найдётся кое-что интересное. Вы — нам, мы — вам.
+ProfilePrompt_FirstVendorVisit_Ronson	Слушай сюда! Ты же знаешь: на поле боя между жизнью и смертью стоит снаряжение Ronson. Хочешь доступ к лучшему — продолжай доказывать, чего стоишь!
+ProfilePrompt_FirstVendorVisit_Rubicon	Рад наконец познакомиться лично! У меня тут полно уникального снаряжения. Берите и дальше заказы Rubicon — и я покажу вам товар лицом.
+ServiceRecord	Личное дело
+ResetSkillsPopup_Body	Все навыки сбросятся, а потраченные очки вернутся. Стоимость: {0}. ¶Продолжить?
+UnlockSubclass_Body	Открыть эту специализацию?\nПередумать потом не получится.
+MenuDeleteCharacterPopup_Desc	Вы точно хотите удалить этого персонажа?¶¶Всё его снаряжение вернётся в шкафчики.¶
+PlaytestFeedbackPrompt_Desc	Спасибо, что участвуете в нашем тестировании.\n\nНам очень важно ваше мнение.
+PlaytestFeedbackPrompt_DescOnExit	Спасибо, что участвовали в нашем тестировании.\n\nПока не ушли — поделитесь впечатлениями?
+PTE_Desc	Спасибо, что сыграли в наш последний тест.¶¶Надеемся, вам понравилось — ждём ваших отзывов. <style="Link"><link="https://ninja.kiwi/zar_completed">Нажмите здесь, чтобы оставить отзыв</link>
+PushButtonToStart	Нажмите любую кнопку

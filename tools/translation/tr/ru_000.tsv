@@ -1,0 +1,236 @@
+Interact	Взаимодействовать
+Talk	Говорить
+Collect	Подобрать
+Resupply	Пополнить
+Heal	Лечить
+Equip	Экипировать
+Interact_Revive	Поднять
+Repair	Починить
+PowerUp	Усиление
+Eliminate	Уничтожить
+Back	Назад
+Confirm	Подтвердить
+DodgeSuccess	Промах
+Resist	Сопротивление
+MissionComplete	Миссия выполнена
+MissionFailed	Миссия провалена
+OperationComplete	Операция выполнена
+OperationFailed	Операция провалена
+ExtractionComplete	Эвакуация успешна
+ExtractionFailed	Эвакуация не удалась
+OperationTime	Время операции
+MissionTime	Время миссии
+Ok	ОК
+Format_Seconds	{0:0.00} сек
+Format_Seconds_Short	{0:0.00} с
+Format_PerSeconds	{0:0.00}/с
+Format_Meters	{0:0.00} м
+HoldToSkip	Удерживайте, чтобы пропустить
+Skip	Пропустить
+or	или
+Tap	Нажать
+Hold	Удерживать
+Select	Выбрать
+ComingSoon	Скоро
+Loading	Загрузка...
+North	Север
+South	Юг
+East	Восток
+West	Запад
+NorthWest	Северо-запад
+NorthEast	Северо-восток
+SouthWest	Юго-запад
+SouthEast	Юго-восток
+Activate	Активировать
+LockDoor-Interact	Запереть дверь
+Units_N_Milliseconds	{0} мс
+Units_TimeSpanFullFormat_Day	{0} д.
+Units_TimeSpanFullFormat_Days	{0} д.
+Units_TimeSpanFullFormat_Hour	{0} ч
+Units_TimeSpanFullFormat_Hours	{0} ч
+Units_TimeSpanFullFormat_Minute	{0} мин
+Units_TimeSpanFullFormat_Minutes	{0} мин
+Units_TimeSpanFullFormat_Second	{0} сек
+Units_TimeSpanFullFormat_Seconds	{0} сек
+ChatMessage_NeedHealing	Нужно лечение
+ChatMessage_Thanks	Спасибо!
+ChatMessage_OnMyWay	Иду к вам
+ChatMessage_NeedBackup	Нужна помощь
+ChatMessage_WatchOut	Осторожно
+ChatMessage_StayTight	Держимся вместе
+Difficulty_Easy	ЛЁГКАЯ
+Difficulty_Medium	СРЕДНЯЯ
+Difficulty_Hard	ВЫСОКАЯ
+Manufacturer_Rubicon_Full	Rubicon Industries
+Currency_Credits	Креды
+Currency_Alloy	Сплав
+Currency_AlienAlloy	Инопланетный сплав
+Currency_Biomech	Биомех-процессоры
+Currency_Nanomech	Наномех-модули
+Currency_EAC	Элитное ядро аугментации
+Currency_Parts_HVM	Армированные полимеры
+Currency_Parts_Atomic	Металлокерамическая обшивка
+Currency_Parts_CriticalMass	Тулиевые модули
+Currency_Parts_HIKS	Молибденовый корпус
+Currency_Parts_Morlok	Промышленные компоненты
+Currency_Parts_Rancor	Прометиевые соединения
+Currency_Parts_Ronson	Борные стабилизаторы
+Currency_Parts_Rubicon	Изотопы иридия
+Currency_Parts_Shotlite	Неодимовые композиты
+Currency_Parts_SmokeStack	Изокордит
+Currency_Parts_Spaceskin	Мононитевая наносетка
+Currency_Parts_Teknoboom	Состав T-291
+Rewards_Currency_Credits	{0} кредов \\
+Rewards_Currency_Alloy	Сплав: {0} \\
+Rewards_Currency_AlienAlloy	Инопланетный сплав: {0} \\
+Rewards_Currency_Biomech	Биомех-процессоры: {0} \\
+Rewards_Currency_Nanomech	Наномех-модули: {0} \\
+Rewards_Currency_EAC	Элитное ядро аугментации: {0} \\
+Rewards_Currency_Parts_HVM	Детали HVM \\¶Армированные полимеры: {0} \\
+Rewards_Currency_Parts_Atomic	Детали Atomic \\¶Металлокерамическая обшивка: {0} \\
+Rewards_Currency_Parts_CriticalMass	Детали CM \\¶Тулиевые модули: {0} \\
+Rewards_Currency_Parts_HIKS	Детали HIKS \\¶Молибденовый корпус: {0} \\
+Rewards_Currency_Parts_Morlok	Детали Morlok \\¶Промышленные компоненты: {0} \\
+Rewards_Currency_Parts_Rancor	Детали Rancor \\¶Прометиевые соединения: {0} \\
+Rewards_Currency_Parts_Ronson	Детали Ronson \\¶Борные стабилизаторы: {0} \\
+Rewards_Currency_Parts_Rubicon	Детали Rubicon \\¶Изотопы иридия: {0} \\
+Rewards_Currency_Parts_Shotlite	Детали Shotlite \\¶Неодимовые композиты: {0} \\
+Rewards_Currency_Parts_SmokeStack	Детали SmokeStack \\¶Изокордит: {0} \\
+Rewards_Currency_Parts_Spaceskin	Детали Spaceskin \\¶Мононитевая наносетка: {0} \\
+Rewards_Currency_Parts_Teknoboom	Детали Teknoboom \\¶Состав T-291: {0} \\
+Rewards_Strongbox	Сейф \\
+Rewards_Collect	Забрать
+Rewards_Heading_OpRewards	Награды за операцию
+Rewards_Dismantle	Разобрать
+Rewards_Equip	Экипировать
+Rewards_Unequip	Снять
+Rewards_Compare	Сравнить
+Rewards_Sell	Продать
+Rewards_Upgrade	Улучшить
+Rewards_Modify	Модифицировать
+Rewards_Collected	Получено
+Rewards_Sold	Продано
+Rewards_Dismantled	Разобрано
+Rewards_Upgraded	Улучшено
+Rewards_Craft	Создать
+Rewards_Buy	Купить
+Rewards_AlreadyOwned	Уже есть: {0}
+Rewards_AuthorizationUpgrade	<color=red>Допуск повышен</color>¶Теперь вам доступно снаряжение: {0}
+RevivePopupHeader	ВЫ ПОВЕРЖЕНЫ
+SpectatingHeader	Наблюдение \\
+TeamReviveCount_Format	ОСТАЛОСЬ КОМАНДНЫХ ВОСКРЕШЕНИЙ \\ {0}
+SelfReviveCount_Format	ОСТАЛОСЬ СТИМУЛЯТОРОВ \\ {0}
+SelfReviveTimer_Format	ВРЕМЯ НА ВОСКРЕШЕНИЕ \\ {0} с
+CallForHelp!	ЗОВИТЕ НА ПОМОЩЬ!
+UseSelfRevive	ИСПОЛЬЗОВАТЬ СТИМУЛЯТОР
+QUIT	ВЫЙТИ
+SelfReviveTip	Вколите стимулятор, чтобы вернуться в бой, пока не вышло время!
+TeamReviveTip	Вколите стимулятор, чтобы вернуться в бой, или дождитесь, пока вас поднимет союзник.
+RewardResult_GameEnd	Игра завершена
+RewardResult_OperationComplete	Операция выполнена
+RewardResult_Performance	Результативность
+RewardResult_Kills	Всего убийств
+RewardResult_FailurePenalty	Штраф за провал
+RewardResult_WasDowned	Повержен
+RewardResult_FailedExtraction	Эвакуация провалена
+RewardResult_FullTeamExtraction	Эвакуация всей команды
+RewardResult_MedKit	Лечение аптечками
+RewardResult_Cache	Собрано тайников
+RewardResult_Stockpile	Запасы
+RewardResult_Haven	Убежище
+RewardResult_Revive_Header	Бонус за воскрешения
+RewardResult_Revive	Поднято союзников
+RewardResult_Success	Успех
+RewardResult_Failure	Провал
+RewardResult_Abandoned	Покинуто
+RewardResult_Extraction	Эвакуация
+RewardResult_SimpleExtraction	Обычная
+RewardResult_RushExtraction	Спешная
+RewardResult_BossFightExtraction	С боссом
+RewardResult_RemainingSelfRevive_Header	Бонус за стимуляторы
+RewardResult_RemainingSelfRevive	Осталось
+RewardResult_DroneExtractionResult	Эвакуация дрона
+assault_Title	Штурмовик
+assault_Desc	Быстрый и смертоносный, лавирует по полю боя, готовый к любой ситуации.
+blackops_Title	Спецназ
+blackops_Desc	Скользит в тенях, готовый уничтожить цель точным ударом.
+squadcommander_Title	Командир отряда
+squadcommander_Desc	Поддерживайте союзников и ведите команду к победе с помощью продвинутой тактики.
+assault_dash_Title	Рывок
+assault_dash_Desc	Короткое ускорение, чтобы уйти от опасности... или ворваться в неё.
+assault_pds_Title	Кинетический взрыв
+assault_pds_Desc	Наносит физический урон врагам вокруг вас в радиусе 360 градусов.
+assault_adrenaline_title	Адреналин
+assault_adrenaline_desc	Ускоряет передвижение, стрельбу и перезарядку.
+assault_go_dark_title	Невидимка
+assault_go_dark_desc	На короткое время делает вас невидимым для врагов и полностью сбрасывает их агрессию.
+assault_terminate_title	Ликвидация
+assault_terminate_desc	Создаёт перед вами энергетическое поле, которое движется вперёд. Наносит двойной урон врагам, не заметившим вас.
+assault_squad_orders_title	Приказы отряду
+assault_squad_orders_desc	Повышает урон и защиту всех союзников поблизости.
+assault_hornets_nest_title	Удар шершней
+assault_hornets_nest_desc	Выпускает рой белых энергетических ракет, каждая из которых наводится на своего врага. Всегда попадают в цель и наносят большой урон — до 12 врагов на экране.
+DashViciousTackleTitle	Жёсткий таран
+DashViciousTackleDesc	Отбрасывает врагов, с которыми вы сталкиваетесь, и убивает личинок и ползунов.
+DashCriticalEnduranceTitle	Критическая стойкость
+DashCriticalEnduranceDesc	После рывка сопротивления повышаются на 10% на 4 с
+DashDropnRollTitle	Упасть и откатиться
+DashDropnRollDesc	Рывок снимает все эффекты периодического урона и повышает шанс уклонения на 20% на 3 сек
+DashMotionMunitionTitle	Перезарядка на ходу
+DashMotionMunitionDesc	Перезаряжает экипированное оружие.
+DashLeavingPresentTitle	Прощальный подарок
+DashLeavingPresentDesc	При рывке вы оставляете гранату. Граната наносит {0} физического урона.
+DashRelayRaceTitle	Эстафета
+DashRelayRaceDesc	В конце рывка Командир отряда и все наёмники в радиусе 5 получают +25% к скорости передвижения на 5 сек. Время перезарядки утраивается.
+KineticBurstExplosiveAdditivesTitle	Взрывные присадки
+KineticBurstExplosiveAdditivesDesc	Увеличивает радиус Кинетического взрыва до 4 м.
+KineticBurstTightlyPackedChargeTitle	Плотный заряд
+KineticBurstTightlyPackedChargeDesc	Удваивает урон Кинетического взрыва.
+KineticBurstStackedChargesTitle	Запасные заряды
+KineticBurstStackedChargesDesc	Добавляет два дополнительных заряда Кинетического взрыва с отдельной перезарядкой.
+KineticBurstChargedBurstTitle	Заряженный взрыв
+KineticBurstChargedBurstDesc	Удерживайте, чтобы увеличить радиус и урон до 250%.
+KineticBurstHoloDistractionTitle	Голографическая приманка
+KineticBurstHoloDistractionDesc	При активации на вашем месте появляется голограмма, отвлекающая врагов. Через 3 сек она взрывается, нанося {0} энергетического урона.
+KineticBurstExposedTitle	Беззащитность
+KineticBurstExposedDesc	Враги в радиусе 6 м, которые не погибли, оглушаются на 2 секунды и становятся уязвимыми.
+AdrenalineDesperateLethalityTitle	Отчаянная смертоносность
+AdrenalineDesperateLethalityDesc	Повышает критический урон на 10%, пока действует Адреналин.
+AdrenalineIgnorethePainTitle	Не обращать внимания на боль
+AdrenalineIgnorethePainDesc	Пока действует Адреналин, вы получаете {0}% сопротивления физическому, термическому, криогенному и коррозийному урону.
+AdrenalineDeadlyThrillTitle	Смертельный азарт
+AdrenalineDeadlyThrillDesc	Каждое убийство под действием Адреналина восстанавливает вам 0,5% здоровья.
+AdrenalineMurderousRetributionTitle	Кровавое возмездие
+AdrenalineMurderousRetributionDesc	Враги взрываются при смерти, оглушая врагов поблизости на 0,25 секунды.
+AdrenalineConserveAmmoTitle	Экономия патронов
+AdrenalineConserveAmmoDesc	Пока действует Адреналин, оружие может не тратить патроны.
+AdrenalineTeamConfidenceTitle	Командный дух
+AdrenalineTeamConfidenceDesc	Союзники в радиусе 8 м от Командира отряда получают 50% бонусов Адреналина.
+TerminateObliterateTitle	Стереть с лица земли
+TerminateObliterateDesc	Ширина Ликвидации увеличивается до 8 м.
+TerminateQuickChargeTitle	Быстрый заряд
+TerminateQuickChargeDesc	Сокращает перезарядку Ликвидации на 30 с.
+TerminateResidualEnergyTitle	Остаточная энергия
+TerminateResidualEnergyDesc	Ликвидация оставляет на земле опасную зону, которая каждые 0,2 сек в течение 3 сек наносит 2,5% урона.
+TerminateRoundTripTitle	Туда и обратно
+TerminateRoundTripDesc	Поле урона теперь возвращается в исходную точку, но за каждый проход наносит 75% урона.
+TerminateEmpoweringFieldTitle	Усиливающее поле
+TerminateEmpoweringFieldDesc	Поле движется на 60% медленнее, но выстрелы сквозь него наносят урон ×1,5.
+GoDarkGhostlyManeuversTitle	Призрачные манёвры
+GoDarkGhostlyManeuversDesc	На 3 секунды вы проходите сквозь врагов.
+GoDarkPartingGiftTitle	Подарок на прощание
+GoDarkPartingGiftDesc	При выходе из невидимости оглушает всех врагов в радиусе 2,5 м на 2 секунды.
+GoDarkSubsonicSilencerTitle	Дозвуковой глушитель
+GoDarkSubsonicSilencerDesc	Вы остаётесь невидимым во время стрельбы.
+GoDarkShadowStepTitle	Шаг в тень
+GoDarkShadowStepDesc	Вдвое сокращает перезарядку, но время невидимости уменьшается на 25%.
+GoDarkIntoTheNightTitle	В ночь
+GoDarkIntoTheNightDesc	Невидимка снимает негативные эффекты и восстанавливает 25% здоровья.
+SquadOrdersCheckYourCornersTitle	Проверяйте углы
+SquadOrdersCheckYourCornersDesc	Увеличивает радиус ауры Приказов отряду до 10 м.
+SquadOrdersStackUpTitle	Сомкнуть ряды
+SquadOrdersStackUpDesc	Наёмники вне радиуса Приказов получают бонус к скорости, когда движутся к Командиру отряда.
+SquadOrdersLethalPreparationsTitle	Смертоносная подготовка
+SquadOrdersLethalPreparationsDesc	Союзники, перезаряжающие оружие в ауре, могут зарядить усиленные HD-патроны.
+SquadOrdersCoordinatedAttackTitle	Согласованная атака
+SquadOrdersCoordinatedAttackDesc	Когда союзники в радиусе Приказов стреляют по той же цели, что и Командир, они получают бонус к урону. Бонус растёт с каждым союзником: 4% за двоих, 8% за троих и 12% за всю команду.

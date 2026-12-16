@@ -1,0 +1,300 @@
+Settings_DisplayLabel	Монитор
+Settings_WindowModeLabel	Режим экрана
+Settings_ResolutionLabel	Разрешение
+Settings_WindowModeFullScreen	Полный экран
+Settings_WindowModeBorderlessWindow	Окно без рамки
+Settings_WindowModeWindowed	В окне
+Settings_ResolutionFormat	{0}x{1} {2:0.##} Гц
+Settings_VSync	Вертикальная синхронизация
+Settings_FramerateLimit	Ограничение кадров
+Settings_FramerateLimit_Unlimited	Без ограничения
+Settings_MusicLabel	Музыка
+Settings_SfxLabel	Эффекты
+Settings_Ally_Marker_Size	Размер меток союзников
+Settings_Rumble_Strength	Сила вибрации
+Settings_Minimap_Size	Размер мини-карты
+Settings_Touch_FireThreshold	Порог стрельбы стиком
+Settings_Touch_RunThreshold	Порог бега стиком
+Settings_ResetKeybinds	Сбросить управление по умолчанию
+Settings_ResetKBMBindings_Title	Сброс назначений клавиш
+Settings_ResetKBMBindings_Desc	Вы уверены, что хотите вернуть назначения клавиш к значениям по умолчанию?
+Settings_ResetGamepadBindings_Title	Сброс назначений геймпада
+Settings_ResetGamepadBindings_Desc	Вы уверены, что хотите вернуть назначения геймпада к значениям по умолчанию?
+Rebind_Unbound	Не назначено
+Settings_Rebind	Переназначить
+Settings_Gamepad_MissingRequiredActions	Эти действия не назначены ни на одну кнопку: {0}
+Settings_AimingInstructions	*Установки и некоторые способности можно активировать двумя способами.¶Быстрое нажатие бросает установку/способность прямо перед вами.¶Удержание кнопки показывает зону прицеливания для точного размещения.¶
+InputActionMap_Player	Игрок
+InputActionMap_UI	Интерфейс
+InputAction_Player_Move_Up	Вверх
+InputAction_Player_Move_Down	Вниз
+InputAction_Player_Move_Left	Влево
+InputAction_Player_Move_Right	Вправо
+InputAction_Move	Движение
+InputAction_Aim	Прицеливание
+InputAction_AimAndFire	Прицелиться/стрелять
+InputAction_WeaponFire	Стрелять
+InputAction_WeaponReload	Перезарядить
+InputAction_WeaponNext	Следующее оружие
+InputAction_WeaponPrev	Предыдущее оружие
+InputAction_SelectWeapon1	Оружие в слоте 1
+InputAction_SelectWeapon2	Оружие в слоте 2
+InputAction_SelectWeapon3	Оружие в слоте 3
+InputAction_UseDeployable1	Установка в слоте 1*
+InputAction_UseDeployable2	Установка в слоте 2*
+InputAction_UseActivatedAbility1	Способность в слоте 1*
+InputAction_UseActivatedAbility2	Способность в слоте 2*
+InputAction_UseActivatedAbility3	Способность в слоте 3*
+InputAction_SelectActivatedAbility1	Выбрать способность 1
+InputAction_SelectActivatedAbility2	Выбрать способность 2
+InputAction_SelectActivatedAbility3	Выбрать способность 3
+InputAction_UseSelectedActivatedAbility	Применить выбранную способность*
+InputAction_ConfirmTargeting	Подтвердить цель
+InputAction_CancelTargeting	Отменить прицеливание
+InputAction_Interact	Взаимодействие
+InputAction_ShowObjectiveRoute	Показать метки задач
+InputAction_ToggleMinimap	Мини-карта вкл./выкл.
+InputAction_ShowEmoteMenu	Меню эмоций
+InputAction_SelfRevive	Вколоть стимулятор
+InputAction_ToggleSocialWidget	Социальное меню
+InputAction_ToggleChat	Чат
+InputAction_PauseSettings	Пауза/настройки
+InputAction_UI_NavUp	Навигация вверх
+InputAction_UI_NavDown	Навигация вниз
+InputAction_UI_NavLeft	Навигация влево
+InputAction_UI_NavRight	Навигация вправо
+InputAction_UI_NavPrevTab	Предыдущая вкладка
+InputAction_UI_NavNextTab	Следующая вкладка
+InputAction_UI_Click	Нажатие
+InputAction_UI_Submit	Подтвердить
+InputAction_UI_Cancel	Отмена
+InputAction_UI_HoldToSkip	Удерживайте, чтобы пропустить
+InputAction_UI_PressToSkip	Пропустить
+InputAction_UI_TapToSkip	Нажмите, чтобы пропустить
+InputAction_UI_ClearKeybind	Очистить назначение
+QualityPreset_DesktopLow	Низкие
+QualityPreset_DesktopStandard	Средние
+QualityPreset_DesktopHigh	Высокие
+QualityPreset_AndroidLow	Низкие
+QualityPreset_AndroidStandard	Средние
+QualityPreset_AndroidHigh	Высокие
+QualityPreset_iOSLow	Низкие
+QualityPreset_iOSStandard	Средние
+QualityPreset_iOSHigh	Высокие
+WishlistOnSteam	В желаемое Steam
+Invite_Accept	Принять
+Invite_Decline	Отклонить
+Friends	Друзья
+Friends_Ingame_Header	В игре \\ {0}
+Friends_Elsewhere_Header	В другом месте \\ {0}
+Friends_Offline_Header	Не в сети \\ {0}
+Friends_Blocked_Header	Заблокированы \\ {0}
+Requests	Запросы
+Friends_LinkDiscord	Привязать аккаунт Discord
+Friends_UnlinkDiscord	Отвязать аккаунт Discord
+Friends_PendingRequests_Header	Входящие заявки в друзья \\ {0}
+Friends_SentRequests_Header	Отправленные заявки в друзья \\ {0}
+Party	Группа
+PartyRequests	Запросы в группу
+PartyJoinInstructions	Введите код, чтобы вступить в группу, или создайте свою.
+PartyJoinInstructions_InParty	Поделитесь кодом, чтобы другие вступили в вашу группу, или пригласите их из списка друзей.
+PartyJoinInstructions_LeavePreviousPartyConfirmation	Если принять этот запрос, вы покинете текущую группу. Продолжить?
+PartyStatus_Joining	Подключение к группе...
+PartyStatus_Leaving	Выход из группы...
+PartyStatus_Creating	Создание группы...
+PartyStatus_Failure	Не удалось подключиться к группе.
+Party_PendingRequests_Header	Входящие запросы в группу \\ {0}
+Party_SentRequests_Header	Отправленные запросы в группу \\ {0}
+RecentPlayers	Недавние игроки
+CreateParty	Создать группу
+LeaveParty	Покинуть группу
+JoinSquad	Вступить
+InviteFriendsToParty	Пригласить из списка друзей
+JoinCodeHeader	КОД ДЛЯ ВХОДА
+PartyLeavePrompt_Title	Покинуть текущую группу?
+PartyLeavePrompt_Desc	Вы уверены, что хотите покинуть текущую группу?
+ChatTab_MercHQ	Станция
+ChatTab_Party	Группа
+ChatTab_Squad	Отряд
+Chat	Чат
+ChatTab_Disabled	Чат сейчас отключён
+ChatTab_DisabledNeedAgeVerify	Чтобы пользоваться чатом, нужно подтвердить возраст.
+ChatTab_DisabledNeedAgeVerifyUnsupported	Чтобы пользоваться чатом, нужно подтвердить возраст. Запустите игру на поддерживаемой платформе, чтобы пройти проверку.
+ChatTab_EnableChat	Включить чат
+VerifyAge	Подтвердить возраст
+Discord_Linking_Failed_Title	Не удалось привязать аккаунт
+Discord_Linking_Failed_Description	Не удалось привязать ваш аккаунт Discord к аккаунту Ninja Kiwi. Повторите попытку позже.
+Discord_Linking_Account_Linked	Этот аккаунт Discord уже привязан к другому аккаунту Ninja Kiwi. Сначала отвяжите его и повторите попытку.
+SquadHistory	Журнал боёв
+Inbox	Входящие
+Mail_Claim	Получить
+ReportPlayerMsg_Title	Пожаловаться на сообщение?
+ReportPlayerMsg_Desc	Вы собираетесь пожаловаться на игрока {0} за неуместные сообщения.
+ReportPlayerMsg_Button	Пожаловаться
+BlockPlayer_Title	Заблокировать игрока?
+BlockPlayer_Desc	Вы собираетесь заблокировать игрока {0}.
+BlockPlayer_Button	Заблокировать
+LinkPrompt_Title	Вход в аккаунт Ninja Kiwi
+LinkPrompt_Desc	Для мультиплеера нужно войти в аккаунт Ninja Kiwi.
+LinkPrompt_Ok	Войти
+LinkPrompt_Cancel	Не сейчас
+ProfileConflict_Title	Конфликт профилей
+ProfileConflict_Description	У вас несколько сохранений, но оставить можно только одно. Какое сохранение оставить?
+ProfileConflict_LocalTitle	Это устройство
+ProfileConflict_CloudTitle	В облаке
+ProfileConflict_LastSaved	Сохранено {0} назад \\
+ProfileConflict_LatestSave	Последнее сохранение
+ProfileConflict_UseText	Выбрать
+ProfileConflict_MoreInfo	Нужно больше информации
+PlaySessionConflict_PlayHere	Играть здесь
+PlaySessionConflict_Checking	Проверка...
+PlaySessionConflict_Title	Обнаружено несколько сеансов
+PlaySessionConflict_Description	Ваш аккаунт используется на другом устройстве. Вы можете выйти из игры и продолжить на другом устройстве или сделать активным этот сеанс.
+PlaySessionConflict_DescriptionEx	Если вы считаете, что это ошибка, напишите на support@ninjakiwi.com
+MinimumVersion_Update	Обновить
+MinimumVersion_Title	Требуется обновление
+MinimumVersion_Description	Доступна новая версия игры. Обновитесь, чтобы получить новые функции и исправления.
+ProfileTooNew_Title	Не удалось загрузить профиль
+ProfileTooNew_Desc	Ваш профиль создан в более новой версии игры. Обновите игру, чтобы продолжить.
+ProfilePrompt_InvestigateAsteroidComplete_1	USI подтвердили, что отправляют полевую группу изучать астероид.
+ProfilePrompt_InvestigateAsteroidComplete_2	Я боялся, что они разозлятся, что мы притащили учёного, но оказалось, он рассказывает им кучу подробностей о комплексе Regen. Похоже, мы заработали бонусные очки!
+ProfilePrompt_InvestigateAsteroidComplete_3	Мне не интересно быть на хорошем счету у USI! Мы закончили?
+ProfilePrompt_InvestigateAsteroidComplete_4	Новых указаний пока нет, но я бы на это не рассчитывал.
+ProfilePrompt_InvestigateAsteroidComplete_5	А пока возьмём ещё какую-нибудь работу.
+ProfilePrompt_ReturnRegenUnlocked_1	Долго тишина не продержалась! Похоже, полевая группа на Трусгане пропала со связи.
+ProfilePrompt_ReturnRegenUnlocked_2	Они развернули лагерь и присылали данные об астероиде, но теперь связь полностью прервалась.
+ProfilePrompt_ReturnRegenUnlocked_3	Дай угадаю! Кроме нас, некому...
+ProfilePrompt_ReturnRegenUnlocked_4	Эй, мне тоже не нравится, что нас дёргают как марионеток! Но, похоже, всё это лишь верхушка айсберга.
+ProfilePrompt_ReturnRegenUnlocked_5	Экипируюсь и иду к терминалу миссий!
+ProfilePrompt_ReturnRegenComplete_1	Ты вернулся! Можешь ещё что-нибудь рассказать про ту сферу?
+ProfilePrompt_ReturnRegenComplete_2	Могу сказать, что из неё повалила целая толпа зомби!
+ProfilePrompt_ReturnRegenComplete_3	Что?! Ты говоришь, что зомби выходили из сферы?
+ProfilePrompt_ReturnRegenComplete_4	Ага, появлялись из ниоткуда, как в каком-то жутком фокусе!
+ProfilePrompt_ReturnRegenComplete_5	Всё гораздо хуже, чем я думал.
+ProfilePrompt_ReturnRegenComplete_6	Ты же учёный Regen! Хочешь сказать, ты не знаешь, что это?
+ProfilePrompt_ReturnRegenComplete_7	Клянусь, я ничего не знал о том, что творилось в тех закрытых лабораториях! Мне нужно время на исследования.
+ProfilePrompt_ReturnRegenComplete_8	Сколько угодно, с меня хватит!
+ProfilePrompt_RupturedRealityUnlocked_1	Сфера, которую ты описал в лабораториях. Думаю, это мог быть прорыв.
+ProfilePrompt_RupturedRealityUnlocked_2	Прорыв?
+ProfilePrompt_RupturedRealityUnlocked_3	Представь себе пересечение... или столкновение пространств-времён, открывающее проход из одного места прямо в другое.
+ProfilePrompt_RupturedRealityUnlocked_4	То есть такие проходы могут открыться где угодно?
+ProfilePrompt_RupturedRealityUnlocked_5	Теоретически да! Данных у меня пока мало, поэтому я и хотел с тобой поговорить.
+ProfilePrompt_RupturedRealityUnlocked_6	Странная энергетическая сигнатура, которую мы засекли, пока ты был в лабораториях Regen, появилась снова.
+ProfilePrompt_RupturedRealityUnlocked_7	Ищи кого-нибудь другого, я там больше ни минуты не проведу!
+ProfilePrompt_RupturedRealityUnlocked_8	Тогда ты обрадуешься: она идёт совсем из другого места.
+ProfilePrompt_RupturedRealityUnlocked_9	Сигнатура многократно фиксировалась на старой электростанции на Бестере.
+ProfilePrompt_RupturedRealityUnlocked_10	С чего бы ей появляться так далеко?
+ProfilePrompt_RupturedRealityUnlocked_11	Это нам и нужно выяснить. Нужно больше данных.
+ProfilePrompt_RupturedRealityUnlocked_12	Я запрограммировал дрон, который сможет сканировать найденные тобой аномалии.
+ProfilePrompt_RupturedRealityUnlocked_13	Сопроводи дрон через станцию, чтобы собрать данные, а потом верни его сюда в целости.
+ProfilePrompt_RupturedRealityUnlocked_14	Хоть в этот раз будет компания!
+ProfilePrompt_RupturedRealityComplete_1	Чип с данными из дрона у тебя?
+ProfilePrompt_RupturedRealityComplete_2	Забирай!
+ProfilePrompt_RupturedRealityComplete_3	А ещё я прихватил образец фиолетового кристалла. Подумал, тебе захочется взглянуть самому.
+ProfilePrompt_RupturedRealityComplete_4	Тебе нельзя это трогать! Мы не знаем, что в нём может быть!
+ProfilePrompt_RupturedRealityComplete_5	Ты отправил меня на станцию, покрытую этой дрянью, а теперь сам не хочешь её трогать?
+ProfilePrompt_RupturedRealityComplete_6	Мы не знаем, как он отреагирует на другие атмосферные условия!
+ProfilePrompt_RupturedRealityComplete_7	Нужно немедленно поместить его в защитную среду.
+ProfilePrompt_IntoTheVoidUnlocked_1	Ты вернулся! Я тебя везде искал!
+ProfilePrompt_IntoTheVoidUnlocked_2	Изучив принесённые тобой данные, я нашёл невероятную связь!
+ProfilePrompt_IntoTheVoidUnlocked_3	Согласно архивам USI, Старое правительство санкционировало экспедицию на M29-376, за пределы изученного космоса!
+ProfilePrompt_IntoTheVoidUnlocked_4	Её цель? Изучение точно такой же энергетической сигнатуры!
+ProfilePrompt_IntoTheVoidUnlocked_5	Но это же было как минимум 100 лет назад? Что стало с экипажем?
+ProfilePrompt_IntoTheVoidUnlocked_6	Вот именно! Понятия не имею, большая часть важных сведений о миссии засекречена.
+ProfilePrompt_IntoTheVoidUnlocked_7	Нужно исследовать M29-376. Кто знает, что мы там найдём!
+ProfilePrompt_IntoTheVoidUnlocked_8	Мы?
+ProfilePrompt_IntoTheVoidUnlocked_9	Именно, я лечу с тобой!
+ProfilePrompt_IntoTheVoidComplete_1	Знаю, я плохо понимаю социальные сигналы, да и вообще не особо общительный, но сегодня там мне многое открылось.
+ProfilePrompt_IntoTheVoidComplete_2	Ты спас меня уже дважды, так что теперь официально пользуешься моей вечной благодарностью.
+ProfilePrompt_IntoTheVoidComplete_3	Эм, мне нужно сложить кучу информации воедино. Пойду работать.
+ProfilePrompt_IntoTheVoidComplete_4	Свяжусь с тобой, когда будет что-то определённое.
+ProfilePrompt_IntoTheVoidComplete_5	Ну надо же, вы двое — прямо боевые товарищи.
+ProfilePrompt_IntoTheVoidComplete_6	Полегче!
+ProfilePrompt_IntoTheVoidComplete_7	Пошли, наёмник, мне нужно выпить!
+ProfilePrompt_BarracksUnlocked_1	Вы достигли 3-го уровня репутации.
+ProfilePrompt_BarracksUnlocked_2	Теперь у вас есть доступ к собственному жилому отсеку. Попасть туда можно на лифте.
+ProfilePrompt_BountiesUnlocked_1	Вы достигли 8-го уровня репутации.
+ProfilePrompt_BountiesUnlocked_2	Теперь вам доступны заказы. Их можно найти на терминале заказов.
+ProfilePrompt_BountiesUnlocked_3	Давно пора тебе получить доступ к заказам. Сразу глянь их — теперь будем зарабатывать быстрее.
+ProfilePrompt_BountiesUnlocked_4	Заказы — отличный способ получить больше за работу, которую мы и так собирались делать. Люблю, когда платят дважды! Чем выше уровень репутации, тем лучше и реже награды!
+ProfilePrompt_VendorBountiesUnlocked_1	Вы заработали тут неплохую репутацию, и нам пригодились бы ваши услуги. Не только USI готовы платить толковым наёмникам.
+ProfilePrompt_VendorBountiesUnlocked_2	Мы разместили новые задания на доске заказов. Покажите, на что вы способны, и тогда поговорим!
+ProfilePrompt_BountyComplete_HVM	Сразу за дело! Именно такая эффективность нам и нужна. Загляните ко мне в магазин HVM, когда будет возможность.
+ProfilePrompt_BountyComplete_Morlok	Признаю, впечатлён! Загляните ко мне в магазин Morlok, когда в следующий раз будете в торговой зоне.
+ProfilePrompt_BountyComplete_Ronson	Вот это разговор! Возможно, вы — именно тот, кого мы искали. Загляните ко мне в магазин Ronson, когда будете рядом.
+ProfilePrompt_BountyComplete_Rubicon	Вы именно тот оперативник, который нам нужен! Загляните ко мне, когда в следующий раз будете в торговой зоне.
+ProfilePrompt_FirstVendorVisit_HVM	Пока всё отлично, но работы ещё полно. Сотрудничество с HVM даёт много преимуществ. Повышайте свою репутацию у нас, и мы откроем вам наш каталог!
+ProfilePrompt_FirstVendorVisit_Morlok	Хорошее начало, наёмник! Продолжайте брать заказы Morlok, и у нас может найтись для вас интересное снаряжение. Вы поможете Morlok — Morlok поможет вам.
+ProfilePrompt_FirstVendorVisit_Ronson	Слушайте сюда! Вы знаете, что на поле боя разница между жизнью и смертью — это снаряжение Ronson. Хотите доступ к лучшему — продолжайте доказывать, чего вы стоите!
+ProfilePrompt_FirstVendorVisit_Rubicon	Рад познакомиться лично! У меня тут всевозможное уникальное снаряжение. Продолжайте брать заказы Rubicon, и я дам вам на него взглянуть.
+ServiceRecord	Послужной список
+Skills	Навыки
+Abilities	Способности
+ActivatedAbilities	Активные способности
+CoreSkills	Основные навыки
+ClassSkills	Навыки: {0}
+AbilityInfoDefault	Выберите способность.
+AvailablePoints	Доступно очков навыков
+AvailableNano	Доступно биомех-процессоров
+CurrentBonusTitle	Сейчас
+NextBonusTitle	Далее
+SkillPointCost	Стоимость
+SkillUpgradeAction	Улучшить
+SkillResetAction	Сбросить навыки
+UnlocksAtLevelFull	Откроется на ур. {0}
+UnlocksAtLevelPre	Откроется на
+UnlocksAtLevelPost	ур. {0}
+UnlockAtUpgradeTerminal	Откройте у терминала улучшений
+AbilityLoadoutHint	Выберите слот, чтобы установить эту способность
+ResetSkillsPopup_Title	Сброс навыков
+ResetSkillsPopup_Body	Все навыки будут сброшены, а потраченные очки возвращены. Стоимость: {0}. ¶Продолжить?
+ConfirmAbilityUpgrade_Title	Улучшение способности
+ConfirmAbilityUpgrade_Body	Открыть это улучшение способности?
+ConfirmAbilityEnhancement_Title	Усиление способности
+ConfirmAbilityEnhancement_Body	Открыть это усиление способности?
+SubclassesUnlockedHeader	Выберите специализацию
+SubclassesUnlockedDesc	Теперь доступна дополнительная специализация
+SubclassesUnlockedNewAbilities	Новые способности
+UnlockSubclass_Title	Открыть специализацию
+UnlockSubclass_Body	Открыть эту специализацию?\nПозже её нельзя будет сменить.
+PreviewSubclass_Title	Специализация открывается на уровне
+SkillLockedByPoints	Потратьте ещё {0} очк. навыков специализации, чтобы открыть этот навык
+AbilityEnhancementSubclass_Title	Нет допуска
+AbilityEnhancementSubclass_Desc	Выберите специализацию на 20-м уровне репутации, чтобы открыть это усиление
+AbilitySubclassLocked_Desc	Выберите специализацию на 20-м уровне репутации, чтобы открыть эту способность
+SkillSubclassUnlock	Достигните {0}-го уровня репутации, чтобы открыть навыки специализации
+AbilitySubclassUnlock	Достигните {0}-го уровня репутации, чтобы открыть способности специализации
+UnlockSubclassAbilities	Выдача допуска к способностям специализации
+UnlockSubclassSkills	Выдача допуска к навыкам специализации
+UnlockSubclassComplete	Доступ разрешён
+Ability_EmptySlot	Пустой слот
+Ability_EmptySlot_Desc	Установите способность в этот слот
+MenuQuitPopup_Title	Выход
+MenuQuitPopup_Desc	Вы уверены, что хотите закрыть игру?
+MissionQuitPopup_Title	Покинуть миссию
+MissionQuitPopup_Desc	Вы уверены, что хотите покинуть миссию?
+MenuDeleteCharacterPopup_Title	Удалить персонажа?
+MenuDeleteCharacterPopup_Desc	Вы уверены, что хотите удалить этого персонажа?¶¶Всё надетое снаряжение вернётся в соответствующие шкафчики.¶
+MenuPopup_Yes	Да
+MenuPopup_No	Нет
+MenuPopup_Quit	Выйти
+MenuPopup_Cancel	Отмена
+Collectible_Text_Creds	{0} кредов
+Collectible_Text_Alloy	Сплав: {0}
+Collectible_Text_ManufacturerParts	Детали: {0}
+Collectible_Text_GearMod	Модуль получен
+Collectible_Text_Strongbox	Сейф получен
+PlaytestFeedbackPrompt_Title	Отзыв
+PlaytestFeedbackPrompt_Desc	Спасибо за участие в нашем тестировании.\n\nНам очень интересно ваше мнение.
+PlaytestFeedbackPrompt_DescOnExit	Спасибо за участие в нашем тестировании.\n\nПрежде чем уйти, поделитесь, пожалуйста, своим мнением.
+PlaytestFeedbackPrompt_Yes	Конечно
+PlaytestFeedbackPrompt_No	Не сейчас
+PTV_Title	Неподдерживаемая версия
+PTV_Desc	Вы играете в неподдерживаемую тестовую версию.\n\nОбновите игру.
+PTE_Title	Тестирование завершено
+PTE_Desc	Спасибо, что участвовали в нашем последнем тестировании.¶¶Надеемся, вам было весело, и ждём ваших отзывов. <style="Link"><link="https://ninja.kiwi/zar_completed">Нажмите здесь, чтобы оставить отзыв</link>
+PushButtonToStart	Нажмите любую кнопку
+PushButtonToStart_Mobile	Коснитесь экрана, чтобы начать
+ZAGatewayScreen_PlayAsGuest	Играть как гость
+ZAGatewayScreen_NKAccount	Аккаунт Ninja Kiwi
+ZAGatewayScreen_LoggedInAs	Вы вошли как <style="ZAYellow">{0}

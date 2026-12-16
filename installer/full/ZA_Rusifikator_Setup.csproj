@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Полный установщик 4.0 (WPF, .NET Framework 4.8). Сборка: dotnet build -c Release -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>ZA_Rusifikator_Setup</AssemblyName>
+    <ApplicationIcon>assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>manifest.xml</ApplicationManifest>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Xaml" />
+  </ItemGroup>
+  <!-- Ресурсы ищутся по имени файла (без пространства имён) -->
+  <ItemGroup>
+    <EmbeddedResource Include="assets\payload.zip" LogicalName="payload.zip" />
+    <EmbeddedResource Include="assets\wizard.png" LogicalName="wizard.png" />
+    <EmbeddedResource Include="assets\small.png" LogicalName="small.png" />
+    <EmbeddedResource Include="assets\icon_aura.png" LogicalName="icon_aura.png" />
+    <EmbeddedResource Include="assets\icon_dl.png" LogicalName="icon_dl.png" />
+    <EmbeddedResource Include="assets\icon_discord.png" LogicalName="icon_discord.png" />
+    <EmbeddedResource Include="assets\icon_dlss.png" LogicalName="icon_dlss.png" />
+    <EmbeddedResource Include="assets\Inter-Regular.ttf" LogicalName="Inter-Regular.ttf" />
+    <EmbeddedResource Include="assets\Inter-Medium.ttf" LogicalName="Inter-Medium.ttf" />
+    <EmbeddedResource Include="assets\Inter-SemiBold.ttf" LogicalName="Inter-SemiBold.ttf" />
+    <EmbeddedResource Include="assets\Inter-Bold.ttf" LogicalName="Inter-Bold.ttf" />
+    <EmbeddedResource Include="assets\dlaa_compare.gif" LogicalName="dlaa_compare.gif" />
+    <EmbeddedResource Include="assets\pad_dualsense.gif" LogicalName="pad_dualsense.gif" />
+    <EmbeddedResource Include="assets\pad_xbox.gif" LogicalName="pad_xbox.gif" />
+    <EmbeddedResource Include="assets\snd_click.wav" LogicalName="snd_click.wav" />
+    <EmbeddedResource Include="assets\snd_next.wav" LogicalName="snd_next.wav" />
+    <EmbeddedResource Include="assets\music.mp3" LogicalName="music.mp3" />
+  </ItemGroup>
+</Project>
