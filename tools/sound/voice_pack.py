@@ -1,6 +1,6 @@
 import json, subprocess, struct, re, os, sys
 from concurrent.futures import ThreadPoolExecutor
-W = "/home/claude/work"
+W = os.environ.get("ZA_WORK") or os.path.abspath("work")  # рабочая папка: env ZA_WORK, иначе ./work
 d = json.load(open(f"{W}/vo/kit_media2.json"))
 RATE = 16000
 FILT = "highpass=f=300,lowpass=f=3400,afftdn=nf=-30,acompressor=threshold=0.2:ratio=3:attack=5:release=80:makeup=1.5,loudnorm=I=-16:TP=-1.5:LRA=7,alimiter=limit=0.9"

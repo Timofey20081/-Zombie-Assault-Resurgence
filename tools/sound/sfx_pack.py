@@ -1,8 +1,9 @@
 # Builds ZASfx.dat v2: game sounds that ZAPad plays on the DualSense speaker *instead of* the PC speakers.
 # Key table: event id (or event id ^ Weapon_Type switch id for reloads) -> run of clip variants.
 import json, struct, subprocess, os, re
-B = "/mnt/user-data/uploads/Zombie Assault/zombieassault_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows/"
-W = "/home/claude/work/snd/ww2ogg"
+# папка игры: env ZA_GAME, иначе ./game
+B = os.path.join(os.environ.get("ZA_GAME") or os.path.abspath("game"), "zombieassault_Data/StreamingAssets/Audio/GeneratedSoundBanks/Windows", "")
+W = os.path.join(os.environ.get("ZA_WORK") or os.path.abspath("work"), "snd", "ww2ogg")
 RATE = 24000
 def bank_media(path):
     b = open(path, 'rb').read(); i = 0; sec = {}
