@@ -164,3 +164,9 @@ _fix("T_Rancor_Acid_Bomb_Grenade_BaseColour_FE", 0, text="КОРРОЗИЙНАЯ
 _fix("T_Rancor_Acid_Bomb_Grenade_BaseColour_FE", 2, rot=0, flip=True)
 _fix("T_Rancor_Acid_Bomb_Grenade_BaseColour_FE", 3, rot=0, flip=True, text="КОРРОЗИЙНАЯ")
 _fix("T_Smoke_Stack_Sidewinder_Sniper_BaseColour_FE", 0, flip=False, vflip=True)
+
+# game 1.6 (15 Dec 2026): new weapons, textures live in weapons_*_assets_all bundles
+EDITS["Morlok_Redline_BaseColour_FE"] = [L((786, 374, 798, 437), "МОРЛОК", rot=270)]
+EDITS["T_Morlock_Arc_Welder_Shotgun_BaseColour_FE"] = [
+    L((270, 226, 306, 236), "МОРЛОК"), L((306, 227, 313, 235), "", big=True), L((625, 249, 670, 259), "МОРЛОК"),
+]
