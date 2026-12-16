@@ -89,7 +89,7 @@ def encode(im, fmt, mips, w, h, orig=None):
     base0 = None
     for m in range(mips):
         mw, mh = max(1, w >> m), max(1, h >> m)
-        pw, ph = (mw + 3) // 4 * 4, (mh + 3) // 4 * 4
+        pw, ph = ((mw + 3) // 4 * 4, (mh + 3) // 4 * 4) if fmt != 4 else (mw, mh)  # RGBA32 has no 4x4 padding
         sz = level_size(fmt, mw, mh) if fmt == 4 else level_size(fmt, pw, ph)
         if m == 0:
             lvl = new0
