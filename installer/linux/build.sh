@@ -5,7 +5,7 @@ set -e
 cd "$(dirname "$0")"
 [ -d payload ] || { echo "Нет папки payload/ (см. README)"; exit 1; }
 tar -czf payload.tgz payload
-OUT="ZA_Rusifikator_Setup_1.0(Lite)_Linux.sh"
+OUT="ZA_Rusifikator_Setup_1.1(Lite)_Linux.sh"
 { cat install.sh; printf '\n__PAYLOAD_BELOW__\n'; cat payload.tgz; } > "$OUT"
 chmod +x "$OUT"; rm -f payload.tgz
 echo "Готово: $OUT"

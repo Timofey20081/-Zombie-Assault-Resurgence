@@ -21,10 +21,10 @@ namespace ZaSetup
     // ------------------------------------------------------------------ logic
     public class Installer
     {
-        public const string Version = "1.0";
-        public const string GameBuild = "обновлением от 13 ноября 2026";
-        const string LOC = "localization_assets_all_fc03e8144bbdc66b764b78538acd9411.bundle";
-        static readonly string[] LOC_OLD = { "localization_assets_all_83cba2f82f55e0748cff4e64852c0669.bundle", "localization_assets_all_c21dd4a971da50c093142a48dc7a25c8.bundle", "localization_assets_all_2bc6d9f6e4d49681f9d6f649d4cde85b.bundle" };
+        public const string Version = "1.1";
+        public const string GameBuild = "обновлением от 15 декабря 2026 (1.6)";
+        const string LOC = "localization_assets_all_e42b27653305e921a6c509e214bbba04.bundle";
+        static readonly string[] LOC_OLD = { "localization_assets_all_83cba2f82f55e0748cff4e64852c0669.bundle", "localization_assets_all_c21dd4a971da50c093142a48dc7a25c8.bundle", "localization_assets_all_2bc6d9f6e4d49681f9d6f649d4cde85b.bundle", "localization_assets_all_3e526cc9d272850ad2028beeb3fe7b99.bundle", "localization_assets_all_fc03e8144bbdc66b764b78538acd9411.bundle", "ui_textures_assets_res_medium_dbe115085a9b9e17d2da466422aaf673.bundle", "ui_textures_assets_res_medium_d043f95000830658fb56a4629bcfde8d.bundle", "level_shared_assets_all_e900eaffd1e85f319b9f3f2f369f124b.bundle", "level_shared_assets_all_ea49100409ca94573f4b99950395e9b5.bundle", "weapons_lmg1_frontend_assets_all_254917544baaa82bfec83edc8fd94170.bundle", "weapons_pistol1_frontend_assets_all_7ed0c060ebc31a19a059b8c0b166d61e.bundle", "weapons_power1_frontend_assets_all_21afd368ae1ef2e621fe61e17ee45411.bundle", "weapons_smg1_frontend_assets_all_b76e3989f0a3a6330eb6835d1d00069a.bundle", "weapons_sniper1_frontend_assets_all_352b9a10d2dc149f32a34bc1969290e2.bundle", "weapons_lmg1_frontend_assets_all_d1992a743ae6118fe73fe258e1b1ba73.bundle", "weapons_pistol1_frontend_assets_all_21f725a9caf76b6e2669e02a6607cd7d.bundle", "weapons_power1_frontend_assets_all_81fc86df86c73ac2ba632f29a25b3d41.bundle", "weapons_smg1_frontend_assets_all_ded8f81760745534244632f369a61ebc.bundle", "weapons_sniper1_frontend_assets_all_14e595dcae3c3fca18f69e4f74c39044.bundle" };
         const string UI = "ui_textures_assets_res_medium_d043f95000830658fb56a4629bcfde8d.bundle";
 
         public Action<string, Kind> Log = delegate { };
@@ -52,10 +52,10 @@ namespace ZaSetup
         List<Item> Items()
         {
             var l = new List<Item>();
-            l.Add(new Item { Name = "Тексты и шрифт", Rel = P("StreamingAssets", "aa", "StandaloneWindows64", LOC), Orig = "D4DC0CD935001E3389DEFFF281A539C729F43E77AB908CE98023291FB92E56EC", Src = Lang + "/" + LOC, Required = true });
-            l.Add(new Item { Name = "Шрифт засекреченного текста", Rel = "resources.assets", Orig = "D497A04B8F529F4A93554C97D5C42A3A190E642BBC07583D5237380FEF80E67F", Patch = "resources.zap", New = "96CE4FCDFBD31C874F0FA457C878C245581353D0E6A8D104AE85C7E673F21141" });
-            l.Add(new Item { Name = "Разделитель в диалогах", Rel = P("il2cpp_data", "Metadata", "global-metadata.dat"), Orig = "99B59F675D7250668698CE51D49614B065C8FD9F2A8EA1E282C1B6517DDA76A4", Patch = "metadata.zap", New = "3451BAFF11B709A2B67024C30B23144EEED90B8F8117AC628089751C3D1FD380" });
-            l.Add(new Item { Name = "Логотипы компаний", Optional = true, Rel = P("StreamingAssets", "aa", "StandaloneWindows64", UI), Orig = "0C4C41366EE5B5CAB30DE761B0D76E1E421A4102095D2A45BB1D11F9D49EFFEE", Patch = "logos.zap", New = "49A853B47A12551CAD7C817405237B0C47F8C4944E4FDA0BB88845116F1F28C8" });
+            l.Add(new Item { Name = "Тексты и шрифт", Rel = P("StreamingAssets", "aa", "StandaloneWindows64", LOC), Orig = "30A3DFB152AA0AE2DDA42A580DB5CF3552FE09F90936498E83CBD37C72A733BA", Src = Lang + "/" + LOC, Required = true });
+            l.Add(new Item { Name = "Шрифт засекреченного текста", Rel = "resources.assets", Orig = "10E8E78D7AF9A8D6327789B3153B42BA032BA515803C3117C7083D7AF873F1A4", Patch = "resources.zap", New = "A1E1948140C1F3F547FC462F37303B941B1F45050A0B4FD214AB5F29CDD5462A" });
+            l.Add(new Item { Name = "Разделитель в диалогах", Rel = P("il2cpp_data", "Metadata", "global-metadata.dat"), Orig = "D17DF6FC097B497201006F5601D6DCFDE664C3FD1FEA948A1A3624CDD03C8F52", Patch = "metadata.zap", New = "C5D9FFFB2331865E1048913416417EE127A72B02A20356F7095D10AC6ACE98D7" });
+            // Логотипы (ui_textures) под 1.6 пока не пересобраны: пункт убран, игра остаётся с оригинальными логотипами.
             return l;
         }
 

@@ -25,8 +25,8 @@ using Microsoft.Win32;
 [assembly: AssemblyCompany("MeT1oR & Tianku")]
 [assembly: AssemblyProduct("Русификатор «Зомби-штурм: Пробуждение»")]
 [assembly: AssemblyCopyright("MeT1oR & Tianku")]
-[assembly: AssemblyVersion("4.0.0.0")]
-[assembly: AssemblyFileVersion("4.0.0.0")]
+[assembly: AssemblyVersion("4.2.0.0")]
+[assembly: AssemblyFileVersion("4.2.0.0")]
 
 namespace ZaSetup
 {
@@ -295,7 +295,7 @@ namespace ZaSetup
   <ScrollViewer VerticalScrollBarVisibility='Auto'><StackPanel>
     <Border Style='{StaticResource Card}'><StackPanel>
       <TextBlock Style='{StaticResource CardTitle}'>КАРТИНКИ</TextBlock>
-      <CheckBox x:Name='cLogos' IsChecked='True'>Русские логотипы компаний и картинки интерфейса</CheckBox>
+      <CheckBox x:Name='cLogos' IsChecked='False' IsEnabled='False'>Русские логотипы компаний (пока недоступны для версии игры 1.6)</CheckBox>
       <CheckBox x:Name='cTex' IsChecked='True'>Русские надписи на текстурах (уровни, броня, оружие, турели)</CheckBox>
     </StackPanel></Border>
     <Border Style='{StaticResource Card}'><Grid><Grid.ColumnDefinitions><ColumnDefinition Width='Auto'/><ColumnDefinition/></Grid.ColumnDefinitions>
@@ -492,7 +492,7 @@ namespace ZaSetup
             F<Image>("iDiscord").Source = Img("icon_discord.png"); F<Image>("iDlss").Source = Img("icon_dlss.png");
             F<Image>("iAura").Source = Img("icon_aura.png"); F<Image>("iDl").Source = Img("icon_dl.png");
             Animate(F<Image>("gDlaa"), "dlaa_compare.gif"); Animate(F<Image>("gDs"), "pad_dualsense.gif"); Animate(F<Image>("gXb"), "pad_xbox.gif");
-            F<TextBlock>("tWelcome").Text = "Установит полный перевод на выбор (авторский, точный или только интерфейс), шрифты с кириллицей, русские логотипы и надписи на уровнях, мод геймпада для DualSense и Xbox, подсветку клавиатуры, статус в Discord и сглаживание NVIDIA DLAA.\n\nВерсия " + Installer.Version + " для игры с " + Installer.GameBuild + ".";
+            F<TextBlock>("tWelcome").Text = "Установит полный перевод на выбор (авторский, точный или только интерфейс), шрифты с кириллицей, русские надписи на уровнях и снаряжении, мод геймпада для DualSense и Xbox, подсветку клавиатуры, статус в Discord и сглаживание NVIDIA DLAA.\n\nВерсия " + Installer.Version + " для игры с " + Installer.GameBuild + ".";
 
             pages = new[] { "pWelcome", "pFolder", "pTr", "pOpt", "pDev", "pReady", "pProg", "pFin" }.Select(n => F<Grid>(n)).ToArray();
             lTitle = F<TextBlock>("lTitle"); lSub = F<TextBlock>("lSub"); side = F<FrameworkElement>("side"); header = F<FrameworkElement>("header");
@@ -516,9 +516,7 @@ namespace ZaSetup
             F<System.Windows.Documents.Hyperlink>("hPs").Click += (s, e) => OpenUrl("https://controller.dl.playstation.net/controller/lang/gb/2100004.html");
             F<System.Windows.Documents.Hyperlink>("hXb").Click += (s, e) => OpenUrl("https://apps.microsoft.com/detail/9nblggh30xj3");
             tPath.TextChanged += (s, e) => CheckPath();
-            rNamesEn.Checked += (s, e) => cLogos.IsChecked = false;
-            rNamesRu.Checked += (s, e) => cLogos.IsChecked = true;
-
+                        
             inst.OpenPayload = () => Res("payload.zip");
             inst.Log = (m, k) => Dispatcher.BeginInvoke((Action)(() => AddLog(m, k)));
             inst.Progress = v => Dispatcher.BeginInvoke((Action)(() => bar.Value = Math.Max(0, Math.Min(100, v))));

@@ -65,7 +65,7 @@ HoldTheLine_One_For_All_Desc	Все наёмники в радиусе «Дер�
 HoldTheLine_The_Line_Is_Drawn_Here_Title	Отступать некуда!
 HoldTheLine_The_Line_Is_Drawn_Here_Desc	+25% к урону и пробиванию, но вы становитесь вдвое медленнее.
 HoldTheLine_I_Can_Do_This_All_Day_Title	Я могу так целый день
-HoldTheLine_I_Can_Do_This_All_Day_Desc	Каждое убийство во время «Держать строй» продлевает её на 0,5 с.
+HoldTheLine_I_Can_Do_This_All_Day_Desc	Каждое убийство из оружия во время «Держать строй» продлевает её на 0,5 с.
 DieAnotherDayUnstoppableDesc	Щит держится 5 с, а временное здоровье начинает таять только через 12 с.
 DieAnotherDayForcedReversalTitle	Ответка
 DieAnotherDayForcedReversalDesc	Щит копит весь полученный от врагов урон, а когда исчезает — выплёскивает его энергетическим взрывом.
@@ -125,7 +125,7 @@ BlastBackTitle	Отдача
 BlastBackDesc	Чем больше урон, тем выше шанс отбросить врага.
 StillStandingTitle	Ещё повоюем
 StillStandingDesc	Чем хуже вам, тем больнее вы бьёте: урон растёт при 50%, 25% и 10% здоровья.
-CriticalBlastDesc	Взрывное оружие теперь тоже может критовать.
+CriticalBlastDesc	Взрывное оружие, гранаты и турели чаще критуют.
 DefensiveCounterblowTitle	Ответный удар
 DefensiveCounterblowDesc	Когда вас атакуют, есть шанс выпустить энергетическую волну шириной 2 м, которая ранит и оглушает врагов.
 FinalSparkTitle	Последняя искра

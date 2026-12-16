@@ -11,14 +11,14 @@ if [ ! -t 0 ] && [ -z "${ZA_NOTERM:-}" ] && [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:
     fi
   done
 fi
-VER="1.0 Lite"
-GAMEBUILD="обновлением от 13 ноября 2026"
-LOC="localization_assets_all_fc03e8144bbdc66b764b78538acd9411.bundle"
-LOC_SHA="d4dc0cd935001e3389defff281a539c729f43e77ab908ce98023291fb92e56ec"
-RES_SHA="d497a04b8f529f4a93554c97d5c42a3a190e642bbc07583d5237380fef80e67f"
-RES_NEW="96ce4fcdfbd31c874f0fa457c878c245581353d0e6a8d104ae85c7e673f21141"
-MET_SHA="99b59f675d7250668698ce51d49614b065c8fd9f2a8ea1e282c1b6517dda76a4"
-MET_NEW="3451baff11b709a2b67024c30b23144eeed90b8f8117ac628089751c3d1fd380"
+VER="1.1 Lite"
+GAMEBUILD="обновлением от 15 декабря 2026 (1.6)"
+LOC="localization_assets_all_e42b27653305e921a6c509e214bbba04.bundle"
+LOC_SHA="30a3dfb152aa0ae2dda42a580db5cf3552fe09f90936498e83cbd37c72a733ba"
+RES_SHA="10e8e78d7af9a8d6327789b3153b42ba032ba515803c3117c7083d7af873f1a4"
+RES_NEW="a1e1948140c1f3f547fc462f37303b941b1f45050a0b4fd214ab5f29cdd5462a"
+MET_SHA="d17df6fc097b497201006f5601d6dcfde664c3fd1fea948a1a3624cdd03c8f52"
+MET_NEW="c5d9fffb2331865e1048913416417ee127a72b02a20356f7095d10ac6ace98d7"
 
 R=$'\e[31m'; G=$'\e[32m'; Y=$'\e[33m'; B=$'\e[1m'; N=$'\e[0m'
 say()  { printf '%s\n' "$*"; }
@@ -73,8 +73,9 @@ fi
 ok "Игра: $GAME"
 DATA="$GAME/zombieassault_Data"
 T_LOC="$DATA/StreamingAssets/aa/StandaloneWindows64/$LOC"
-OLDB="$DATA/StreamingAssets/aa/StandaloneWindows64/localization_assets_all_83cba2f82f55e0748cff4e64852c0669.bundle"
-[ ! -f "$OLDB" ] && [ -f "$OLDB.orig" ] && rm -f "$OLDB.orig"
+for OLDB in "$DATA"/StreamingAssets/aa/StandaloneWindows64/localization_assets_all_{83cba2f82f55e0748cff4e64852c0669,fc03e8144bbdc66b764b78538acd9411,3e526cc9d272850ad2028beeb3fe7b99}.bundle; do
+  [ ! -f "$OLDB" ] && [ -f "$OLDB.orig" ] && rm -f "$OLDB.orig"
+done
 T_RES="$DATA/resources.assets"
 T_MET="$DATA/il2cpp_data/Metadata/global-metadata.dat"
 

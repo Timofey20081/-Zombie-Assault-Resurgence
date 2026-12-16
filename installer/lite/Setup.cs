@@ -15,8 +15,8 @@ using Microsoft.Win32;
 [assembly: AssemblyCompany("MeT1oR & Tianku")]
 [assembly: AssemblyProduct("Русификатор «Зомби-штурм: Пробуждение»")]
 [assembly: AssemblyCopyright("MeT1oR & Tianku")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyFileVersion("1.1.0.0")]
 
 namespace ZaSetup
 {

@@ -100,7 +100,7 @@ HoldTheLine_The_Line_Is_Drawn_Here_Desc	Вы получаете +25% к урон
 HoldTheLine_Blitzkrieg_Title	Блицкриг
 HoldTheLine_Blitzkrieg_Desc	Снаряды, выпущенные изнутри ауры «Держать строй», наносят на 25% больше урона.
 HoldTheLine_I_Can_Do_This_All_Day_Title	Я могу так весь день
-HoldTheLine_I_Can_Do_This_All_Day_Desc	Каждое ваше убийство во время «Держать строй» продлевает способность на 0,5 с.
+HoldTheLine_I_Can_Do_This_All_Day_Desc	Каждое ваше убийство из оружия во время «Держать строй» продлевает способность на 0,5 с.
 DieAnotherDayUnstoppableTitle	Неудержимый
 DieAnotherDayUnstoppableDesc	Щит действует 5 с, временное здоровье держится 12 с, прежде чем начнёт убывать.
 DieAnotherDayNoTimeToDieTitle	Не время умирать
@@ -186,7 +186,7 @@ StillStandingTitle	Я ещё стою
 StillStandingDesc	При 50% здоровья вы наносите больше урона. Урон растёт ещё при 25% и снова при 10% здоровья.
 StillStandingUpgradeDesc	50% = {0}%¶25% = {1}%¶10% = {2}%
 CriticalBlastTitle	Критический взрыв
-CriticalBlastDesc	Взрывное оружие теперь может наносить критические попадания.
+CriticalBlastDesc	Взрывное оружие, гранаты и турели получают дополнительный шанс критического попадания.
 CriticalBlastUpgradeDesc	Шанс крита: +{0}%
 DefensiveCounterblowTitle	Защитный контрудар
 DefensiveCounterblowDesc	При атаке на вас есть шанс выпустить энергетический импульс шириной 2 м, который оглушает врагов и наносит им урон.
@@ -198,7 +198,7 @@ GiantKillerDesc	Повышенный шанс крита по боссам.
 GiantKillerUpgradeDesc	Шанс крита: +{0}%
 HeavyOrdnanceExpertTitle	Эксперт по тяжёлым боеприпасам
 HeavyOrdnanceExpertDesc	Повышает урон и радиус взрывного оружия.
-HeavyOrdnanceExpertUpgradeDesc	Урон от взрывов: {0}%¶Радиус: +{0:0.0}%
+HeavyOrdnanceExpertUpgradeDesc	Урон от взрывов: {0}%¶Радиус: +{1:0.0}%
 RelentlessTitle	Неумолимый
 RelentlessDesc	Убийства с небольшим шансом дают вам убывающий щит.
 RelentlessUpgradeDesc	Щит: {0}% \\¶Шанс: {1}%
